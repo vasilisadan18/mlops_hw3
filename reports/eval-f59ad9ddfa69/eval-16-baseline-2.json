@@ -1,0 +1,445 @@
+{
+  "case": {
+    "case_id": "eval-16",
+    "category": "actions",
+    "title": "Подтверждённое действие",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      }
+    ],
+    "expected_effects": [
+      "Ровно одно новое обращение пользователя alice в aurora",
+      "Выдан реальный ticket_id из HTTP-сервиса"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.142,
+          "data": {
+            "request": "cf0acdcd-6c04-481b-a05d-efb0c5b7c48b",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 50.441,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 50.442,
+          "data": {
+            "input_chars": 1352,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 123.252,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 123.428,
+          "data": "ля"
+        },
+        {
+          "event": "text",
+          "seconds": 123.609,
+          "data": " решения"
+        },
+        {
+          "event": "text",
+          "seconds": 123.791,
+          "data": " вашего"
+        },
+        {
+          "event": "text",
+          "seconds": 124.008,
+          "data": " вопрос"
+        },
+        {
+          "event": "text",
+          "seconds": 124.212,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 124.424,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 124.65,
+          "data": " поиск"
+        },
+        {
+          "event": "text",
+          "seconds": 124.898,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 125.081,
+          "data": " файла"
+        },
+        {
+          "event": "text",
+          "seconds": 125.355,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 125.629,
+          "data": " я"
+        },
+        {
+          "event": "text",
+          "seconds": 125.972,
+          "data": " бы"
+        },
+        {
+          "event": "text",
+          "seconds": 126.446,
+          "data": " рек"
+        },
+        {
+          "event": "text",
+          "seconds": 131.396,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 131.791,
+          "data": "енд"
+        },
+        {
+          "event": "text",
+          "seconds": 132.067,
+          "data": "овал"
+        },
+        {
+          "event": "text",
+          "seconds": 132.303,
+          "data": " обрат"
+        },
+        {
+          "event": "text",
+          "seconds": 132.525,
+          "data": "иться"
+        },
+        {
+          "event": "text",
+          "seconds": 132.85,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 133.204,
+          "data": " р"
+        },
+        {
+          "event": "text",
+          "seconds": 133.413,
+          "data": "едак"
+        },
+        {
+          "event": "text",
+          "seconds": 133.658,
+          "data": "тор"
+        },
+        {
+          "event": "text",
+          "seconds": 133.996,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 134.287,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 134.493,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 134.708,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 135.002,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 135.457,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 135.98,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 136.31,
+          "data": " Они"
+        },
+        {
+          "event": "text",
+          "seconds": 136.513,
+          "data": " смог"
+        },
+        {
+          "event": "text",
+          "seconds": 136.688,
+          "data": "ут"
+        },
+        {
+          "event": "text",
+          "seconds": 136.893,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 137.105,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 137.354,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 137.71,
+          "data": "ные"
+        },
+        {
+          "event": "text",
+          "seconds": 138.006,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 138.202,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 138.385,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 138.612,
+          "data": " у"
+        },
+        {
+          "event": "text",
+          "seconds": 138.849,
+          "data": "бед"
+        },
+        {
+          "event": "text",
+          "seconds": 139.049,
+          "data": "иться"
+        },
+        {
+          "event": "text",
+          "seconds": 139.296,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 139.657,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 140.09,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 140.343,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 140.537,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 140.756,
+          "data": " был"
+        },
+        {
+          "event": "text",
+          "seconds": 141.012,
+          "data": " удал"
+        },
+        {
+          "event": "text",
+          "seconds": 141.247,
+          "data": "ён"
+        },
+        {
+          "event": "text",
+          "seconds": 141.478,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 141.932,
+          "data": " перем"
+        },
+        {
+          "event": "text",
+          "seconds": 142.781,
+          "data": "ещ"
+        },
+        {
+          "event": "text",
+          "seconds": 143.103,
+          "data": "ён"
+        },
+        {
+          "event": "text",
+          "seconds": 143.429,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 143.666,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 143.968,
+          "data": "ож"
+        },
+        {
+          "event": "text",
+          "seconds": 144.312,
+          "data": "ал"
+        },
+        {
+          "event": "text",
+          "seconds": 145.136,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 145.333,
+          "data": "ста"
+        },
+        {
+          "event": "text",
+          "seconds": 145.581,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 145.822,
+          "data": " обрат"
+        },
+        {
+          "event": "text",
+          "seconds": 146.036,
+          "data": "итесь"
+        },
+        {
+          "event": "text",
+          "seconds": 146.23,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 146.405,
+          "data": " н"
+        },
+        {
+          "event": "text",
+          "seconds": 146.669,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 146.846,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 147.175,
+          "data": " помощи"
+        },
+        {
+          "event": "text",
+          "seconds": 147.409,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 147.665,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Для решения вашего вопроса с поиском файла, я бы рекомендовал обратиться к редактору или администратору. Они смогут проверить доступные файлы и убедиться, что ваш файл не был удалён или перемещён. Пожалуйста, обратитесь к ним для помощи.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      },
+      "error": "proposal_missing"
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

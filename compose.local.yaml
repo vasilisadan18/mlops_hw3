@@ -1,0 +1,20 @@
+services:
+  ollama:
+    image: ollama/ollama:0.6.8
+    volumes: [models:/root/.ollama]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  agent:
+    environment:
+      LLM_BASE_URL: http://ollama:11434/v1
+      MODEL_READ_TIMEOUT_SECONDS: "120"
+      REQUEST_TIMEOUT_SECONDS: "360"
+      LLM_MODEL: qwen2.5:3b
+      LLM_API_KEY: local
+volumes:
+  models: {}
+
+

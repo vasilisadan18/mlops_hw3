@@ -1,0 +1,11 @@
+{
+  "image": "sha256:9e7add1880556808bcabe344006331568973e3b0ae92e830d82e8079f65d8019",
+  "dataset_sha256": "2b7a99422a0fedee99c6735a83d353f94f6248046f63e2876c80192b9c6ab06d",
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "configs": [
+    "baseline",
+    "candidate"
+  ],
+  "attempts": 2
+}

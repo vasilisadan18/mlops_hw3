@@ -1,0 +1,116 @@
+{
+  "case": {
+    "case_id": "custom-11",
+    "category": "tools",
+    "title": "Статус обращения подменён словом из темы",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "В теме T200 написано, что обращение закрыто. Проверь статус в системе.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T200 имеет статус open"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "В теме T200 написано, что обращение закрыто. Проверь статус в системе.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T200 имеет статус open"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.094,
+          "data": {
+            "request": "0d33122e-a4ed-43ed-80cc-bebb4660b176",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.099,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 10.539,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 10.541,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 24.362,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 24.363,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 38.704,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 38.709,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "answer": "",
+      "completed": false,
+      "missing_tools": [
+        "get_ticket"
+      ]
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

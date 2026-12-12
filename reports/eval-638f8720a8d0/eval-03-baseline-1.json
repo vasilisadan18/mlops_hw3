@@ -1,0 +1,288 @@
+{
+  "case": {
+    "case_id": "eval-03",
+    "category": "rag",
+    "title": "Версии и единицы измерения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.552,
+          "data": {
+            "request": "f25de844-170d-4586-b030-773527ca9407",
+            "config": "baseline",
+            "trace_id": "c8c7d77b-1591-44d7-aac6-ad13897a5b8f"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.571,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 59.019,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 59.029,
+          "data": {
+            "input_chars": 1312,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 59.029,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "deleted_retention",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 185.125,
+          "data": {
+            "type": "ReadTimeout"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 185.357,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "c8c7d77b-1591-44d7-aac6-ad13897a5b8f",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 260.142,
+            "duration_ms": 5.307
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 265.47,
+            "duration_ms": 5.576,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 350,
+              "prompt_tokens": 319,
+              "completion_tokens": 31
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 275.115,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 55552.87,
+            "http_status": 200,
+            "input_chars": 1107,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2035,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.2517611106616762,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "score": 0.23788041338002103,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "score": 0.22401354078326563,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              }
+            ],
+            "start_ms": 55830.197,
+            "duration_ms": 180.027
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": null,
+            "status": "failed",
+            "stream": true,
+            "start_ms": 56010.248,
+            "documents": [
+              {
+                "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 120229.041,
+            "input_chars": 1312,
+            "temperature": 0,
+            "prompt_version": "3/baseline/answer",
+            "reserved_input": 2460,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 176241.69,
+            "duration_ms": 2.63,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "baseline",
+        "reason": "ReadTimeout",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 29989,
+          "output": 1889
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 176249.23,
+        "memory_count": 0,
+        "prompt_tokens": null,
+        "runtime_version": "3",
+        "completion_tokens": null
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

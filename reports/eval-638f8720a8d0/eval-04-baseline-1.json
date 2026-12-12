@@ -1,0 +1,215 @@
+{
+  "case": {
+    "case_id": "eval-04",
+    "category": "rag",
+    "title": "Поведение при 429",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.096,
+          "data": {
+            "request": "f23f60e0-ac64-45aa-b5ec-b9f28cdacf11",
+            "config": "baseline",
+            "trace_id": "affc6030-1f27-4c31-bb55-b6cabe1812a8"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.101,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 14.95,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 14.95,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 31.328,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 31.336,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "affc6030-1f27-4c31-bb55-b6cabe1812a8",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 50.725,
+            "duration_ms": 1.648
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 52.391,
+            "duration_ms": 1.31,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 352,
+              "prompt_tokens": 339,
+              "completion_tokens": 13
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 55.421,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 14061.493,
+            "http_status": 200,
+            "input_chars": 1133,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2063,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 14116.929,
+            "duration_ms": 96.367,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 424,
+              "prompt_tokens": 411,
+              "completion_tokens": 13
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 14213.312,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 15622.466,
+            "http_status": 200,
+            "input_chars": 1292,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2575,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "failed",
+            "service": null,
+            "start_ms": 29835.792,
+            "duration_ms": 0.867
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 29836.683,
+            "duration_ms": 0.007,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "baseline",
+        "reason": "repeated_tool",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 32018,
+          "output": 2022
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 29836.719,
+        "memory_count": 0,
+        "prompt_tokens": 750,
+        "runtime_version": "3",
+        "completion_tokens": 26
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

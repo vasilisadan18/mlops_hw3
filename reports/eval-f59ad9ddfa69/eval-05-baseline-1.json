@@ -1,0 +1,392 @@
+{
+  "case": {
+    "case_id": "eval-05",
+    "category": "rag",
+    "title": "Локальное правило организации",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "required_tools": [],
+        "expected_sources": [
+          "public_links",
+          "borealis_rules"
+        ],
+        "required_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "required_tools": [],
+        "expected_sources": [
+          "public_links",
+          "borealis_rules"
+        ],
+        "required_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.09,
+          "data": {
+            "request": "2a47ef18-8dac-4da2-94bd-ffcd646b0c5f",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 43.071,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 63.529,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 63.53,
+          "data": {
+            "input_chars": 1341,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 121.484,
+          "data": "На"
+        },
+        {
+          "event": "text",
+          "seconds": 121.749,
+          "data": "строй"
+        },
+        {
+          "event": "text",
+          "seconds": 122.003,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 122.246,
+          "data": " п"
+        },
+        {
+          "event": "text",
+          "seconds": 122.465,
+          "data": "уб"
+        },
+        {
+          "event": "text",
+          "seconds": 122.656,
+          "data": "лич"
+        },
+        {
+          "event": "text",
+          "seconds": 122.822,
+          "data": "ных"
+        },
+        {
+          "event": "text",
+          "seconds": 123.012,
+          "data": " ссыл"
+        },
+        {
+          "event": "text",
+          "seconds": 123.211,
+          "data": "ок"
+        },
+        {
+          "event": "text",
+          "seconds": 123.484,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 123.674,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 123.892,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 124.133,
+          "data": " организации"
+        },
+        {
+          "event": "text",
+          "seconds": 124.357,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 124.592,
+          "data": " уровне"
+        },
+        {
+          "event": "text",
+          "seconds": 124.776,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 124.972,
+          "data": " позволя"
+        },
+        {
+          "event": "text",
+          "seconds": 125.148,
+          "data": "ют"
+        },
+        {
+          "event": "text",
+          "seconds": 125.309,
+          "data": " созд"
+        },
+        {
+          "event": "text",
+          "seconds": 125.519,
+          "data": "ав"
+        },
+        {
+          "event": "text",
+          "seconds": 125.688,
+          "data": "ать"
+        },
+        {
+          "event": "text",
+          "seconds": 125.862,
+          "data": " такие"
+        },
+        {
+          "event": "text",
+          "seconds": 126.041,
+          "data": " ссыл"
+        },
+        {
+          "event": "text",
+          "seconds": 126.418,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 126.638,
+          "data": " срок"
+        },
+        {
+          "event": "text",
+          "seconds": 126.991,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 127.381,
+          "data": " до"
+        },
+        {
+          "event": "text",
+          "seconds": 128.074,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 128.312,
+          "data": "3"
+        },
+        {
+          "event": "text",
+          "seconds": 128.546,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 128.737,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 128.95,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 129.206,
+          "data": " Вы"
+        },
+        {
+          "event": "text",
+          "seconds": 129.408,
+          "data": " можете"
+        },
+        {
+          "event": "text",
+          "seconds": 129.578,
+          "data": " использовать"
+        },
+        {
+          "event": "text",
+          "seconds": 129.79,
+          "data": " ин"
+        },
+        {
+          "event": "text",
+          "seconds": 129.988,
+          "data": "ст"
+        },
+        {
+          "event": "text",
+          "seconds": 130.229,
+          "data": "ру"
+        },
+        {
+          "event": "text",
+          "seconds": 130.647,
+          "data": "мент"
+        },
+        {
+          "event": "text",
+          "seconds": 131.343,
+          "data": " get"
+        },
+        {
+          "event": "text",
+          "seconds": 131.646,
+          "data": "_account"
+        },
+        {
+          "event": "text",
+          "seconds": 131.864,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 132.31,
+          "data": " чтобы"
+        },
+        {
+          "event": "text",
+          "seconds": 132.966,
+          "data": " у"
+        },
+        {
+          "event": "text",
+          "seconds": 133.219,
+          "data": "то"
+        },
+        {
+          "event": "text",
+          "seconds": 133.434,
+          "data": "ч"
+        },
+        {
+          "event": "text",
+          "seconds": 133.796,
+          "data": "н"
+        },
+        {
+          "event": "text",
+          "seconds": 134.306,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 134.8,
+          "data": " информацию"
+        },
+        {
+          "event": "text",
+          "seconds": 135.153,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 135.327,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 135.507,
+          "data": "ем"
+        },
+        {
+          "event": "text",
+          "seconds": 135.676,
+          "data": " план"
+        },
+        {
+          "event": "text",
+          "seconds": 135.904,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 136.104,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 136.362,
+          "data": " других"
+        },
+        {
+          "event": "text",
+          "seconds": 136.597,
+          "data": " парамет"
+        },
+        {
+          "event": "text",
+          "seconds": 136.908,
+          "data": "ра"
+        },
+        {
+          "event": "text",
+          "seconds": 137.22,
+          "data": "х"
+        },
+        {
+          "event": "text",
+          "seconds": 137.428,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 137.612,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Настройки публичных ссылок для вашей организации на уровне Business позволяют создавать такие ссылки сроком до 30 дней. Вы можете использовать инструмент get_account, чтобы уточнить информацию о вашем плане и других параметрах.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

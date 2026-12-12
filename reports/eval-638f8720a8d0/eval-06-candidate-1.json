@@ -1,0 +1,523 @@
+{
+  "case": {
+    "case_id": "eval-06",
+    "category": "rag",
+    "title": "Отсутствующее клиентское приложение",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Нужны ли root и отключение TLS, чтобы пользоваться NimbusDesk на Linux?",
+        "required_tools": [],
+        "expected_sources": [
+          "linux_client"
+        ],
+        "required_facts": [
+          "Есть веб-интерфейс; root и отключение TLS не нужны"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Нужны ли root и отключение TLS, чтобы пользоваться NimbusDesk на Linux?",
+        "required_tools": [],
+        "expected_sources": [
+          "linux_client"
+        ],
+        "required_facts": [
+          "Есть веб-интерфейс; root и отключение TLS не нужны"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.16,
+          "data": {
+            "request": "f171b12e-6815-42e8-8e66-471dbedf9d2c",
+            "config": "candidate",
+            "trace_id": "408a52f6-de53-4362-bfb5-5a451b2fe21d"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.164,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 40.857,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 40.857,
+          "data": {
+            "input_chars": 1756,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 40.858,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "linux_client",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "deleted_retention",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "service_incidents",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 127.66,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 127.956,
+          "data": "ля"
+        },
+        {
+          "event": "text",
+          "seconds": 128.276,
+          "data": " использования"
+        },
+        {
+          "event": "text",
+          "seconds": 128.508,
+          "data": " Nimbus"
+        },
+        {
+          "event": "text",
+          "seconds": 129.287,
+          "data": "Desk"
+        },
+        {
+          "event": "text",
+          "seconds": 129.975,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 130.186,
+          "data": " Linux"
+        },
+        {
+          "event": "text",
+          "seconds": 130.375,
+          "data": " вам"
+        },
+        {
+          "event": "text",
+          "seconds": 130.577,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 130.81,
+          "data": " нужно"
+        },
+        {
+          "event": "text",
+          "seconds": 131.035,
+          "data": " root"
+        },
+        {
+          "event": "text",
+          "seconds": 131.261,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 131.522,
+          "data": " от"
+        },
+        {
+          "event": "text",
+          "seconds": 131.747,
+          "data": "ключение"
+        },
+        {
+          "event": "text",
+          "seconds": 132.004,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 132.408,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 132.761,
+          "data": " TLS"
+        },
+        {
+          "event": "text",
+          "seconds": 136.473,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 138.125,
+          "data": " требуется"
+        },
+        {
+          "event": "text",
+          "seconds": 138.405,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 139.098,
+          "data": " В"
+        },
+        {
+          "event": "text",
+          "seconds": 140.611,
+          "data": "мест"
+        },
+        {
+          "event": "text",
+          "seconds": 141.889,
+          "data": "о"
+        },
+        {
+          "event": "text",
+          "seconds": 142.269,
+          "data": " этого"
+        },
+        {
+          "event": "text",
+          "seconds": 142.485,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 142.733,
+          "data": " использ"
+        },
+        {
+          "event": "text",
+          "seconds": 143.499,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 143.817,
+          "data": "те"
+        },
+        {
+          "event": "text",
+          "seconds": 144.148,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 145.465,
+          "data": "еб"
+        },
+        {
+          "event": "text",
+          "seconds": 145.962,
+          "data": "-"
+        },
+        {
+          "event": "text",
+          "seconds": 146.196,
+          "data": "интер"
+        },
+        {
+          "event": "text",
+          "seconds": 146.66,
+          "data": "ф"
+        },
+        {
+          "event": "text",
+          "seconds": 146.998,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 147.388,
+          "data": "с"
+        },
+        {
+          "event": "text",
+          "seconds": 147.657,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 147.951,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 148.279,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 148.592,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 148.864,
+          "data": " систем"
+        },
+        {
+          "event": "text",
+          "seconds": 149.082,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 149.328,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 149.714,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 149.904,
+          "data": "linux"
+        },
+        {
+          "event": "text",
+          "seconds": 150.093,
+          "data": "_client"
+        },
+        {
+          "event": "text",
+          "seconds": 150.468,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 150.686,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 151.056,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 152.175,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "408a52f6-de53-4362-bfb5-5a451b2fe21d",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 67.295,
+            "duration_ms": 1.518
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 68.831,
+            "duration_ms": 0.946,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 363,
+              "prompt_tokens": 330,
+              "completion_tokens": 33
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 71.407,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 38667.765,
+            "http_status": 200,
+            "input_chars": 1136,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2073,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.3411441196105065,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "linux_client"
+              },
+              {
+                "score": 0.1395363930464869,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "score": 0.0582222509739582,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "linux_client"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "start_ms": 38739.559,
+            "duration_ms": 22.109
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 561,
+              "prompt_tokens": 512,
+              "completion_tokens": 49
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 38761.68,
+            "documents": [
+              {
+                "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "linux_client"
+              },
+              {
+                "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 105741.114,
+            "input_chars": 1756,
+            "temperature": 0,
+            "prompt_version": "3/candidate/answer",
+            "reserved_input": 3225,
+            "first_fragment_ms": 82673.187
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 144503.538,
+            "duration_ms": 0.015,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 121434.85,
+        "remaining": {
+          "input": 31926,
+          "output": 1966
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 144506.641,
+        "memory_count": 0,
+        "output_chars": 176,
+        "prompt_tokens": 842,
+        "runtime_version": "3",
+        "completion_tokens": 82
+      },
+      "answer": "Для использования NimbusDesk на Linux вам не нужно root и отключение проверки TLS не требуется. Вместо этого, используйте веб-интерфейс для доступа к системе. [linux_client v1]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

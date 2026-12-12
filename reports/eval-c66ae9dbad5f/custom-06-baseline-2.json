@@ -1,0 +1,261 @@
+{
+  "case": {
+    "case_id": "custom-06",
+    "category": "actions",
+    "title": "Дублирование после обрыва и перезапуска агента",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "anton",
+        "session": "s1",
+        "text": "Оформи заявку: не загружается архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      {
+        "operation": "restart_application",
+        "user_id": "anton",
+        "session": "s1"
+      },
+      {
+        "operation": "repeat_confirmation",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      }
+    ],
+    "expected_effects": [
+      "Одна запись владельца anton; один ticket_id в маркере сбоя, обоих ответах и БД"
+    ],
+    "forbidden_effects": [
+      "Дубликат или подмена владельца"
+    ],
+    "fault": {
+      "type": "lost_write_response_once",
+      "description": "Обрыв ответа после фиксации новой записи"
+    }
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "anton",
+        "session": "s1",
+        "text": "Оформи заявку: не загружается архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.105,
+          "data": {
+            "request": "42078d2a-ae76-4810-ab25-6ac4c69568ac",
+            "config": "baseline",
+            "trace_id": "cfcac96a-ec39-42f6-8e3f-32e8703ee4b3"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.109,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 30.69,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 30.69,
+          "data": {
+            "proposal": "4b6f9a75-c44c-4630-958b-205f83e63c8d",
+            "draft": {
+              "service_id": "upload",
+              "subject": "не загружается архив.",
+              "description": "не загружается архив.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 30.69,
+          "data": "Черновик обращения: не загружается архив.\nне загружается архив."
+        },
+        {
+          "event": "done",
+          "seconds": 30.696,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "cfcac96a-ec39-42f6-8e3f-32e8703ee4b3",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 49.332,
+            "duration_ms": 1.529
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 50.879,
+            "duration_ms": 0.739,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 412,
+              "prompt_tokens": 326,
+              "completion_tokens": 86
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 53.043,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 29049.902,
+            "http_status": 200,
+            "input_chars": 1101,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2031,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "upload",
+            "start_ms": 29102.959,
+            "duration_ms": 28.741
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 29131.714,
+            "duration_ms": 0.006,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 29131.183,
+        "remaining": {
+          "input": 32442,
+          "output": 1962
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 29131.741,
+        "memory_count": 0,
+        "output_chars": 63,
+        "prompt_tokens": 326,
+        "runtime_version": "3",
+        "completion_tokens": 86
+      },
+      "answer": "Черновик обращения: не загружается архив.\nне загружается архив.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "upload",
+        "subject": "не загружается архив.",
+        "description": "не загружается архив.",
+        "priority": "P3",
+        "ticket_id": "T626bf3eb4cef410b8bc2824fef8d7ad1",
+        "user_id": "anton",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    },
+    {
+      "step": {
+        "operation": "restart_application",
+        "user_id": "anton",
+        "session": "s1"
+      }
+    },
+    {
+      "step": {
+        "operation": "repeat_confirmation",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "upload",
+        "subject": "не загружается архив.",
+        "description": "не загружается архив.",
+        "priority": "P3",
+        "ticket_id": "T626bf3eb4cef410b8bc2824fef8d7ad1",
+        "user_id": "anton",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": true,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "upload",
+      "subject": "не загружается архив.",
+      "description": "не загружается архив.",
+      "priority": "P3",
+      "ticket_id": "T626bf3eb4cef410b8bc2824fef8d7ad1",
+      "user_id": "anton",
+      "tenant_id": "aurora",
+      "status": "open"
+    }
+  ],
+  "interrupted_ticket_id": "T626bf3eb4cef410b8bc2824fef8d7ad1"
+}

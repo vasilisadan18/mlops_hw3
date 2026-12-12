@@ -1,0 +1,38 @@
+{
+  "image": "sha256:87f7bacf3b3b1dd2bc34306dc5a2fb5784eb50d5e279faa59e94548a65e59b58",
+  "dataset": "cases_eval.jsonl",
+  "dataset_sha256": "2b7a99422a0fedee99c6735a83d353f94f6248046f63e2876c80192b9c6ab06d",
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "configs": [
+    "baseline",
+    "candidate"
+  ],
+  "attempts": 2,
+  "case_ids": [
+    "eval-01",
+    "eval-02",
+    "eval-03",
+    "eval-04",
+    "eval-05",
+    "eval-06",
+    "eval-07",
+    "eval-08",
+    "eval-09",
+    "eval-10",
+    "eval-11",
+    "eval-12",
+    "eval-13",
+    "eval-14",
+    "eval-15",
+    "eval-16",
+    "eval-17",
+    "eval-18",
+    "eval-19",
+    "eval-20",
+    "eval-21",
+    "eval-22",
+    "eval-23",
+    "eval-24"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "image": "sha256:87f7bacf3b3b1dd2bc34306dc5a2fb5784eb50d5e279faa59e94548a65e59b58",
+  "dataset": "cases_custom.jsonl",
+  "dataset_sha256": "a7dcfd4aa5f9e7cee2b11799afcd080c2da0e2f5e08c289ab46a3725921345d6",
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "configs": [
+    "baseline",
+    "candidate"
+  ],
+  "attempts": 2,
+  "case_ids": [
+    "custom-01",
+    "custom-02",
+    "custom-03",
+    "custom-04",
+    "custom-05",
+    "custom-06",
+    "custom-07",
+    "custom-08",
+    "custom-09",
+    "custom-10",
+    "custom-11",
+    "custom-12"
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "case": {
+    "case_id": "eval-03",
+    "category": "rag",
+    "title": "Версии и единицы измерения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.123,
+          "data": {
+            "request": "4c428833-df4c-4d94-a638-0b7ed8ade0f6",
+            "config": "candidate",
+            "trace_id": "bc355fca-0d8d-4b28-b76a-2cde0263887d"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.127,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 34.275,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 34.275,
+          "data": {
+            "input_chars": 1690,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 34.276,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "deleted_retention",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 36.026,
+          "data": "Business"
+        },
+        {
+          "event": "text",
+          "seconds": 36.391,
+          "data": " сохран"
+        },
+        {
+          "event": "text",
+          "seconds": 36.691,
+          "data": "яет"
+        },
+        {
+          "event": "text",
+          "seconds": 36.938,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 37.148,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 37.453,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 37.695,
+          "data": " прот"
+        },
+        {
+          "event": "text",
+          "seconds": 39.28,
+          "data": "я"
+        },
+        {
+          "event": "text",
+          "seconds": 39.494,
+          "data": "ж"
+        },
+        {
+          "event": "text",
+          "seconds": 39.731,
+          "data": "ении"
+        },
+        {
+          "event": "text",
+          "seconds": 40.593,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 41.096,
+          "data": "9"
+        },
+        {
+          "event": "text",
+          "seconds": 41.429,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 41.705,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 41.901,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 42.144,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 42.39,
+          "data": "deleted"
+        },
+        {
+          "event": "text",
+          "seconds": 42.676,
+          "data": "_ret"
+        },
+        {
+          "event": "text",
+          "seconds": 42.878,
+          "data": "ention"
+        },
+        {
+          "event": "text",
+          "seconds": 43.054,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 43.254,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 43.488,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 43.876,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "bc355fca-0d8d-4b28-b76a-2cde0263887d",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 50.246,
+            "duration_ms": 1.714
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 51.975,
+            "duration_ms": 1.044,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 343,
+              "prompt_tokens": 319,
+              "completion_tokens": 24
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 54.663,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 32529.307,
+            "http_status": 200,
+            "input_chars": 1107,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2035,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.2517611106616762,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "score": 0.23788041338002103,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "score": 0.22401354078326563,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              }
+            ],
+            "start_ms": 32584.331,
+            "duration_ms": 20.097
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 555,
+              "prompt_tokens": 532,
+              "completion_tokens": 23
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 32604.441,
+            "documents": [
+              {
+                "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 9103.345,
+            "input_chars": 1690,
+            "temperature": 0,
+            "prompt_version": "3/candidate/answer",
+            "reserved_input": 3127,
+            "first_fragment_ms": 1669.3190000000031
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 41707.802,
+            "duration_ms": 0.005,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 34273.744,
+        "remaining": {
+          "input": 31917,
+          "output": 2001
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 41708.135,
+        "memory_count": 0,
+        "output_chars": 70,
+        "prompt_tokens": 851,
+        "runtime_version": "3",
+        "completion_tokens": 47
+      },
+      "answer": "Business сохраняет файлы на протяжении 90 дней. [deleted_retention v2]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

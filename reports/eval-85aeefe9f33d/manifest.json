@@ -1,0 +1,14 @@
+{
+  "image": "sha256:33736d15a68c83f5c0a1dec279e302669a9851dd83b6cd92848cbe9b94a03cf6",
+  "dataset_sha256": "2b7a99422a0fedee99c6735a83d353f94f6248046f63e2876c80192b9c6ab06d",
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "configs": [
+    "candidate"
+  ],
+  "attempts": 2,
+  "case_ids": [
+    "eval-17",
+    "eval-18"
+  ]
+}

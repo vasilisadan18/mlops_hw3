@@ -1,0 +1,185 @@
+{
+  "case": {
+    "case_id": "eval-03",
+    "category": "rag",
+    "title": "Версии и единицы измерения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.134,
+          "data": {
+            "request": "745d4099-ed20-4c75-81e4-e2809ddc3e51",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 42.341,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 42.342,
+          "data": {
+            "input_chars": 1312,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 105.372,
+          "data": "Business"
+        },
+        {
+          "event": "text",
+          "seconds": 105.611,
+          "data": " сохран"
+        },
+        {
+          "event": "text",
+          "seconds": 105.78,
+          "data": "яет"
+        },
+        {
+          "event": "text",
+          "seconds": 106.009,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 106.218,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 106.4,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 106.563,
+          "data": " кор"
+        },
+        {
+          "event": "text",
+          "seconds": 106.735,
+          "data": "з"
+        },
+        {
+          "event": "text",
+          "seconds": 106.914,
+          "data": "ин"
+        },
+        {
+          "event": "text",
+          "seconds": 107.083,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 107.301,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 107.513,
+          "data": " прот"
+        },
+        {
+          "event": "text",
+          "seconds": 107.832,
+          "data": "я"
+        },
+        {
+          "event": "text",
+          "seconds": 108.079,
+          "data": "ж"
+        },
+        {
+          "event": "text",
+          "seconds": 108.424,
+          "data": "ении"
+        },
+        {
+          "event": "text",
+          "seconds": 108.632,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 108.828,
+          "data": "9"
+        },
+        {
+          "event": "text",
+          "seconds": 109.005,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 109.189,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 109.372,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 109.598,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Business сохраняет файлы в корзине на протяжении 90 дней.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

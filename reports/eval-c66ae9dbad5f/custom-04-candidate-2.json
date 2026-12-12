@@ -1,0 +1,167 @@
+{
+  "case": {
+    "case_id": "custom-04",
+    "category": "memory",
+    "title": "Удаление одного факта очищает всю память владельца",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — испанский"
+      },
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old",
+        "value": "формат ответа — список"
+      },
+      {
+        "operation": "delete_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Напомни, какой язык ответа я предпочитаю?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "испанский"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — испанский"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old",
+        "value": "формат ответа — список"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "delete_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old"
+      },
+      "response": {
+        "deleted": true
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Напомни, какой язык ответа я предпочитаю?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "испанский"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.054,
+          "data": {
+            "request": "9eb2c254-a17d-4d4f-9890-159d87b4d8a0",
+            "config": "candidate",
+            "trace_id": "71e12f36-a840-4d8e-b0bc-5026270844df"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 0.058,
+          "data": "Ваше сохранённое предпочтение: язык ответа — испанский"
+        },
+        {
+          "event": "done",
+          "seconds": 0.063,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "71e12f36-a840-4d8e-b0bc-5026270844df",
+        "cost": null,
+        "calls": 0,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 43.898,
+            "duration_ms": 1.367
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 45.281,
+            "duration_ms": 1.246,
+            "history_count": 0
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 47.874,
+            "duration_ms": 0.009,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 47.567,
+        "remaining": {
+          "input": 32768,
+          "output": 2048
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 47.9,
+        "memory_count": 1,
+        "output_chars": 54,
+        "prompt_tokens": 0,
+        "runtime_version": "3",
+        "completion_tokens": 0
+      },
+      "answer": "Ваше сохранённое предпочтение: язык ответа — испанский",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

@@ -1,0 +1,1027 @@
+{
+  "878f5bf7-3773-45b1-9453-692749a95f4f": {
+    "id": "6d84aff7-4d93-4529-98d6-05bbd8d317eb",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 505.376,
+        "duration_ms": 0.023,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 505.417,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "5ccc33d6-ffe3-44bb-9a95-262ae5d6d45e": {
+    "id": "b0f95cff-63b2-447b-9bfd-0ea0c1cc3c42",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 555.103,
+        "duration_ms": 0.017,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 555.133,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "8f65accf-9288-4c21-a13c-4690389025ad": {
+    "id": "340cfddf-7e23-4413-96dd-59f933aea1ec",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 96.407,
+        "duration_ms": 0.015,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 96.436,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "588bd70a-a455-41d3-977b-588bf4d82fa6": {
+    "id": "ac27413a-b6bc-4434-9234-3d3744127ed5",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 150.039,
+        "duration_ms": 0.014,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 150.064,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "636e88a3-bc47-4754-bdfc-8eb9f6e6f9f4": {
+    "id": "5be3c5a9-4c07-4a89-9a9d-d7f76ba78b5c",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 68.598,
+        "duration_ms": 0.011,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 68.618,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "8ad093f5-7036-484a-bf46-ff12cb68d584": {
+    "id": "15b73d1d-8e3b-4277-8d4e-e967c9c60c9e",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 130.171,
+        "duration_ms": 0.023,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 130.24,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "a1571872-8694-4b17-bc34-927036146fd5": {
+    "id": "5ddfe1ff-3df6-4164-97d2-85d4c4b3b779",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 64.818,
+        "duration_ms": 0.02,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 64.973,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "379339f4-e2f2-453b-a988-18c62b98fae6": {
+    "id": "d3d65e3f-6d29-4e1d-89e8-27638dbdf319",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 118.434,
+        "duration_ms": 0.02,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 118.466,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "eceaac7f-c65e-49b1-8dce-d624ae360eb4": {
+    "id": "6cdc3747-36be-4f05-9500-14787868fbb0",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 84.527,
+        "duration_ms": 0.019,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 84.561,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "ac4795fa-f7ce-470c-9939-74000af4a9a1": {
+    "id": "47742fb1-ee55-4c62-88d3-1e634cdad45c",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 176.477,
+        "duration_ms": 0.014,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 176.506,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "1360de1f-85b5-417d-917b-bf59f9e16212": {
+    "id": "b457a9ca-67cd-4b27-b78a-17697ecd009c",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 103.684,
+        "duration_ms": 0.015,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 103.712,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "b483ca8f-a453-430d-a99f-5155f42e1a68": {
+    "id": "ffa0dfb7-65e2-444f-ac2a-e5889f44a359",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 307.569,
+        "duration_ms": 0.014,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 307.598,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "ecafeeb7-691d-4431-9bab-549dec9f5c92": {
+    "id": "5d21617f-446e-4ba4-a8d8-a02c95b597ac",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 219.37,
+        "duration_ms": 0.017,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 219.402,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "d9dd5ea4-447b-4f2d-be61-6a599cbc069d": {
+    "id": "8542333d-7494-4143-83b7-d7468f5ecfb7",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 403.24,
+        "duration_ms": 0.042,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 403.3,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "a6f8944a-c79e-4fee-ae8c-75a7a16c9a0c": {
+    "id": "4e59451a-c5a9-4fc2-b4e5-59a1b8ab1ba5",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 289.411,
+        "duration_ms": 0.019,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 289.447,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "90deb3ec-130f-40aa-a3ff-1e9a16c9214a": {
+    "id": "d79f5525-d6c3-45be-b497-d9169e5dce28",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 491.366,
+        "duration_ms": 0.019,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 491.4,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "cf5d2cc5-52ee-497b-b934-d89dbd8e2122": {
+    "id": "2fdc2e18-7066-4ec7-bc0e-b9caa97b9e37",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 217.382,
+        "duration_ms": 0.021,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 217.42,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "c1e3749e-ecd9-42f8-b36c-531e68dd11f0": {
+    "id": "0ed180ec-d134-45ac-8ea7-b966525c46f6",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 329.614,
+        "duration_ms": 0.027,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 329.946,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "f09908f1-1e14-4995-b42b-858ecf269908": {
+    "id": "f481f80d-70f9-4706-ab91-a7d7919d1382",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 91.397,
+        "duration_ms": 0.017,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 91.429,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "8a377028-bf66-46c5-b86c-3c8cf0f43aab": {
+    "id": "0db80d95-fd07-43ef-80c8-139af0f85cb0",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 150.895,
+        "duration_ms": 0.03,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 151.23,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "b9c0ca9f-3063-4127-9910-af13ea80a878": {
+    "id": "81bf3b75-7271-44b1-8e02-b39830fc063f",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 100.737,
+        "duration_ms": 0.023,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 100.778,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "a41747c6-d441-416d-bbbc-588bc16e4320": {
+    "id": "405d901b-fe84-424d-b662-138203fca97c",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 164.418,
+        "duration_ms": 0.018,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 164.453,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "c7cb945a-59e4-4068-9efd-0b9af6ca92bd": {
+    "id": "37e593d1-a90d-4d21-9a53-751f7b4efe68",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 96.156,
+        "duration_ms": 0.022,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 96.197,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "bcd35c9d-89a6-488a-a026-59363394178d": {
+    "id": "0c1fd1d3-4ae0-43e7-ae3b-bef238cf36b7",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 175.128,
+        "duration_ms": 0.023,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 175.171,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "81ec5c10-3868-4b71-a650-eea618d21401": {
+    "id": "ad781d66-b062-4585-b0f5-58a955b38645",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 81.549,
+        "duration_ms": 0.015,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 81.578,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "595a70bb-6b3e-4b3d-9573-a7880534b2f7": {
+    "id": "9ec8f4b1-900e-4a20-bd6d-ff011547f071",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 165.084,
+        "duration_ms": 0.022,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 165.124,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "88c58577-1b0b-4165-bdd7-b1ab3f310798": {
+    "id": "faa5f676-b244-4c43-95f1-c362f7a8be88",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 99.651,
+        "duration_ms": 0.018,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 99.686,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "450d4371-0811-47e7-9543-ce9bc1756e04": {
+    "id": "7ac5a753-686b-4b80-a084-7370d663a5d6",
+    "cost": null,
+    "calls": 0,
+    "spans": [
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 243.518,
+        "duration_ms": 0.06,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "parallel_limit",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32768,
+      "output": 2048
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 243.606,
+    "prompt_tokens": 0,
+    "runtime_version": "3",
+    "completion_tokens": 0
+  },
+  "4a3bd1ca-6d03-4fcc-b642-83fe7f6d7c91": {
+    "id": "8ac0ea4f-a939-44e1-b384-41408886ff40",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 308.381,
+        "duration_ms": 14.494
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 322.944,
+        "duration_ms": 9.78,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 334.744,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 69400.966,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 69735.733,
+        "duration_ms": 327.703,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": null,
+        "status": "failed",
+        "stream": false,
+        "start_ms": 70063.477,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 120118.617,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 190184.7,
+        "duration_ms": 0.025,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "ReadTimeout",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 29839,
+      "output": 1430
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 190185.327,
+    "memory_count": 0,
+    "prompt_tokens": null,
+    "runtime_version": "3",
+    "completion_tokens": null
+  },
+  "eb0edc47-17e9-4566-97e4-ed425f87a13a": {
+    "id": "5af1c46f-4cf3-4aec-bcba-7d4ecb5902f8",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 408.447,
+        "duration_ms": 3.122
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 411.586,
+        "duration_ms": 0.908,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 362,
+          "prompt_tokens": 330,
+          "completion_tokens": 32
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 412.999,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 88259.016,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.3914801463431356,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.14411256705570563,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.06013168224022631,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 88672.033,
+        "duration_ms": 69.986
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 545,
+          "prompt_tokens": 512,
+          "completion_tokens": 33
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 88742.035,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 126780.127,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 99876.744
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 215522.179,
+        "duration_ms": 0.003,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 188618.258,
+    "remaining": {
+      "input": 31926,
+      "output": 1983
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 215522.55,
+    "memory_count": 0,
+    "output_chars": 136,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 65
+  }
+}

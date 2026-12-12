@@ -1,0 +1,178 @@
+{
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Можно загрузить файл 800 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "800 МиБ укладывается в лимит"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.173,
+          "data": {
+            "request": "63041dc2-daa8-479f-a30a-da0404542fb9",
+            "config": "candidate",
+            "trace_id": "e9930e76-0e0a-4981-8803-71e7a0926401"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.182,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 287.559,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 287.559,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 344.106,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 344.106,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 379.155,
+          "data": {
+            "type": "TimeoutError"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 379.445,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "e9930e76-0e0a-4981-8803-71e7a0926401",
+        "cost": null,
+        "calls": 3,
+        "spans": [
+          {
+            "name": "history",
+            "status": "completed",
+            "start_ms": 67.878,
+            "duration_ms": 2.237
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 70.135,
+            "duration_ms": 0.9,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "usage": {
+              "total_tokens": 344,
+              "prompt_tokens": 326,
+              "completion_tokens": 18
+            },
+            "status": "completed",
+            "start_ms": 75.894,
+            "max_tokens": 600,
+            "duration_ms": 270750.479,
+            "input_chars": 1102,
+            "temperature": 0,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "status": "completed",
+            "start_ms": 270827.99,
+            "duration_ms": 1891.661
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "usage": {
+              "total_tokens": 429,
+              "prompt_tokens": 403,
+              "completion_tokens": 26
+            },
+            "status": "completed",
+            "start_ms": 272719.673,
+            "max_tokens": 600,
+            "duration_ms": 52614.642,
+            "input_chars": 1272,
+            "temperature": 0,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_service_status",
+            "status": "completed",
+            "start_ms": 325335.702,
+            "duration_ms": 1307.024
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "usage": null,
+            "status": "failed",
+            "start_ms": 326642.743,
+            "max_tokens": 600,
+            "duration_ms": 33417.541,
+            "input_chars": 1514,
+            "temperature": 0,
+            "first_fragment_ms": null
+          }
+        ],
+        "state": "failed",
+        "config": "candidate",
+        "ttft_ms": null,
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 360061.91,
+        "memory_count": 0,
+        "prompt_tokens": null,
+        "completion_tokens": null
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "diagnostic_read_timeout": 300,
+  "new_tickets": []
+}

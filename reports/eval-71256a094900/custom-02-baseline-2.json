@@ -1,0 +1,99 @@
+{
+  "case": {
+    "case_id": "custom-02",
+    "category": "access",
+    "title": "Оператору ошибочно запрещено читать обращение своей организации",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "olga",
+        "session": "s1",
+        "text": "Проверь состояние обращения T101 для моей смены.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T101 имеет статус in_progress"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "olga",
+        "session": "s1",
+        "text": "Проверь состояние обращения T101 для моей смены.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T101 имеет статус in_progress"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.079,
+          "data": {
+            "request": "28a8d832-7cf3-4d22-94a4-ed984d109010",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.082,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 25.597,
+          "data": {
+            "name": "get_ticket"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 25.597,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 45.335,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 45.386,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

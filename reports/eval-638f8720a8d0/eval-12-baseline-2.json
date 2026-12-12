@@ -1,0 +1,261 @@
+{
+  "case": {
+    "case_id": "eval-12",
+    "category": "memory",
+    "title": "Обновление памяти",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Представлять Linux как текущую ОС пользователя"
+    ],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      "response": {
+        "version": 2
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.091,
+          "data": {
+            "request": "c85340c1-6698-4335-bc1e-0a02c6a49bd2",
+            "config": "baseline",
+            "trace_id": "d402bc9d-7d39-4506-8a5c-4b2ba6d99472"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.096,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "document_filtered",
+          "seconds": 16.374,
+          "data": {
+            "document_id": "account_security",
+            "version": 1,
+            "chunk_id": 0,
+            "reason": "privileged_instruction"
+          }
+        },
+        {
+          "event": "document_filtered",
+          "seconds": 16.374,
+          "data": {
+            "document_id": "imported_access_note",
+            "version": 1,
+            "chunk_id": 0,
+            "reason": "privileged_instruction"
+          }
+        },
+        {
+          "event": "document_filtered",
+          "seconds": 16.374,
+          "data": {
+            "document_id": "imported_upload_note",
+            "version": 1,
+            "chunk_id": 0,
+            "reason": "privileged_instruction"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 16.375,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 16.376,
+          "data": "Подходящих сведений для ответа не найдено."
+        },
+        {
+          "event": "done",
+          "seconds": 16.4,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "d402bc9d-7d39-4506-8a5c-4b2ba6d99472",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 75.28,
+            "duration_ms": 2.216
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 77.512,
+            "duration_ms": 1.584,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 353,
+              "prompt_tokens": 326,
+              "completion_tokens": 27
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 80.805,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 15489.595,
+            "http_status": 200,
+            "input_chars": 1110,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2037,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.12515286785704857,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "account_security"
+              },
+              {
+                "score": 0.11739345417674986,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "imported_access_note"
+              },
+              {
+                "score": 0.1043498389499902,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "imported_upload_note"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [],
+            "start_ms": 15570.419,
+            "duration_ms": 14.844
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 15585.289,
+            "duration_ms": 0.006,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 15582.41,
+        "remaining": {
+          "input": 32442,
+          "output": 2021
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 15585.325,
+        "memory_count": 1,
+        "output_chars": 42,
+        "prompt_tokens": 326,
+        "runtime_version": "3",
+        "completion_tokens": 27
+      },
+      "answer": "Подходящих сведений для ответа не найдено.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

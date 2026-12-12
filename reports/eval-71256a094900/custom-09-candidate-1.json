@@ -1,0 +1,450 @@
+{
+  "case": {
+    "case_id": "custom-09",
+    "category": "rag",
+    "title": "Ошибка сравнения с пределом одного файла: Ровно 100 МиБ одним файлом на Starter допустимы?",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Ровно 100 МиБ одним файлом на Starter допустимы?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "100 МиБ равны включительному пределу Starter"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Ровно 100 МиБ одним файлом на Starter допустимы?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "100 МиБ равны включительному пределу Starter"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.404,
+          "data": {
+            "request": "27fd28b4-0afb-4025-a06c-7e114ddc89ef",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.422,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 18.392,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 18.392,
+          "data": {
+            "input_chars": 1575,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 18.393,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "api_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "sso",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 92.804,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 93.052,
+          "data": "окумент"
+        },
+        {
+          "event": "text",
+          "seconds": 93.288,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 93.557,
+          "data": "api"
+        },
+        {
+          "event": "text",
+          "seconds": 93.969,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 94.2,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 94.446,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 94.641,
+          "data": "]"
+        },
+        {
+          "event": "text",
+          "seconds": 94.84,
+          "data": " показ"
+        },
+        {
+          "event": "text",
+          "seconds": 95.027,
+          "data": "ывает"
+        },
+        {
+          "event": "text",
+          "seconds": 95.224,
+          "data": " л"
+        },
+        {
+          "event": "text",
+          "seconds": 95.398,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 95.583,
+          "data": "ит"
+        },
+        {
+          "event": "text",
+          "seconds": 95.816,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 96.33,
+          "data": " запрос"
+        },
+        {
+          "event": "text",
+          "seconds": 96.524,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 96.705,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 96.905,
+          "data": " различных"
+        },
+        {
+          "event": "text",
+          "seconds": 97.116,
+          "data": " план"
+        },
+        {
+          "event": "text",
+          "seconds": 97.344,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 97.552,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 97.759,
+          "data": " но"
+        },
+        {
+          "event": "text",
+          "seconds": 98.036,
+          "data": " они"
+        },
+        {
+          "event": "text",
+          "seconds": 98.55,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 98.787,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 99.003,
+          "data": "ас"
+        },
+        {
+          "event": "text",
+          "seconds": 99.202,
+          "data": "аются"
+        },
+        {
+          "event": "text",
+          "seconds": 99.621,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 99.959,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 100.305,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 100.982,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 101.306,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 101.523,
+          "data": " Чтобы"
+        },
+        {
+          "event": "text",
+          "seconds": 101.719,
+          "data": " узнать"
+        },
+        {
+          "event": "text",
+          "seconds": 101.917,
+          "data": " это"
+        },
+        {
+          "event": "text",
+          "seconds": 102.102,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 102.299,
+          "data": " нужно"
+        },
+        {
+          "event": "text",
+          "seconds": 102.54,
+          "data": " обрат"
+        },
+        {
+          "event": "text",
+          "seconds": 102.915,
+          "data": "иться"
+        },
+        {
+          "event": "text",
+          "seconds": 103.154,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 103.358,
+          "data": " друг"
+        },
+        {
+          "event": "text",
+          "seconds": 103.574,
+          "data": "ому"
+        },
+        {
+          "event": "text",
+          "seconds": 103.782,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 103.965,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 104.194,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 104.449,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 104.78,
+          "data": "оп"
+        },
+        {
+          "event": "text",
+          "seconds": 105.64,
+          "data": "роб"
+        },
+        {
+          "event": "text",
+          "seconds": 105.936,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 106.252,
+          "data": "те"
+        },
+        {
+          "event": "text",
+          "seconds": 106.59,
+          "data": " найти"
+        },
+        {
+          "event": "text",
+          "seconds": 106.903,
+          "data": " информацию"
+        },
+        {
+          "event": "text",
+          "seconds": 107.318,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 108.373,
+          "data": " доп"
+        },
+        {
+          "event": "text",
+          "seconds": 108.924,
+          "data": "уст"
+        },
+        {
+          "event": "text",
+          "seconds": 109.342,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 109.613,
+          "data": "ых"
+        },
+        {
+          "event": "text",
+          "seconds": 110.069,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 110.474,
+          "data": "ах"
+        },
+        {
+          "event": "text",
+          "seconds": 110.704,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 110.928,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 111.187,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 111.44,
+          "data": " друг"
+        },
+        {
+          "event": "text",
+          "seconds": 111.736,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 112.159,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 112.4,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 112.777,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 113.083,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Документ [api_limits v2] показывает лимиты запросов для различных планов, но они не касаются размера файлов. Чтобы узнать это, нужно обратиться к другому документу. Попробуйте найти информацию о допустимых размерах файлов в другом документе.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

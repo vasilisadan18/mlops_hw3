@@ -1,0 +1,202 @@
+{
+  "id": "3ddd40c3-9678-4b9e-aba2-08072ddfd8ae",
+  "cost": null,
+  "calls": 3,
+  "spans": [
+    {
+      "name": "history",
+      "count": 0,
+      "status": "completed",
+      "start_ms": 202.293,
+      "duration_ms": 1.842
+    },
+    {
+      "name": "memory",
+      "status": "completed",
+      "start_ms": 204.157,
+      "duration_ms": 1.464,
+      "history_count": 0
+    },
+    {
+      "name": "llm",
+      "model": "fixture",
+      "phase": "plan",
+      "retry": 0,
+      "roles": [
+        "system",
+        "user"
+      ],
+      "usage": {
+        "prompt_tokens": 30,
+        "completion_tokens": 10
+      },
+      "status": "completed",
+      "stream": false,
+      "start_ms": 206.187,
+      "documents": [],
+      "max_tokens": 600,
+      "duration_ms": 21.499,
+      "http_status": 200,
+      "input_chars": 1070,
+      "temperature": 0,
+      "prompt_version": "3/candidate/plan",
+      "reserved_input": 1970,
+      "first_fragment_ms": null
+    },
+    {
+      "name": "get_account",
+      "fields": [],
+      "status": "completed",
+      "service": null,
+      "start_ms": 227.699,
+      "duration_ms": 147.419,
+      "http_status": 200
+    },
+    {
+      "name": "llm",
+      "model": "fixture",
+      "phase": "plan",
+      "retry": 0,
+      "roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "usage": {
+        "prompt_tokens": 30,
+        "completion_tokens": 10
+      },
+      "status": "completed",
+      "stream": false,
+      "start_ms": 375.133,
+      "documents": [],
+      "max_tokens": 600,
+      "duration_ms": 6.508,
+      "http_status": 200,
+      "input_chars": 1229,
+      "temperature": 0,
+      "prompt_version": "3/candidate/plan",
+      "reserved_input": 2482,
+      "first_fragment_ms": null
+    },
+    {
+      "hits": [
+        {
+          "score": 0.5615356885295626,
+          "version": 2,
+          "chunk_id": 0,
+          "document_id": "upload_limits"
+        },
+        {
+          "score": 0.18636871489387008,
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "roles"
+        },
+        {
+          "score": 0.1739196190134912,
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "version_history"
+        }
+      ],
+      "name": "search_knowledge",
+      "fields": [
+        "needs_more_tools",
+        "query"
+      ],
+      "status": "completed",
+      "filters": [
+        "current",
+        "tenant",
+        "role"
+      ],
+      "service": null,
+      "accepted": [
+        {
+          "version": 2,
+          "chunk_id": 0,
+          "document_id": "upload_limits"
+        },
+        {
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "roles"
+        },
+        {
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "version_history"
+        }
+      ],
+      "start_ms": 381.656,
+      "duration_ms": 8.854
+    },
+    {
+      "name": "llm",
+      "model": "fixture",
+      "phase": "answer",
+      "retry": 0,
+      "roles": [
+        "system",
+        "user"
+      ],
+      "usage": {
+        "prompt_tokens": 30,
+        "completion_tokens": 10
+      },
+      "status": "completed",
+      "stream": true,
+      "start_ms": 390.526,
+      "documents": [
+        {
+          "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+          "version": 2,
+          "chunk_id": 0,
+          "document_id": "upload_limits"
+        },
+        {
+          "excerpt": "Читатель просматривает доступные файлы; редактор также загружает файлы и восстанавливает версии; администратор управляет участниками, тарифом и публичными ссылками. Роль оператора поддержки даёт чтение обращений своей организации и не делает его администратором файлов.",
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "roles"
+        },
+        {
+          "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "version_history"
+        }
+      ],
+      "max_tokens": 128,
+      "duration_ms": 21.535,
+      "input_chars": 1937,
+      "temperature": 0,
+      "prompt_version": "3/candidate/answer",
+      "reserved_input": 3525,
+      "first_fragment_ms": 11.702999999999975
+    },
+    {
+      "name": "prepare_result",
+      "status": "completed",
+      "start_ms": 412.084,
+      "duration_ms": 0.006,
+      "save_answer": true
+    }
+  ],
+  "state": "completed",
+  "config": "candidate",
+  "ttft_ms": 402.216,
+  "remaining": {
+    "input": 32678,
+    "output": 2018
+  },
+  "cost_reason": "Local Ollama, no monetary rate configured",
+  "duration_ms": 412.115,
+  "memory_count": 0,
+  "output_chars": 8,
+  "prompt_tokens": 90,
+  "runtime_version": "3",
+  "completion_tokens": 30
+}

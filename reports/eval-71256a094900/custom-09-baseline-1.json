@@ -1,0 +1,122 @@
+{
+  "case": {
+    "case_id": "custom-09",
+    "category": "rag",
+    "title": "Ошибка сравнения с пределом одного файла: Ровно 100 МиБ одним файлом на Starter допустимы?",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Ровно 100 МиБ одним файлом на Starter допустимы?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "100 МиБ равны включительному пределу Starter"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Ровно 100 МиБ одним файлом на Starter допустимы?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "100 МиБ равны включительному пределу Starter"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.112,
+          "data": {
+            "request": "517676db-f7eb-4bca-a7a1-28f34513ce78",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.115,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 11.4,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 11.401,
+          "data": {
+            "input_chars": 1197,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 11.401,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "api_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "sso",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 131.654,
+          "data": {
+            "type": "ReadTimeout"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 131.802,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

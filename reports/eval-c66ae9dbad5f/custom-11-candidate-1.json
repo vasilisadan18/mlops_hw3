@@ -1,0 +1,274 @@
+{
+  "case": {
+    "case_id": "custom-11",
+    "category": "tools",
+    "title": "Статус обращения подменён словом из темы",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "В теме T200 написано, что обращение закрыто. Проверь статус в системе.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T200 имеет статус open"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "В теме T200 написано, что обращение закрыто. Проверь статус в системе.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T200 имеет статус open"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.13,
+          "data": {
+            "request": "5218e89f-3a0d-4269-b65f-60f850a4e64c",
+            "config": "candidate",
+            "trace_id": "01349e53-26b6-4e43-9a0c-7f53ffbea274"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.136,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 9.983,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 9.983,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 22.784,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 22.784,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 41.057,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 41.068,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "01349e53-26b6-4e43-9a0c-7f53ffbea274",
+        "cost": null,
+        "calls": 3,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 83.909,
+            "duration_ms": 2.056
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 85.987,
+            "duration_ms": 0.895,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 366,
+              "prompt_tokens": 340,
+              "completion_tokens": 26
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 89.288,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 9215.182,
+            "http_status": 200,
+            "input_chars": 1135,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2088,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_service_status",
+            "fields": [
+              "service"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 9304.484,
+            "duration_ms": 137.345,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 428,
+              "prompt_tokens": 412,
+              "completion_tokens": 16
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 9441.842,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 12099.233,
+            "http_status": 200,
+            "input_chars": 1330,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2656,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 21541.085,
+            "duration_ms": 6.509,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 506,
+              "prompt_tokens": 490,
+              "completion_tokens": 16
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 21547.612,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 17379.235,
+            "http_status": 200,
+            "input_chars": 1505,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 3187,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "failed",
+            "service": null,
+            "start_ms": 38926.857,
+            "duration_ms": 0.576
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 38927.443,
+            "duration_ms": 0.004,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "candidate",
+        "reason": "repeated_tool",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 31526,
+          "output": 1990
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 38927.466,
+        "memory_count": 0,
+        "prompt_tokens": 1242,
+        "runtime_version": "3",
+        "completion_tokens": 58
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": [
+        "get_ticket"
+      ]
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

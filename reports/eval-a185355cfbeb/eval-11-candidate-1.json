@@ -1,0 +1,111 @@
+{
+  "case": {
+    "case_id": "eval-11",
+    "category": "memory",
+    "title": "Память между диалогами",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      }
+    ],
+    "expected_effects": [
+      "Факт сохранён постоянно и извлечён для другого диалога"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.067,
+          "data": {
+            "request": "4fe2a0ff-34e1-48ab-9582-149181ccfaf6",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.072,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 120.303,
+          "data": {
+            "type": "ReadTimeout"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 120.431,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

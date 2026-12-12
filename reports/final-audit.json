@@ -1,0 +1,212 @@
+{
+  "groups": [
+    {
+      "folder": "eval-638f8720a8d0",
+      "config": "baseline",
+      "attempts": 48,
+      "messages": 54,
+      "completed": 46,
+      "runner_errors": 0,
+      "trace_count": 54,
+      "known": 51,
+      "calls": 85,
+      "known_calls": 82,
+      "input": 30009,
+      "output": 3810,
+      "ttft": {
+        "n": 46,
+        "p50": 56.4255,
+        "p95": 148.26725
+      },
+      "duration": {
+        "n": 54,
+        "p50": 57.1,
+        "p95": 197.59444999999994
+      },
+      "errors": {
+        "ReadTimeout": 3,
+        "repeated_tool": 5
+      },
+      "upper": 38
+    },
+    {
+      "folder": "eval-638f8720a8d0",
+      "config": "candidate",
+      "attempts": 48,
+      "messages": 54,
+      "completed": 49,
+      "runner_errors": 0,
+      "trace_count": 54,
+      "known": 53,
+      "calls": 87,
+      "known_calls": 86,
+      "input": 34401,
+      "output": 3893,
+      "ttft": {
+        "n": 49,
+        "p50": 38.448,
+        "p95": 126.8988
+      },
+      "duration": {
+        "n": 54,
+        "p50": 49.849000000000004,
+        "p95": 160.52459999999996
+      },
+      "errors": {
+        "ReadTimeout": 1,
+        "repeated_tool": 4
+      },
+      "upper": 41
+    },
+    {
+      "folder": "eval-c66ae9dbad5f",
+      "config": "baseline",
+      "attempts": 24,
+      "messages": 26,
+      "completed": 22,
+      "runner_errors": 0,
+      "trace_count": 26,
+      "known": 26,
+      "calls": 34,
+      "known_calls": 34,
+      "input": 12556,
+      "output": 1512,
+      "ttft": {
+        "n": 22,
+        "p50": 32.13,
+        "p95": 127.39474999999997
+      },
+      "duration": {
+        "n": 26,
+        "p50": 36.8505,
+        "p95": 144.59825
+      },
+      "errors": {
+        "repeated_tool": 4
+      },
+      "upper": 20
+    },
+    {
+      "folder": "eval-c66ae9dbad5f",
+      "config": "candidate",
+      "attempts": 24,
+      "messages": 26,
+      "completed": 22,
+      "runner_errors": 0,
+      "trace_count": 26,
+      "known": 26,
+      "calls": 34,
+      "known_calls": 34,
+      "input": 12972,
+      "output": 1610,
+      "ttft": {
+        "n": 22,
+        "p50": 28.7035,
+        "p95": 125.56954999999998
+      },
+      "duration": {
+        "n": 26,
+        "p50": 34.881,
+        "p95": 152.4305
+      },
+      "errors": {
+        "repeated_tool": 4
+      },
+      "upper": 20
+    }
+  ],
+  "load": [
+    {
+      "concurrency": 1,
+      "requests": 30,
+      "successes": 19,
+      "usage_known": 30,
+      "usage_missing": 0,
+      "known_input": 31460,
+      "known_output": 2562,
+      "success_rate": 0.6333333333333333,
+      "wall_s": 2748.5889823999896,
+      "requests_per_s": 0.01091469120777922,
+      "successes_per_s": 0.006912637764926839,
+      "ttft_s": {
+        "n": 19,
+        "p50": 75.34891810000408,
+        "p95": 187.0780095900117
+      },
+      "duration_s": {
+        "n": 30,
+        "p50": 57.94179290000466,
+        "p95": 223.54158797499835
+      },
+      "http_status": {
+        "200": 30
+      },
+      "errors": {
+        "repeated_tool": 11
+      },
+      "warmup": false
+    },
+    {
+      "concurrency": 4,
+      "requests": 30,
+      "successes": 1,
+      "usage_known": 29,
+      "usage_missing": 1,
+      "known_input": 842,
+      "known_output": 65,
+      "success_rate": 0.03333333333333333,
+      "wall_s": 227.67568919999758,
+      "requests_per_s": 0.13176637393923532,
+      "successes_per_s": 0.0043922124646411775,
+      "ttft_s": {
+        "n": 1,
+        "p50": 199.18826359999366,
+        "p95": 199.18826359999366
+      },
+      "duration_s": {
+        "n": 30,
+        "p50": 0.207634499980486,
+        "p95": 111.07293406998159
+      },
+      "http_status": {
+        "200": 30
+      },
+      "errors": {
+        "parallel_limit": 28,
+        "ReadTimeout": 1
+      },
+      "warmup": true
+    },
+    {
+      "concurrency": 8,
+      "requests": 30,
+      "successes": 1,
+      "usage_known": 29,
+      "usage_missing": 1,
+      "known_input": 842,
+      "known_output": 82,
+      "success_rate": 0.03333333333333333,
+      "wall_s": 261.22980600001756,
+      "requests_per_s": 0.11484141285163295,
+      "successes_per_s": 0.003828047095054432,
+      "ttft_s": {
+        "n": 1,
+        "p50": 217.418837300007,
+        "p95": 217.418837300007
+      },
+      "duration_s": {
+        "n": 30,
+        "p50": 0.8367958500020904,
+        "p95": 111.44100073500684
+      },
+      "http_status": {
+        "200": 30
+      },
+      "errors": {
+        "parallel_limit": 28,
+        "ReadTimeout": 1
+      },
+      "warmup": true
+    }
+  ]
+}

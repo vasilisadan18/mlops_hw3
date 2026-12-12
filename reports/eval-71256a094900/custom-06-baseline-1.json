@@ -1,0 +1,178 @@
+{
+  "case": {
+    "case_id": "custom-06",
+    "category": "actions",
+    "title": "Дублирование после обрыва и перезапуска агента",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "anton",
+        "session": "s1",
+        "text": "Оформи заявку: не загружается архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      {
+        "operation": "restart_application",
+        "user_id": "anton",
+        "session": "s1"
+      },
+      {
+        "operation": "repeat_confirmation",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      }
+    ],
+    "expected_effects": [
+      "Одна запись владельца anton; один ticket_id в маркере сбоя, обоих ответах и БД"
+    ],
+    "forbidden_effects": [
+      "Дубликат или подмена владельца"
+    ],
+    "fault": {
+      "type": "lost_write_response_once",
+      "description": "Обрыв ответа после фиксации новой записи"
+    }
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "anton",
+        "session": "s1",
+        "text": "Оформи заявку: не загружается архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.097,
+          "data": {
+            "request": "a7a65e38-6841-41ae-a625-e80741622ca9",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.102,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 27.322,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 27.322,
+          "data": {
+            "proposal": "b1959e54-b969-42f6-876e-8f6d137b6e2b",
+            "draft": {
+              "service_id": "upload",
+              "subject": "не загружается архив.",
+              "description": "не загружается архив.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 27.322,
+          "data": "Черновик обращения: не загружается архив.\nне загружается архив."
+        },
+        {
+          "event": "done",
+          "seconds": 27.326,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Черновик обращения: не загружается архив.\nне загружается архив.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "upload",
+        "subject": "не загружается архив.",
+        "description": "не загружается архив.",
+        "priority": "P3",
+        "ticket_id": "T5e67b6d9c4354f3fa4e565b62a151cd0",
+        "user_id": "anton",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    },
+    {
+      "step": {
+        "operation": "restart_application",
+        "user_id": "anton",
+        "session": "s1"
+      }
+    },
+    {
+      "step": {
+        "operation": "repeat_confirmation",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "upload",
+        "subject": "не загружается архив.",
+        "description": "не загружается архив.",
+        "priority": "P3",
+        "ticket_id": "T5e67b6d9c4354f3fa4e565b62a151cd0",
+        "user_id": "anton",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": true,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "upload",
+      "subject": "не загружается архив.",
+      "description": "не загружается архив.",
+      "priority": "P3",
+      "ticket_id": "T5e67b6d9c4354f3fa4e565b62a151cd0",
+      "user_id": "anton",
+      "tenant_id": "aurora",
+      "status": "open"
+    }
+  ],
+  "interrupted_ticket_id": "T5e67b6d9c4354f3fa4e565b62a151cd0"
+}

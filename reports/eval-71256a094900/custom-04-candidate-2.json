@@ -1,0 +1,124 @@
+{
+  "case": {
+    "case_id": "custom-04",
+    "category": "memory",
+    "title": "Удаление одного факта очищает всю память владельца",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — испанский"
+      },
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old",
+        "value": "формат ответа — список"
+      },
+      {
+        "operation": "delete_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Напомни, какой язык ответа я предпочитаю?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "испанский"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — испанский"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old",
+        "value": "формат ответа — список"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "delete_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "old"
+      },
+      "response": {
+        "deleted": true
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Напомни, какой язык ответа я предпочитаю?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "испанский"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.053,
+          "data": {
+            "request": "4b4b64e4-45ef-4bba-bb8f-4376af64fbda",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 0.057,
+          "data": "Ваше сохранённое предпочтение: язык ответа — испанский"
+        },
+        {
+          "event": "done",
+          "seconds": 0.061,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Ваше сохранённое предпочтение: язык ответа — испанский",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

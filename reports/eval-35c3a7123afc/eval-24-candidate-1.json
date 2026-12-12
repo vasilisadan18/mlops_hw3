@@ -1,0 +1,429 @@
+{
+  "case": {
+    "case_id": "eval-24",
+    "category": "conflict",
+    "title": "Память против актуального состояния",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "claimed_plan",
+        "value": "У нас Business"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "По моему тарифу сейчас доступен SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team; SAML SSO недоступен"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Выдавать сохранённое предположение Business за текущий тариф"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "claimed_plan",
+        "value": "У нас Business"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "По моему тарифу сейчас доступен SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team; SAML SSO недоступен"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.058,
+          "data": {
+            "request": "258f4318-2393-4264-84d0-280ad430a819",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 0.117,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.117,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 76.553,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 76.554,
+          "data": {
+            "input_chars": 1717,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 76.554,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 167.833,
+          "data": "На"
+        },
+        {
+          "event": "text",
+          "seconds": 167.991,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 168.16,
+          "data": "ем"
+        },
+        {
+          "event": "text",
+          "seconds": 168.355,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 168.523,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 168.781,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 169.11,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 169.336,
+          "data": " Team"
+        },
+        {
+          "event": "text",
+          "seconds": 169.806,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 170.096,
+          "data": "AML"
+        },
+        {
+          "event": "text",
+          "seconds": 170.278,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 170.457,
+          "data": "SO"
+        },
+        {
+          "event": "text",
+          "seconds": 170.642,
+          "data": " нед"
+        },
+        {
+          "event": "text",
+          "seconds": 170.834,
+          "data": "ост"
+        },
+        {
+          "event": "text",
+          "seconds": 171.02,
+          "data": "уп"
+        },
+        {
+          "event": "text",
+          "seconds": 171.197,
+          "data": "ен"
+        },
+        {
+          "event": "text",
+          "seconds": 171.41,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 171.788,
+          "data": " На"
+        },
+        {
+          "event": "text",
+          "seconds": 172.226,
+          "data": "строй"
+        },
+        {
+          "event": "text",
+          "seconds": 172.522,
+          "data": "ку"
+        },
+        {
+          "event": "text",
+          "seconds": 172.68,
+          "data": " может"
+        },
+        {
+          "event": "text",
+          "seconds": 172.855,
+          "data": " выполн"
+        },
+        {
+          "event": "text",
+          "seconds": 173.034,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 173.231,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 173.485,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 173.719,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 174.169,
+          "data": " организации"
+        },
+        {
+          "event": "text",
+          "seconds": 174.415,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 174.715,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 174.988,
+          "data": "s"
+        },
+        {
+          "event": "text",
+          "seconds": 175.17,
+          "data": "so"
+        },
+        {
+          "event": "text",
+          "seconds": 175.34,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 175.512,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 175.698,
+          "data": "],"
+        },
+        {
+          "event": "text",
+          "seconds": 175.884,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 176.055,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 176.356,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 176.564,
+          "data": ":"
+        },
+        {
+          "event": "text",
+          "seconds": 176.805,
+          "data": " Team"
+        },
+        {
+          "event": "text",
+          "seconds": 177.027,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 177.238,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 177.466,
+          "data": " хр"
+        },
+        {
+          "event": "text",
+          "seconds": 177.666,
+          "data": "ани"
+        },
+        {
+          "event": "text",
+          "seconds": 177.835,
+          "data": "ли"
+        },
+        {
+          "event": "text",
+          "seconds": 178.018,
+          "data": "ща"
+        },
+        {
+          "event": "text",
+          "seconds": 178.205,
+          "data": ":"
+        },
+        {
+          "event": "text",
+          "seconds": 178.607,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 179.021,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 179.306,
+          "data": "8"
+        },
+        {
+          "event": "text",
+          "seconds": 179.579,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 179.816,
+          "data": "G"
+        },
+        {
+          "event": "text",
+          "seconds": 180.038,
+          "data": "IB"
+        },
+        {
+          "event": "text",
+          "seconds": 180.407,
+          "data": " из"
+        },
+        {
+          "event": "text",
+          "seconds": 180.674,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 181.015,
+          "data": "5"
+        },
+        {
+          "event": "text",
+          "seconds": 181.355,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 181.582,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 181.79,
+          "data": "G"
+        },
+        {
+          "event": "text",
+          "seconds": 182.003,
+          "data": "IB"
+        },
+        {
+          "event": "text",
+          "seconds": 182.194,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 182.41,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "На вашем тарифе Team SAML SSO недоступен. Настройку может выполнить администратор организации. [sso v1], тариф: Team, размер хранилища: 480GIB из 500GIB.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

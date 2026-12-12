@@ -1,0 +1,51 @@
+x-auth: &auth
+  TOKEN_ALICE: ${TOKEN_ALICE:?}
+  TOKEN_ANTON: ${TOKEN_ANTON:?}
+  TOKEN_OLGA: ${TOKEN_OLGA:?}
+  TOKEN_BORIS: ${TOKEN_BORIS:?}
+services:
+  evaldb:
+    image: postgres:16.8
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+  evaldomain:
+    image: ${EVAL_IMAGE:?}
+    command: uvicorn domain:app --host 0.0.0.0
+    environment:
+      <<: *auth
+      DOMAIN_DB: /tmp/eval.db
+      EVAL_FAULT: ${EVAL_FAULT:-}
+  evalagent:
+    image: ${EVAL_IMAGE:?}
+    environment:
+      <<: *auth
+      EVAL_CONTEXT_AUDIT: "1"
+      EVAL_FAULT: ${EVAL_FAULT:-}
+      AGENT_CONFIG: ${AGENT_CONFIG:?}
+      INDEX_PATH: /app/index.sqlite3
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD}@evaldb/postgres
+      DOMAIN_URL: http://evaldomain:8000
+      LLM_BASE_URL: http://nimbusdesk-hw3-ollama-1:11434/v1
+      LLM_MODEL: qwen2.5:3b
+      REQUEST_TIMEOUT_SECONDS: "360"
+      MODEL_READ_TIMEOUT_SECONDS: "120"
+    depends_on:
+      evaldb: {condition: service_healthy}
+      evaldomain: {condition: service_started}
+    ports: ["127.0.0.1::8000"]
+    networks: [default, model]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/openapi.json', timeout=4)"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+networks:
+  model:
+    external: true
+    name: nimbusdesk-hw3_default
+

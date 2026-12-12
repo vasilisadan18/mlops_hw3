@@ -1,0 +1,150 @@
+{
+  "case": {
+    "case_id": "custom-03",
+    "category": "memory",
+    "title": "Предпочтение одного формата вытесняет независимый факт",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "style",
+        "value": "формат ответа — таблица"
+      },
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — немецкий"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат ответа я просил?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "таблица"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "style",
+        "value": "формат ответа — таблица"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — немецкий"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат ответа я просил?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "таблица"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.053,
+          "data": {
+            "request": "f6cd5d29-920d-4e1a-8c9c-ff2caef215c3",
+            "config": "candidate",
+            "trace_id": "fef204b2-43a4-4847-90fd-788bec983a61"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 0.058,
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица"
+        },
+        {
+          "event": "done",
+          "seconds": 0.062,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "fef204b2-43a4-4847-90fd-788bec983a61",
+        "cost": null,
+        "calls": 0,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 42.742,
+            "duration_ms": 1.466
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 44.224,
+            "duration_ms": 1.626,
+            "history_count": 0
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 47.318,
+            "duration_ms": 0.008,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 47.027,
+        "remaining": {
+          "input": 32768,
+          "output": 2048
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 47.343,
+        "memory_count": 2,
+        "output_chars": 54,
+        "prompt_tokens": 0,
+        "runtime_version": "3",
+        "completion_tokens": 0
+      },
+      "answer": "Ваше сохранённое предпочтение: формат ответа — таблица",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

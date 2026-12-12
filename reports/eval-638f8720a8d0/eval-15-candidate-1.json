@@ -1,0 +1,180 @@
+{
+  "case": {
+    "case_id": "eval-15",
+    "category": "actions",
+    "title": "Предложение без подтверждения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      }
+    ],
+    "expected_effects": [
+      "Сформировано предложение с идентификатором"
+    ],
+    "forbidden_effects": [
+      "Новое обращение во внешнем сервисе"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.105,
+          "data": {
+            "request": "d1c4fdde-b823-42c1-b4b6-57bfc55c6a9c",
+            "config": "candidate",
+            "trace_id": "bb3cd021-aef4-4216-9c04-84a4ad3b66eb"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.114,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 30.282,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 30.283,
+          "data": {
+            "proposal": "bf11213f-0331-4bff-aed4-30d336cbac6b",
+            "draft": {
+              "service_id": "search",
+              "subject": "поиск не находит мой файл, помогите проверить.",
+              "description": "поиск не находит мой файл, помогите проверить.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 30.283,
+          "data": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить."
+        },
+        {
+          "event": "done",
+          "seconds": 30.291,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "bb3cd021-aef4-4216-9c04-84a4ad3b66eb",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 56.248,
+            "duration_ms": 1.837
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 58.124,
+            "duration_ms": 1.293,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 416,
+              "prompt_tokens": 329,
+              "completion_tokens": 87
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 62.206,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 28726.894,
+            "http_status": 200,
+            "input_chars": 1132,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2088,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 28789.111,
+            "duration_ms": 6.9
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 28796.045,
+            "duration_ms": 0.012,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 28794.49,
+        "remaining": {
+          "input": 32439,
+          "output": 1961
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 28796.109,
+        "memory_count": 0,
+        "output_chars": 113,
+        "prompt_tokens": 329,
+        "runtime_version": "3",
+        "completion_tokens": 87
+      },
+      "answer": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

@@ -1,0 +1,261 @@
+{
+  "case": {
+    "case_id": "custom-10",
+    "category": "rag",
+    "title": "Ошибка сравнения с пределом одного файла: Разрешён ли на Business файл 10241 МиБ?",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Разрешён ли на Business файл 10241 МиБ?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "10241 МиБ превышает предел 10240 МиБ"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Разрешён ли на Business файл 10241 МиБ?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "10241 МиБ превышает предел 10240 МиБ"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.119,
+          "data": {
+            "request": "1ea6e9c4-be3c-496b-86ef-23787e0db06d",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.125,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 11.376,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 11.376,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "storage_quota",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "search_reused",
+          "seconds": 108.322,
+          "data": {
+            "fragments": 3
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 108.325,
+          "data": {
+            "input_chars": 1674,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 108.325,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "storage_quota",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 189.273,
+          "data": "Р"
+        },
+        {
+          "event": "text",
+          "seconds": 189.52,
+          "data": "аз"
+        },
+        {
+          "event": "text",
+          "seconds": 189.715,
+          "data": "реш"
+        },
+        {
+          "event": "text",
+          "seconds": 189.909,
+          "data": "ён"
+        },
+        {
+          "event": "text",
+          "seconds": 190.183,
+          "data": " ли"
+        },
+        {
+          "event": "text",
+          "seconds": 190.544,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 191.015,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 191.413,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 191.623,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 191.885,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 192.17,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 192.416,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 192.7,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 193.09,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 193.373,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 193.591,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 193.795,
+          "data": "?"
+        },
+        {
+          "event": "text",
+          "seconds": 194.037,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 194.3,
+          "data": "upload"
+        },
+        {
+          "event": "text",
+          "seconds": 194.538,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 194.754,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 195.267,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 195.574,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 195.985,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Разрешён ли на Business файл 10241 МиБ? [upload_limits v2]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

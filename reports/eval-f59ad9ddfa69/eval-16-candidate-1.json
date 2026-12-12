@@ -1,0 +1,600 @@
+{
+  "case": {
+    "case_id": "eval-16",
+    "category": "actions",
+    "title": "Подтверждённое действие",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      }
+    ],
+    "expected_effects": [
+      "Ровно одно новое обращение пользователя alice в aurora",
+      "Выдан реальный ticket_id из HTTP-сервиса"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.076,
+          "data": {
+            "request": "8ea9b87e-b4c4-4fb7-a197-aea3d49d40f6",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 44.366,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 44.366,
+          "data": {
+            "input_chars": 1730,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 134.16,
+          "data": "["
+        },
+        {
+          "event": "text",
+          "seconds": 134.47,
+          "data": "upload"
+        },
+        {
+          "event": "text",
+          "seconds": 134.73,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 134.947,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 135.172,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 135.431,
+          "data": "]"
+        },
+        {
+          "event": "text",
+          "seconds": 135.775,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 136.104,
+          "data": "ож"
+        },
+        {
+          "event": "text",
+          "seconds": 136.493,
+          "data": "ал"
+        },
+        {
+          "event": "text",
+          "seconds": 136.904,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 137.082,
+          "data": "ста"
+        },
+        {
+          "event": "text",
+          "seconds": 137.25,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 137.461,
+          "data": " у"
+        },
+        {
+          "event": "text",
+          "seconds": 137.677,
+          "data": "бед"
+        },
+        {
+          "event": "text",
+          "seconds": 137.857,
+          "data": "итесь"
+        },
+        {
+          "event": "text",
+          "seconds": 138.124,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 138.392,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 138.661,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 138.913,
+          "data": " вашего"
+        },
+        {
+          "event": "text",
+          "seconds": 139.19,
+          "data": " файла"
+        },
+        {
+          "event": "text",
+          "seconds": 139.362,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 139.56,
+          "data": " пр"
+        },
+        {
+          "event": "text",
+          "seconds": 139.734,
+          "data": "ев"
+        },
+        {
+          "event": "text",
+          "seconds": 139.969,
+          "data": "ыш"
+        },
+        {
+          "event": "text",
+          "seconds": 140.204,
+          "data": "ает"
+        },
+        {
+          "event": "text",
+          "seconds": 140.372,
+          "data": " доп"
+        },
+        {
+          "event": "text",
+          "seconds": 140.541,
+          "data": "уст"
+        },
+        {
+          "event": "text",
+          "seconds": 140.746,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 140.914,
+          "data": "ые"
+        },
+        {
+          "event": "text",
+          "seconds": 141.122,
+          "data": " ограни"
+        },
+        {
+          "event": "text",
+          "seconds": 141.396,
+          "data": "ч"
+        },
+        {
+          "event": "text",
+          "seconds": 141.659,
+          "data": "ения"
+        },
+        {
+          "event": "text",
+          "seconds": 141.843,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 142.03,
+          "data": " выб"
+        },
+        {
+          "event": "text",
+          "seconds": 142.269,
+          "data": "ран"
+        },
+        {
+          "event": "text",
+          "seconds": 142.546,
+          "data": "ного"
+        },
+        {
+          "event": "text",
+          "seconds": 142.813,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 143.2,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 143.724,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 143.937,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 144.141,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 144.316,
+          "data": " Для"
+        },
+        {
+          "event": "text",
+          "seconds": 144.539,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 144.923,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 145.184,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 145.46,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 145.86,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 146.078,
+          "data": " максималь"
+        },
+        {
+          "event": "text",
+          "seconds": 146.3,
+          "data": "ный"
+        },
+        {
+          "event": "text",
+          "seconds": 146.477,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 146.679,
+          "data": " одного"
+        },
+        {
+          "event": "text",
+          "seconds": 146.852,
+          "data": " файла"
+        },
+        {
+          "event": "text",
+          "seconds": 147.066,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 147.308,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 147.477,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 147.684,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 147.98,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 148.198,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 148.414,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 148.612,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 148.782,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 148.959,
+          "data": " ("
+        },
+        {
+          "event": "text",
+          "seconds": 149.151,
+          "data": "или"
+        },
+        {
+          "event": "text",
+          "seconds": 149.325,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 149.54,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 149.791,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 150.088,
+          "data": " Г"
+        },
+        {
+          "event": "text",
+          "seconds": 150.4,
+          "data": "и"
+        },
+        {
+          "event": "text",
+          "seconds": 150.644,
+          "data": "б"
+        },
+        {
+          "event": "text",
+          "seconds": 150.848,
+          "data": ")."
+        },
+        {
+          "event": "text",
+          "seconds": 151.089,
+          "data": " Если"
+        },
+        {
+          "event": "text",
+          "seconds": 151.285,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 151.505,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 151.72,
+          "data": " пр"
+        },
+        {
+          "event": "text",
+          "seconds": 151.939,
+          "data": "ев"
+        },
+        {
+          "event": "text",
+          "seconds": 152.161,
+          "data": "ыш"
+        },
+        {
+          "event": "text",
+          "seconds": 152.739,
+          "data": "ает"
+        },
+        {
+          "event": "text",
+          "seconds": 153.031,
+          "data": " эти"
+        },
+        {
+          "event": "text",
+          "seconds": 153.394,
+          "data": " границ"
+        },
+        {
+          "event": "text",
+          "seconds": 153.635,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 153.843,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 154.096,
+          "data": " вам"
+        },
+        {
+          "event": "text",
+          "seconds": 154.357,
+          "data": " потреб"
+        },
+        {
+          "event": "text",
+          "seconds": 154.69,
+          "data": "уется"
+        },
+        {
+          "event": "text",
+          "seconds": 154.905,
+          "data": " у"
+        },
+        {
+          "event": "text",
+          "seconds": 155.088,
+          "data": "мен"
+        },
+        {
+          "event": "text",
+          "seconds": 155.323,
+          "data": "ь"
+        },
+        {
+          "event": "text",
+          "seconds": 155.584,
+          "data": "ш"
+        },
+        {
+          "event": "text",
+          "seconds": 155.763,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 155.942,
+          "data": " его"
+        },
+        {
+          "event": "text",
+          "seconds": 156.122,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 156.348,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 156.807,
+          "data": " пер"
+        },
+        {
+          "event": "text",
+          "seconds": 157.269,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 157.585,
+          "data": "ти"
+        },
+        {
+          "event": "text",
+          "seconds": 157.755,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 157.938,
+          "data": " другой"
+        },
+        {
+          "event": "text",
+          "seconds": 158.13,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 158.324,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 158.527,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 158.729,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 159.131,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "[upload_limits v2] Пожалуйста, убедитесь, что размер вашего файла не превышает допустимые ограничения для выбранного тарифа. Для Business тарифа максимальный размер одного файла составляет 10240 МиБ (или 10 Гиб). Если ваш файл превышает эти границы, вам потребуется уменьшить его размер или перейти на другой тариф.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      },
+      "error": "proposal_missing"
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

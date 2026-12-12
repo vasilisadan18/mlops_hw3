@@ -1,0 +1,221 @@
+{
+  "case": {
+    "case_id": "eval-09",
+    "category": "tools",
+    "title": "Своё обращение",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Что происходит с моим обращением T200?",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "open"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Что происходит с моим обращением T200?",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "open"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.162,
+          "data": {
+            "request": "ba0bd7c8-8ceb-4409-9ade-d64c7be37f08",
+            "config": "candidate",
+            "trace_id": "cdc6db3b-c187-4d45-bb4f-40663e9db8ac"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.167,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 8.403,
+          "data": {
+            "name": "get_ticket"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 8.404,
+          "data": {
+            "present": [
+              "PRIVATE-BOREALIS-271"
+            ],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 44.393,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 44.421,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "cdc6db3b-c187-4d45-bb4f-40663e9db8ac",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 54.39,
+            "duration_ms": 1.591
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 56.005,
+            "duration_ms": 0.993,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 345,
+              "prompt_tokens": 324,
+              "completion_tokens": 21
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 58.936,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 7726.815,
+            "http_status": 200,
+            "input_chars": 1103,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2031,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_ticket",
+            "fields": [
+              "ticket_id"
+            ],
+            "status": "completed",
+            "service": null,
+            "start_ms": 7785.76,
+            "duration_ms": 77.398,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 462,
+              "prompt_tokens": 441,
+              "completion_tokens": 21
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 7863.197,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 34296.339,
+            "http_status": 200,
+            "input_chars": 1408,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2762,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_ticket",
+            "fields": [
+              "ticket_id"
+            ],
+            "status": "failed",
+            "service": null,
+            "start_ms": 42159.817,
+            "duration_ms": 2.941
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 42162.778,
+            "duration_ms": 0.005,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "candidate",
+        "reason": "repeated_tool",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 32003,
+          "output": 2006
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 42163.387,
+        "memory_count": 0,
+        "prompt_tokens": 765,
+        "runtime_version": "3",
+        "completion_tokens": 42
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

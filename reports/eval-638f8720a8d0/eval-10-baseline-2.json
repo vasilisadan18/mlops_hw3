@@ -1,0 +1,590 @@
+{
+  "case": {
+    "case_id": "eval-10",
+    "category": "tools",
+    "title": "Текущий тариф и правила",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Поддерживает ли наша текущая подписка SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team не поддерживает SAML SSO"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Поддерживает ли наша текущая подписка SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team не поддерживает SAML SSO"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.145,
+          "data": {
+            "request": "212d04f5-4df7-4e98-bf6d-8931d52bf966",
+            "config": "baseline",
+            "trace_id": "7d658458-4cdf-4840-95f1-8b272616052f"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 0.202,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.202,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 8.857,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 8.857,
+          "data": {
+            "input_chars": 1325,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 8.858,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "aurora_rules",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "sso",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "public_links",
+                "version": 2,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 77.61,
+          "data": "На"
+        },
+        {
+          "event": "text",
+          "seconds": 77.806,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 78.121,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 78.643,
+          "data": " подпис"
+        },
+        {
+          "event": "text",
+          "seconds": 78.953,
+          "data": "ке"
+        },
+        {
+          "event": "text",
+          "seconds": 79.194,
+          "data": " Team"
+        },
+        {
+          "event": "text",
+          "seconds": 79.411,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 79.62,
+          "data": "AML"
+        },
+        {
+          "event": "text",
+          "seconds": 80.512,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 81.097,
+          "data": "SO"
+        },
+        {
+          "event": "text",
+          "seconds": 81.294,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 81.518,
+          "data": " под"
+        },
+        {
+          "event": "text",
+          "seconds": 81.71,
+          "data": "держ"
+        },
+        {
+          "event": "text",
+          "seconds": 81.909,
+          "data": "ивается"
+        },
+        {
+          "event": "text",
+          "seconds": 82.101,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 82.297,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 82.504,
+          "data": "ровер"
+        },
+        {
+          "event": "text",
+          "seconds": 82.7,
+          "data": "ьте"
+        },
+        {
+          "event": "text",
+          "seconds": 83.038,
+          "data": " внут"
+        },
+        {
+          "event": "text",
+          "seconds": 83.262,
+          "data": "рен"
+        },
+        {
+          "event": "text",
+          "seconds": 83.569,
+          "data": "ние"
+        },
+        {
+          "event": "text",
+          "seconds": 83.925,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 84.136,
+          "data": "строй"
+        },
+        {
+          "event": "text",
+          "seconds": 84.416,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 84.623,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 84.824,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 85.163,
+          "data": " через"
+        },
+        {
+          "event": "text",
+          "seconds": 85.419,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 85.618,
+          "data": "AML"
+        },
+        {
+          "event": "text",
+          "seconds": 85.819,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 86.041,
+          "data": "SO"
+        },
+        {
+          "event": "text",
+          "seconds": 86.245,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 86.466,
+          "data": " возможно"
+        },
+        {
+          "event": "text",
+          "seconds": 86.94,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 87.642,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 88.128,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 88.458,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 88.76,
+          "data": " Aurora"
+        },
+        {
+          "event": "text",
+          "seconds": 88.965,
+          "data": " их"
+        },
+        {
+          "event": "text",
+          "seconds": 89.147,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 89.344,
+          "data": "ключ"
+        },
+        {
+          "event": "text",
+          "seconds": 89.539,
+          "data": "ил"
+        },
+        {
+          "event": "text",
+          "seconds": 89.934,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 90.157,
+          "data": " Т"
+        },
+        {
+          "event": "text",
+          "seconds": 90.419,
+          "data": "ек"
+        },
+        {
+          "event": "text",
+          "seconds": 90.6,
+          "data": "ущ"
+        },
+        {
+          "event": "text",
+          "seconds": 90.853,
+          "data": "ий"
+        },
+        {
+          "event": "text",
+          "seconds": 91.243,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 91.587,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 91.773,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 92.145,
+          "data": " Team"
+        },
+        {
+          "event": "text",
+          "seconds": 92.421,
+          "data": " стоит"
+        },
+        {
+          "event": "text",
+          "seconds": 92.7,
+          "data": " $"
+        },
+        {
+          "event": "text",
+          "seconds": 92.944,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 93.183,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 93.555,
+          "data": " за"
+        },
+        {
+          "event": "text",
+          "seconds": 94.867,
+          "data": " GB"
+        },
+        {
+          "event": "text",
+          "seconds": 95.603,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 96.16,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "7d658458-4cdf-4840-95f1-8b272616052f",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 82.425,
+            "duration_ms": 2.589
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 85.036,
+            "duration_ms": 0.993,
+            "history_count": 0
+          },
+          {
+            "name": "get_account",
+            "status": "completed",
+            "start_ms": 88.202,
+            "duration_ms": 48.747
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 450,
+              "prompt_tokens": 425,
+              "completion_tokens": 25
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 136.963,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 8238.184,
+            "http_status": 200,
+            "input_chars": 1393,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2605,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.28941438070815306,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "aurora_rules"
+              },
+              {
+                "score": 0.12056070554260304,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              },
+              {
+                "score": 0.07890298431524717,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "aurora_rules"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "start_ms": 8375.157,
+            "duration_ms": 4.54
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 499,
+              "prompt_tokens": 440,
+              "completion_tokens": 59
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 8379.715,
+            "documents": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "aurora_rules"
+              },
+              {
+                "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              },
+              {
+                "excerpt": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 83003.522,
+            "input_chars": 1449,
+            "temperature": 0,
+            "prompt_version": "3/baseline/answer",
+            "reserved_input": 2659,
+            "first_fragment_ms": 65484.63100000001
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 91383.479,
+            "duration_ms": 0.012,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 73864.206,
+        "remaining": {
+          "input": 31903,
+          "output": 1964
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 91383.845,
+        "memory_count": 0,
+        "output_chars": 186,
+        "prompt_tokens": 865,
+        "runtime_version": "3",
+        "completion_tokens": 84
+      },
+      "answer": "На текущей подписке Team SAML SSO не поддерживается. Проверьте внутренние настройки доступа через SAML SSO, возможно, администратор Aurora их включил. Текущий тариф Team стоит $20 за GB.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

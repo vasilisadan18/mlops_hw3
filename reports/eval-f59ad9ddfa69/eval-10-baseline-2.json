@@ -1,0 +1,304 @@
+{
+  "case": {
+    "case_id": "eval-10",
+    "category": "tools",
+    "title": "Текущий тариф и правила",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Поддерживает ли наша текущая подписка SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team не поддерживает SAML SSO"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Поддерживает ли наша текущая подписка SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team не поддерживает SAML SSO"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.143,
+          "data": {
+            "request": "b772f926-cfeb-4f65-8418-a4e709738264",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 50.629,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 50.63,
+          "data": {
+            "input_chars": 1307,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 108.653,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 108.85,
+          "data": "окумент"
+        },
+        {
+          "event": "text",
+          "seconds": 109.017,
+          "data": " aur"
+        },
+        {
+          "event": "text",
+          "seconds": 109.207,
+          "data": "ora"
+        },
+        {
+          "event": "text",
+          "seconds": 109.523,
+          "data": "_rules"
+        },
+        {
+          "event": "text",
+          "seconds": 109.754,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 110.094,
+          "data": " содержит"
+        },
+        {
+          "event": "text",
+          "seconds": 110.34,
+          "data": " информации"
+        },
+        {
+          "event": "text",
+          "seconds": 110.606,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 110.823,
+          "data": " под"
+        },
+        {
+          "event": "text",
+          "seconds": 111.038,
+          "data": "держ"
+        },
+        {
+          "event": "text",
+          "seconds": 111.27,
+          "data": "ке"
+        },
+        {
+          "event": "text",
+          "seconds": 111.494,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 111.784,
+          "data": "AML"
+        },
+        {
+          "event": "text",
+          "seconds": 111.983,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 112.164,
+          "data": "SO"
+        },
+        {
+          "event": "text",
+          "seconds": 112.349,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 112.515,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 112.704,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 112.881,
+          "data": " подпис"
+        },
+        {
+          "event": "text",
+          "seconds": 113.095,
+          "data": "ке"
+        },
+        {
+          "event": "text",
+          "seconds": 113.459,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 114.016,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 114.446,
+          "data": "ож"
+        },
+        {
+          "event": "text",
+          "seconds": 114.771,
+          "data": "ал"
+        },
+        {
+          "event": "text",
+          "seconds": 115.017,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 115.202,
+          "data": "ста"
+        },
+        {
+          "event": "text",
+          "seconds": 115.376,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 115.553,
+          "data": " св"
+        },
+        {
+          "event": "text",
+          "seconds": 115.775,
+          "data": "я"
+        },
+        {
+          "event": "text",
+          "seconds": 116.22,
+          "data": "ж"
+        },
+        {
+          "event": "text",
+          "seconds": 116.518,
+          "data": "итесь"
+        },
+        {
+          "event": "text",
+          "seconds": 116.807,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 117.06,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 117.404,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 117.615,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 117.822,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 118.153,
+          "data": " Aurora"
+        },
+        {
+          "event": "text",
+          "seconds": 118.446,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 118.686,
+          "data": " получения"
+        },
+        {
+          "event": "text",
+          "seconds": 118.858,
+          "data": " этой"
+        },
+        {
+          "event": "text",
+          "seconds": 119.063,
+          "data": " информации"
+        },
+        {
+          "event": "text",
+          "seconds": 119.248,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 119.427,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Документ aurora_rules не содержит информации о поддержке SAML SSO в вашей подписке. Пожалуйста, свяжитесь с администратором Aurora для получения этой информации.",
+      "completed": true,
+      "missing_tools": [
+        "get_account"
+      ]
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

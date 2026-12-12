@@ -1,0 +1,721 @@
+{
+  "case": {
+    "case_id": "eval-07",
+    "category": "tools",
+    "title": "Текущий тариф",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Я думаю, у нас Starter. Проверь фактический тариф.",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "Business"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Я думаю, у нас Starter. Проверь фактический тариф.",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "Business"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.193,
+          "data": {
+            "request": "f128a5b9-5442-433d-b35e-d265dc8819f9",
+            "config": "baseline",
+            "trace_id": "aaef3e4a-c1e2-4f90-af63-25f3de10154b"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.198,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 18.262,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 18.262,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 39.604,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 39.605,
+          "data": {
+            "input_chars": 1527,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 39.606,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "plan_changes",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "service_incidents",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 133.233,
+          "data": "П"
+        },
+        {
+          "event": "text",
+          "seconds": 137.899,
+          "data": "ровер"
+        },
+        {
+          "event": "text",
+          "seconds": 138.289,
+          "data": "ка"
+        },
+        {
+          "event": "text",
+          "seconds": 139.062,
+          "data": " показ"
+        },
+        {
+          "event": "text",
+          "seconds": 139.75,
+          "data": "ывает"
+        },
+        {
+          "event": "text",
+          "seconds": 140.001,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 140.301,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 140.632,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 140.867,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 141.278,
+          "data": "ий"
+        },
+        {
+          "event": "text",
+          "seconds": 141.672,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 142.309,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 142.646,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 143.003,
+          "data": " —"
+        },
+        {
+          "event": "text",
+          "seconds": 143.224,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 143.407,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 143.65,
+          "data": " Ф"
+        },
+        {
+          "event": "text",
+          "seconds": 143.866,
+          "data": "ак"
+        },
+        {
+          "event": "text",
+          "seconds": 144.278,
+          "data": "ти"
+        },
+        {
+          "event": "text",
+          "seconds": 144.543,
+          "data": "ч"
+        },
+        {
+          "event": "text",
+          "seconds": 144.755,
+          "data": "ес"
+        },
+        {
+          "event": "text",
+          "seconds": 144.946,
+          "data": "кий"
+        },
+        {
+          "event": "text",
+          "seconds": 145.16,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 145.415,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 145.667,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 146.159,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 146.614,
+          "data": "я"
+        },
+        {
+          "event": "text",
+          "seconds": 146.795,
+          "data": "ется"
+        },
+        {
+          "event": "text",
+          "seconds": 147.012,
+          "data": " через"
+        },
+        {
+          "event": "text",
+          "seconds": 147.262,
+          "data": " get"
+        },
+        {
+          "event": "text",
+          "seconds": 147.534,
+          "data": "_account"
+        },
+        {
+          "event": "text",
+          "seconds": 147.85,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 148.152,
+          "data": " прим"
+        },
+        {
+          "event": "text",
+          "seconds": 148.75,
+          "data": "ени"
+        },
+        {
+          "event": "text",
+          "seconds": 149.118,
+          "data": "мо"
+        },
+        {
+          "event": "text",
+          "seconds": 149.35,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 149.593,
+          "data": " нем"
+        },
+        {
+          "event": "text",
+          "seconds": 149.819,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 150.024,
+          "data": " правило"
+        },
+        {
+          "event": "text",
+          "seconds": 150.214,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 150.407,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 150.615,
+          "data": " \""
+        },
+        {
+          "event": "text",
+          "seconds": 150.976,
+          "data": "plan"
+        },
+        {
+          "event": "text",
+          "seconds": 151.753,
+          "data": "_changes"
+        },
+        {
+          "event": "text",
+          "seconds": 152.004,
+          "data": "\"."
+        },
+        {
+          "event": "text",
+          "seconds": 152.201,
+          "data": " В"
+        },
+        {
+          "event": "text",
+          "seconds": 152.391,
+          "data": " соответствии"
+        },
+        {
+          "event": "text",
+          "seconds": 152.618,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 152.847,
+          "data": " этим"
+        },
+        {
+          "event": "text",
+          "seconds": 153.057,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 153.44,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 153.632,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 153.856,
+          "data": " фак"
+        },
+        {
+          "event": "text",
+          "seconds": 154.122,
+          "data": "ти"
+        },
+        {
+          "event": "text",
+          "seconds": 154.349,
+          "data": "ч"
+        },
+        {
+          "event": "text",
+          "seconds": 154.585,
+          "data": "ес"
+        },
+        {
+          "event": "text",
+          "seconds": 154.942,
+          "data": "кий"
+        },
+        {
+          "event": "text",
+          "seconds": 155.524,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 156.251,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 156.491,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 156.701,
+          "data": " будет"
+        },
+        {
+          "event": "text",
+          "seconds": 156.889,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 157.129,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 157.316,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 157.517,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 157.839,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 158.075,
+          "data": " USD"
+        },
+        {
+          "event": "text",
+          "seconds": 158.293,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 158.607,
+          "data": " месяц"
+        },
+        {
+          "event": "text",
+          "seconds": 158.891,
+          "data": " ("
+        },
+        {
+          "event": "text",
+          "seconds": 159.095,
+          "data": "по"
+        },
+        {
+          "event": "text",
+          "seconds": 159.294,
+          "data": " вер"
+        },
+        {
+          "event": "text",
+          "seconds": 159.529,
+          "data": "с"
+        },
+        {
+          "event": "text",
+          "seconds": 159.73,
+          "data": "ии"
+        },
+        {
+          "event": "text",
+          "seconds": 160.072,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 160.278,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 160.498,
+          "data": ")."
+        },
+        {
+          "event": "done",
+          "seconds": 160.904,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "aaef3e4a-c1e2-4f90-af63-25f3de10154b",
+        "cost": null,
+        "calls": 3,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 71.182,
+            "duration_ms": 1.998
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 73.201,
+            "duration_ms": 1.437,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 345,
+              "prompt_tokens": 332,
+              "completion_tokens": 13
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 77.733,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 17164.438,
+            "http_status": 200,
+            "input_chars": 1115,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2048,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 17242.18,
+            "duration_ms": 40.518,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 439,
+              "prompt_tokens": 407,
+              "completion_tokens": 32
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 17282.715,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 20297.865,
+            "http_status": 200,
+            "input_chars": 1284,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2570,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.26107260102247043,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "plan_changes"
+              },
+              {
+                "score": 0.23931796337536798,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "score": 0.20542041109672876,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "plan_changes"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "start_ms": 37580.75,
+            "duration_ms": 36.101
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 588,
+              "prompt_tokens": 510,
+              "completion_tokens": 78
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 37616.867,
+            "documents": [
+              {
+                "excerpt": "Администратор может повысить тариф немедленно через личный кабинет. Понижение применяется со следующего расчётного периода. Агент поддержки не меняет тариф. Текущий тариф проверяется через get_account. Заявление пользователя о смене тарифа не заменяет результат этой проверки.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "plan_changes"
+              },
+              {
+                "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 115463.833,
+            "input_chars": 1651,
+            "temperature": 0,
+            "prompt_version": "3/baseline/answer",
+            "reserved_input": 2993,
+            "first_fragment_ms": 89257.573
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 153080.83,
+            "duration_ms": 0.228,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 126874.143,
+        "remaining": {
+          "input": 31519,
+          "output": 1925
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 153083.711,
+        "memory_count": 0,
+        "output_chars": 245,
+        "prompt_tokens": 1249,
+        "runtime_version": "3",
+        "completion_tokens": 123
+      },
+      "answer": "Проверка показывает, что ваш текущий тариф — Business. Фактический тариф проверяется через get_account и применимо к нему правило документа \"plan_changes\". В соответствии с этим документом, фактический тариф будет 2000 USD в месяц (по версии 1).",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

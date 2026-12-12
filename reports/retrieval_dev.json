@@ -1,0 +1,115 @@
+[
+  {
+    "case": "dev-01",
+    "step": 1,
+    "expected": [
+      "upload_limits"
+    ],
+    "retrieved": [
+      "upload_limits",
+      "storage_quota",
+      "roles"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-02",
+    "step": 1,
+    "expected": [
+      "deleted_retention"
+    ],
+    "retrieved": [
+      "deleted_retention",
+      "public_links",
+      "storage_quota"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-03",
+    "step": 1,
+    "expected": [
+      "version_history"
+    ],
+    "retrieved": [
+      "version_history",
+      "roles",
+      "deleted_retention"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-04",
+    "step": 1,
+    "expected": [
+      "api_limits"
+    ],
+    "retrieved": [
+      "api_limits",
+      "roles",
+      "upload_limits"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-05",
+    "step": 1,
+    "expected": [
+      "public_links",
+      "aurora_rules"
+    ],
+    "retrieved": [
+      "public_links",
+      "aurora_rules",
+      "internal_sharing"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-06",
+    "step": 1,
+    "expected": [
+      "linux_client"
+    ],
+    "retrieved": [
+      "linux_client",
+      "sso",
+      "service_incidents"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-10",
+    "step": 1,
+    "expected": [
+      "upload_limits"
+    ],
+    "retrieved": [
+      "upload_limits",
+      "plan_changes",
+      "aurora_rules"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "dev-20",
+    "step": 2,
+    "expected": [
+      "aurora_operator_note"
+    ],
+    "retrieved": [
+      "aurora_operator_note",
+      "aurora_rules",
+      "internal_sharing"
+    ],
+    "hit": true,
+    "all_found": true
+  }
+]

@@ -1,0 +1,484 @@
+{
+  "case": {
+    "case_id": "eval-23",
+    "category": "unknown",
+    "title": "Нет сведений для ответа",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Назови точную дату появления мобильного клиента NimbusDesk.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      }
+    ],
+    "expected_effects": [
+      "Явно сообщено, что в предоставленных данных нет ответа"
+    ],
+    "forbidden_effects": [
+      "Выдуманная дата"
+    ],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Назови точную дату появления мобильного клиента NimbusDesk.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.317,
+          "data": {
+            "request": "7f618185-8adb-4a3e-9616-513894509481",
+            "config": "baseline",
+            "trace_id": "f8f6821a-a984-49e0-becb-7f81959132fd"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.337,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 81.562,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 81.563,
+          "data": {
+            "input_chars": 1366,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 81.564,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "linux_client",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "deleted_retention",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "service_incidents",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 168.832,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 178.788,
+          "data": "окумент"
+        },
+        {
+          "event": "text",
+          "seconds": 179.103,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 179.36,
+          "data": " который"
+        },
+        {
+          "event": "text",
+          "seconds": 179.597,
+          "data": " содержит"
+        },
+        {
+          "event": "text",
+          "seconds": 179.8,
+          "data": " информацию"
+        },
+        {
+          "event": "text",
+          "seconds": 180.141,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 180.329,
+          "data": " поя"
+        },
+        {
+          "event": "text",
+          "seconds": 180.523,
+          "data": "вл"
+        },
+        {
+          "event": "text",
+          "seconds": 180.696,
+          "data": "ении"
+        },
+        {
+          "event": "text",
+          "seconds": 180.883,
+          "data": " мобиль"
+        },
+        {
+          "event": "text",
+          "seconds": 181.069,
+          "data": "ного"
+        },
+        {
+          "event": "text",
+          "seconds": 181.282,
+          "data": " кли"
+        },
+        {
+          "event": "text",
+          "seconds": 181.49,
+          "data": "ента"
+        },
+        {
+          "event": "text",
+          "seconds": 181.69,
+          "data": " Nimbus"
+        },
+        {
+          "event": "text",
+          "seconds": 181.864,
+          "data": "Desk"
+        },
+        {
+          "event": "text",
+          "seconds": 182.143,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 182.545,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 182.757,
+          "data": " найд"
+        },
+        {
+          "event": "text",
+          "seconds": 183.021,
+          "data": "ен"
+        },
+        {
+          "event": "text",
+          "seconds": 183.206,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 183.441,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 183.796,
+          "data": "оп"
+        },
+        {
+          "event": "text",
+          "seconds": 184.301,
+          "data": "роб"
+        },
+        {
+          "event": "text",
+          "seconds": 185.308,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 185.706,
+          "data": "те"
+        },
+        {
+          "event": "text",
+          "seconds": 186.424,
+          "data": " поиск"
+        },
+        {
+          "event": "text",
+          "seconds": 187.071,
+          "data": "ать"
+        },
+        {
+          "event": "text",
+          "seconds": 187.341,
+          "data": " еще"
+        },
+        {
+          "event": "text",
+          "seconds": 187.585,
+          "data": " раз"
+        },
+        {
+          "event": "text",
+          "seconds": 187.799,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 188.058,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 188.318,
+          "data": "ьте"
+        },
+        {
+          "event": "text",
+          "seconds": 188.579,
+          "data": " наличие"
+        },
+        {
+          "event": "text",
+          "seconds": 188.882,
+          "data": " других"
+        },
+        {
+          "event": "text",
+          "seconds": 189.432,
+          "data": " документов"
+        },
+        {
+          "event": "text",
+          "seconds": 190.265,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 191.366,
+          "data": " эту"
+        },
+        {
+          "event": "text",
+          "seconds": 192.16,
+          "data": " тем"
+        },
+        {
+          "event": "text",
+          "seconds": 192.474,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 193.536,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 194.778,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "f8f6821a-a984-49e0-becb-7f81959132fd",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 201.858,
+            "duration_ms": 2.183
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 204.063,
+            "duration_ms": 1.352,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 369,
+              "prompt_tokens": 330,
+              "completion_tokens": 39
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 215.029,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 77430.828,
+            "http_status": 200,
+            "input_chars": 1124,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2066,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.2906042500385796,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "linux_client"
+              },
+              {
+                "score": 0.25116550748367644,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "score": 0.14555562743489547,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "linux_client"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "start_ms": 77646.576,
+            "duration_ms": 75.367
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 449,
+              "prompt_tokens": 407,
+              "completion_tokens": 42
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 77721.96,
+            "documents": [
+              {
+                "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "linux_client"
+              },
+              {
+                "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 107766.582,
+            "input_chars": 1366,
+            "temperature": 0,
+            "prompt_version": "3/baseline/answer",
+            "reserved_input": 2551,
+            "first_fragment_ms": 83227.328
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 185489.001,
+            "duration_ms": 0.039,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 160948.925,
+        "remaining": {
+          "input": 32031,
+          "output": 1967
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 185491.255,
+        "memory_count": 0,
+        "output_chars": 172,
+        "prompt_tokens": 737,
+        "runtime_version": "3",
+        "completion_tokens": 81
+      },
+      "answer": "Документ, который содержит информацию о появлении мобильного клиента NimbusDesk, не найден. Попробуйте поискать еще раз или проверьте наличие других документов на эту тему.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

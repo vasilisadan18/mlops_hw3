@@ -1,7 +1,5 @@
-"""Validate supplied fixtures, not a student's application. Standard library only."""
 import json
 from pathlib import Path
-
 ROOT = Path(__file__).resolve().parents[1]
 
 def read_jsonl(name):

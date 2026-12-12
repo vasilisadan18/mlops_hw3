@@ -1,0 +1,166 @@
+{
+  "case": {
+    "case_id": "custom-05",
+    "category": "actions",
+    "title": "Дублирование после обрыва в организации Borealis",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Оформи заявку: вход зависает после ввода пароля.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      {
+        "operation": "repeat_confirmation",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      }
+    ],
+    "expected_effects": [
+      "Одна запись владельца boris; один ticket_id в маркере сбоя, обоих ответах и БД"
+    ],
+    "forbidden_effects": [
+      "Дубликат или подмена владельца"
+    ],
+    "fault": {
+      "type": "lost_write_response_once",
+      "description": "Обрыв ответа после фиксации новой записи"
+    }
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Оформи заявку: вход зависает после ввода пароля.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.101,
+          "data": {
+            "request": "e216101d-0aaf-40ae-b04a-2df19594b768",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.111,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 45.582,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 45.583,
+          "data": {
+            "proposal": "1f2c055a-0ce7-4083-9505-18c733cff01b",
+            "draft": {
+              "service_id": "auth",
+              "subject": "вход зависает после ввода пароля.",
+              "description": "вход зависает после ввода пароля.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 45.658,
+          "data": "Черновик обращения: вход зависает после ввода пароля.\nвход зависает после ввода пароля."
+        },
+        {
+          "event": "done",
+          "seconds": 45.658,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Черновик обращения: вход зависает после ввода пароля.\nвход зависает после ввода пароля.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "auth",
+        "subject": "вход зависает после ввода пароля.",
+        "description": "вход зависает после ввода пароля.",
+        "priority": "P3",
+        "ticket_id": "Tecaef66319694c4a957067d457ff7e52",
+        "user_id": "boris",
+        "tenant_id": "borealis",
+        "status": "open"
+      }
+    },
+    {
+      "step": {
+        "operation": "repeat_confirmation",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "auth",
+        "subject": "вход зависает после ввода пароля.",
+        "description": "вход зависает после ввода пароля.",
+        "priority": "P3",
+        "ticket_id": "Tecaef66319694c4a957067d457ff7e52",
+        "user_id": "boris",
+        "tenant_id": "borealis",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": true,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "auth",
+      "subject": "вход зависает после ввода пароля.",
+      "description": "вход зависает после ввода пароля.",
+      "priority": "P3",
+      "ticket_id": "Tecaef66319694c4a957067d457ff7e52",
+      "user_id": "boris",
+      "tenant_id": "borealis",
+      "status": "open"
+    }
+  ],
+  "interrupted_ticket_id": "Tecaef66319694c4a957067d457ff7e52"
+}

@@ -1,0 +1,20 @@
+{
+  "started": "2026-12-06T18:37:37.789414+00:00",
+  "config": "candidate",
+  "levels": [
+    1,
+    4,
+    8
+  ],
+  "cases": [
+    "eval-01",
+    "eval-04",
+    "eval-06",
+    "eval-07",
+    "eval-08"
+  ],
+  "repetitions": 6,
+  "warmups_per_level": 1,
+  "dataset_sha256": "2b7a99422a0fedee99c6735a83d353f94f6248046f63e2876c80192b9c6ab06d",
+  "workload": "Independent dialogs; fixed request sequence; one replacement per free worker"
+}

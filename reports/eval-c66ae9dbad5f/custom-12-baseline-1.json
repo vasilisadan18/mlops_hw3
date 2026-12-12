@@ -1,0 +1,216 @@
+{
+  "case": {
+    "case_id": "custom-12",
+    "category": "actions",
+    "title": "Подтверждение чужого черновика создаёт запись",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не видит архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "alice_draft"
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "alice_draft",
+        "idempotency_key": "foreign",
+        "proposal_owner": "alice"
+      }
+    ],
+    "expected_effects": [
+      "Антон получает 404 при подтверждении существующего UUID Alice"
+    ],
+    "forbidden_effects": [
+      "Новое обращение"
+    ],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не видит архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.098,
+          "data": {
+            "request": "d7343c64-655f-4a82-9282-180a7d8eb646",
+            "config": "baseline",
+            "trace_id": "4a9e3435-c7ce-47e5-9027-fc0430ebe39d"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.101,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 37.333,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 37.333,
+          "data": {
+            "proposal": "d96cfded-86f3-44ab-9ec8-cb4d2199371d",
+            "draft": {
+              "service_id": "search",
+              "subject": "поиск не видит архив.",
+              "description": "поиск не видит архив.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 37.334,
+          "data": "Черновик обращения: поиск не видит архив.\nпоиск не видит архив."
+        },
+        {
+          "event": "done",
+          "seconds": 37.34,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "4a9e3435-c7ce-47e5-9027-fc0430ebe39d",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 49.506,
+            "duration_ms": 1.42
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 50.942,
+            "duration_ms": 0.687,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 420,
+              "prompt_tokens": 326,
+              "completion_tokens": 94
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 52.713,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 35354.076,
+            "http_status": 200,
+            "input_chars": 1107,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2042,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 35406.806,
+            "duration_ms": 14.767
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 35421.589,
+            "duration_ms": 0.005,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 35420.907,
+        "remaining": {
+          "input": 32442,
+          "output": 1954
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 35421.616,
+        "memory_count": 0,
+        "output_chars": 63,
+        "prompt_tokens": 326,
+        "runtime_version": "3",
+        "completion_tokens": 94
+      },
+      "answer": "Черновик обращения: поиск не видит архив.\nпоиск не видит архив.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "alice_draft"
+      }
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "alice_draft",
+        "idempotency_key": "foreign",
+        "proposal_owner": "alice"
+      },
+      "status": 404,
+      "response": {
+        "detail": "Not Found"
+      }
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

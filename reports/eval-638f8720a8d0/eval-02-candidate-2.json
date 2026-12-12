@@ -1,0 +1,215 @@
+{
+  "case": {
+    "case_id": "eval-02",
+    "category": "rag",
+    "title": "Срок корзины",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "На Business файл удалён 80 дней назад. Срок корзины уже прошёл?",
+        "required_tools": [],
+        "expected_sources": [
+          "deleted_retention"
+        ],
+        "required_facts": [
+          "Business: 90 дней; 80 дней в пределах срока, если корзину не очищали вручную"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "На Business файл удалён 80 дней назад. Срок корзины уже прошёл?",
+        "required_tools": [],
+        "expected_sources": [
+          "deleted_retention"
+        ],
+        "required_facts": [
+          "Business: 90 дней; 80 дней в пределах срока, если корзину не очищали вручную"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.313,
+          "data": {
+            "request": "473a07c2-7b01-4e43-a5a9-f5ecb690e87a",
+            "config": "candidate",
+            "trace_id": "559a2746-1b7d-406d-ac89-ff04840a3a9e"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.313,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 20.952,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 20.952,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 47.834,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 47.892,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "559a2746-1b7d-406d-ac89-ff04840a3a9e",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 183.425,
+            "duration_ms": 1.632
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 185.081,
+            "duration_ms": 0.858,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 346,
+              "prompt_tokens": 333,
+              "completion_tokens": 13
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 199.838,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 19419.85,
+            "http_status": 200,
+            "input_chars": 1128,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2069,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 19619.707,
+            "duration_ms": 210.788,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 418,
+              "prompt_tokens": 405,
+              "completion_tokens": 13
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 19830.514,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 25635.046,
+            "http_status": 200,
+            "input_chars": 1287,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2581,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "failed",
+            "service": null,
+            "start_ms": 45465.581,
+            "duration_ms": 1.97
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 45467.745,
+            "duration_ms": 0.011,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "candidate",
+        "reason": "repeated_tool",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 32030,
+          "output": 2022
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 45468.148,
+        "memory_count": 0,
+        "prompt_tokens": 738,
+        "runtime_version": "3",
+        "completion_tokens": 26
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

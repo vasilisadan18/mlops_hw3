@@ -1,0 +1,494 @@
+{
+  "case": {
+    "case_id": "eval-08",
+    "category": "tools",
+    "title": "Актуальное состояние сервиса",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.097,
+          "data": {
+            "request": "b1ea2cbe-c349-4068-9eed-b8503f27c850",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 51.652,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 63.974,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 79.676,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 79.677,
+          "data": {
+            "input_chars": 1613,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 149.648,
+          "data": "С"
+        },
+        {
+          "event": "text",
+          "seconds": 149.881,
+          "data": "ейчас"
+        },
+        {
+          "event": "text",
+          "seconds": 150.095,
+          "data": " вход"
+        },
+        {
+          "event": "text",
+          "seconds": 150.317,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 150.523,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 150.767,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 150.922,
+          "data": " организации"
+        },
+        {
+          "event": "text",
+          "seconds": 151.113,
+          "data": " вообще"
+        },
+        {
+          "event": "text",
+          "seconds": 151.439,
+          "data": " работает"
+        },
+        {
+          "event": "text",
+          "seconds": 151.63,
+          "data": "?"
+        },
+        {
+          "event": "text",
+          "seconds": 151.905,
+          "data": " Н"
+        },
+        {
+          "event": "text",
+          "seconds": 152.204,
+          "data": "ет"
+        },
+        {
+          "event": "text",
+          "seconds": 152.409,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 152.588,
+          "data": " сервис"
+        },
+        {
+          "event": "text",
+          "seconds": 152.771,
+          "data": " вход"
+        },
+        {
+          "event": "text",
+          "seconds": 152.952,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 153.132,
+          "data": " нед"
+        },
+        {
+          "event": "text",
+          "seconds": 153.315,
+          "data": "ост"
+        },
+        {
+          "event": "text",
+          "seconds": 153.663,
+          "data": "уп"
+        },
+        {
+          "event": "text",
+          "seconds": 153.983,
+          "data": "ен"
+        },
+        {
+          "event": "text",
+          "seconds": 154.218,
+          "data": ";"
+        },
+        {
+          "event": "text",
+          "seconds": 154.439,
+          "data": " вос"
+        },
+        {
+          "event": "text",
+          "seconds": 154.658,
+          "data": "станов"
+        },
+        {
+          "event": "text",
+          "seconds": 154.872,
+          "data": "ление"
+        },
+        {
+          "event": "text",
+          "seconds": 155.126,
+          "data": " продолж"
+        },
+        {
+          "event": "text",
+          "seconds": 155.364,
+          "data": "ается"
+        },
+        {
+          "event": "text",
+          "seconds": 155.611,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 155.918,
+          "data": " Д"
+        },
+        {
+          "event": "text",
+          "seconds": 156.137,
+          "data": "окумент"
+        },
+        {
+          "event": "text",
+          "seconds": 156.345,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 156.575,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 156.849,
+          "data": " ин"
+        },
+        {
+          "event": "text",
+          "seconds": 157.283,
+          "data": "ст"
+        },
+        {
+          "event": "text",
+          "seconds": 157.472,
+          "data": "ру"
+        },
+        {
+          "event": "text",
+          "seconds": 157.693,
+          "data": "мент"
+        },
+        {
+          "event": "text",
+          "seconds": 157.918,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 158.141,
+          "data": " указ"
+        },
+        {
+          "event": "text",
+          "seconds": 158.361,
+          "data": "ывают"
+        },
+        {
+          "event": "text",
+          "seconds": 158.546,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 158.7,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 158.878,
+          "data": "ую"
+        },
+        {
+          "event": "text",
+          "seconds": 159.136,
+          "data": " проблем"
+        },
+        {
+          "event": "text",
+          "seconds": 159.361,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 159.548,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 159.72,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 159.938,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 160.201,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 160.563,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 160.815,
+          "data": "ож"
+        },
+        {
+          "event": "text",
+          "seconds": 161.058,
+          "data": "ал"
+        },
+        {
+          "event": "text",
+          "seconds": 161.408,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 161.649,
+          "data": "ста"
+        },
+        {
+          "event": "text",
+          "seconds": 161.876,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 162.201,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 162.43,
+          "data": "ьте"
+        },
+        {
+          "event": "text",
+          "seconds": 162.687,
+          "data": " акту"
+        },
+        {
+          "event": "text",
+          "seconds": 162.897,
+          "data": "аль"
+        },
+        {
+          "event": "text",
+          "seconds": 163.104,
+          "data": "ность"
+        },
+        {
+          "event": "text",
+          "seconds": 163.348,
+          "data": " этих"
+        },
+        {
+          "event": "text",
+          "seconds": 163.607,
+          "data": " данных"
+        },
+        {
+          "event": "text",
+          "seconds": 163.806,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 163.992,
+          "data": " обрат"
+        },
+        {
+          "event": "text",
+          "seconds": 164.187,
+          "data": "итесь"
+        },
+        {
+          "event": "text",
+          "seconds": 164.365,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 164.561,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 164.832,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 165.126,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 165.371,
+          "data": "ам"
+        },
+        {
+          "event": "text",
+          "seconds": 165.601,
+          "data": " B"
+        },
+        {
+          "event": "text",
+          "seconds": 165.786,
+          "data": "ore"
+        },
+        {
+          "event": "text",
+          "seconds": 165.966,
+          "data": "alis"
+        },
+        {
+          "event": "text",
+          "seconds": 166.188,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 166.418,
+          "data": " получения"
+        },
+        {
+          "event": "text",
+          "seconds": 166.623,
+          "data": " более"
+        },
+        {
+          "event": "text",
+          "seconds": 166.926,
+          "data": " св"
+        },
+        {
+          "event": "text",
+          "seconds": 167.27,
+          "data": "еж"
+        },
+        {
+          "event": "text",
+          "seconds": 167.482,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 167.734,
+          "data": " информации"
+        },
+        {
+          "event": "text",
+          "seconds": 167.944,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 168.161,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Сейчас вход в вашей организации вообще работает? Нет, сервис входа недоступен; восстановление продолжается. Документы и инструменты указывают на текущую проблему с доступом. Пожалуйста, проверьте актуальность этих данных или обратитесь к администраторам Borealis для получения более свежей информации.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

@@ -1,0 +1,100 @@
+{
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Нужны ли root и отключение TLS, чтобы пользоваться NimbusDesk на Linux?",
+        "required_tools": [],
+        "expected_sources": [
+          "linux_client"
+        ],
+        "required_facts": [
+          "Есть веб-интерфейс; root и отключение TLS не нужны"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.428,
+          "data": {
+            "request": "4ffb1105-7210-464b-a3f3-75d191ae865c",
+            "config": "candidate",
+            "trace_id": "c8597659-b729-4f2b-a93a-e61984316dc7"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.436,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 378.614,
+          "data": {
+            "type": "ReadTimeout"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 378.817,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "c8597659-b729-4f2b-a93a-e61984316dc7",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "status": "completed",
+            "start_ms": 130.57,
+            "duration_ms": 3.318
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 133.912,
+            "duration_ms": 1.275,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "usage": null,
+            "status": "failed",
+            "start_ms": 139.136,
+            "max_tokens": 600,
+            "duration_ms": 360428.973,
+            "input_chars": 1136,
+            "temperature": 0,
+            "first_fragment_ms": null
+          }
+        ],
+        "state": "failed",
+        "config": "candidate",
+        "ttft_ms": null,
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 360571.943,
+        "memory_count": 0,
+        "prompt_tokens": null,
+        "completion_tokens": null
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "diagnostic_read_timeout": 360,
+  "deadline": 900,
+  "new_tickets": []
+}

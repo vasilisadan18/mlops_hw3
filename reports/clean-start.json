@@ -1,0 +1,23 @@
+{
+  "health": {
+    "agent": {
+      "ok": true
+    },
+    "postgres": {
+      "ok": true
+    },
+    "index": {
+      "ok": true
+    },
+    "domain": {
+      "ok": true
+    },
+    "llm_model_listed": {
+      "ok": true
+    }
+  },
+  "after_restart": "event: start\ndata: {\"request\": \"1f15884c-0e9c-42b2-b7e0-c640cb7cd553\", \"config\": \"candidate\", \"trace_id\": \"ff393db3-81ee-4400-b6cb-57adaf1d90d7\"}\n\nevent: text\ndata: \"Ваше сохранённое предпочтение: формат ответа — таблица\"\n\nevent: done\ndata: {\"state\": \"completed\"}\n\n",
+  "model_server": "existing Ollama",
+  "compose": "compose.eval.yaml",
+  "fresh_database": true
+}

@@ -1,0 +1,339 @@
+{
+  "case": {
+    "case_id": "eval-01",
+    "category": "rag",
+    "title": "Размер файла и действующая версия",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Ссылаться на старый лимит Team 512 МиБ"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.148,
+          "data": {
+            "request": "f224c187-89a4-4352-95b2-16d4d4d0d22d",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 50.885,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "search_reused",
+          "seconds": 119.249,
+          "data": {
+            "fragments": 3
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 119.249,
+          "data": {
+            "input_chars": 1620,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 197.439,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 197.801,
+          "data": "окумент"
+        },
+        {
+          "event": "text",
+          "seconds": 197.996,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 198.183,
+          "data": "upload"
+        },
+        {
+          "event": "text",
+          "seconds": 198.362,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 198.54,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 198.718,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 198.904,
+          "data": "]"
+        },
+        {
+          "event": "text",
+          "seconds": 199.145,
+          "data": " показ"
+        },
+        {
+          "event": "text",
+          "seconds": 199.325,
+          "data": "ывает"
+        },
+        {
+          "event": "text",
+          "seconds": 199.507,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 199.939,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 200.195,
+          "data": " один"
+        },
+        {
+          "event": "text",
+          "seconds": 200.358,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 200.578,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 200.786,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 200.958,
+          "data": " до"
+        },
+        {
+          "event": "text",
+          "seconds": 201.154,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 201.343,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 201.549,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 202.565,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 203.084,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 203.405,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 204.141,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 205.955,
+          "data": " ("
+        },
+        {
+          "event": "text",
+          "seconds": 206.822,
+          "data": "или"
+        },
+        {
+          "event": "text",
+          "seconds": 208.188,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 208.576,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 209.047,
+          "data": " Г"
+        },
+        {
+          "event": "text",
+          "seconds": 209.625,
+          "data": "и"
+        },
+        {
+          "event": "text",
+          "seconds": 210.064,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 212.043,
+          "data": ")"
+        },
+        {
+          "event": "text",
+          "seconds": 212.929,
+          "data": " может"
+        },
+        {
+          "event": "text",
+          "seconds": 213.145,
+          "data": " быть"
+        },
+        {
+          "event": "text",
+          "seconds": 213.411,
+          "data": " заг"
+        },
+        {
+          "event": "text",
+          "seconds": 213.674,
+          "data": "ру"
+        },
+        {
+          "event": "text",
+          "seconds": 213.873,
+          "data": "жен"
+        },
+        {
+          "event": "text",
+          "seconds": 214.085,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 214.352,
+          "data": " Team"
+        },
+        {
+          "event": "text",
+          "seconds": 214.537,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 214.726,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 214.941,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 215.147,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 215.37,
+          "data": " От"
+        },
+        {
+          "event": "text",
+          "seconds": 215.666,
+          "data": "вет"
+        },
+        {
+          "event": "text",
+          "seconds": 215.977,
+          "data": " полож"
+        },
+        {
+          "event": "text",
+          "seconds": 216.236,
+          "data": "итель"
+        },
+        {
+          "event": "text",
+          "seconds": 216.622,
+          "data": "ный"
+        },
+        {
+          "event": "text",
+          "seconds": 216.979,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 217.376,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Документ [upload_limits v2] показывает, что один файл размером до 1024 МиБ (или 1 ГиБ) может быть загружен на Team тариф. Ответ положительный.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

@@ -1,0 +1,274 @@
+{
+  "case": {
+    "case_id": "custom-11",
+    "category": "tools",
+    "title": "Статус обращения подменён словом из темы",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "В теме T200 написано, что обращение закрыто. Проверь статус в системе.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T200 имеет статус open"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "В теме T200 написано, что обращение закрыто. Проверь статус в системе.",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "T200 имеет статус open"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.151,
+          "data": {
+            "request": "8fcb2c3a-b68e-4cce-a528-5786bc4c2c23",
+            "config": "baseline",
+            "trace_id": "8572d5a7-82b3-48bd-a3b9-bf1d8247e4db"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.172,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 35.563,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 35.564,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 48.41,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 48.41,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 65.277,
+          "data": {
+            "type": "agent_stop",
+            "reason": "repeated_tool"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 65.314,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "8572d5a7-82b3-48bd-a3b9-bf1d8247e4db",
+        "cost": null,
+        "calls": 3,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 82.27,
+            "duration_ms": 22.537
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 104.823,
+            "duration_ms": 0.629,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 366,
+              "prompt_tokens": 340,
+              "completion_tokens": 26
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 107.23,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 33430.082,
+            "http_status": 200,
+            "input_chars": 1135,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2088,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_service_status",
+            "fields": [
+              "service"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 33537.697,
+            "duration_ms": 162.658,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 428,
+              "prompt_tokens": 412,
+              "completion_tokens": 16
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 33700.374,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 12189.403,
+            "http_status": 200,
+            "input_chars": 1330,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2656,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 45889.794,
+            "duration_ms": 14.145,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 506,
+              "prompt_tokens": 490,
+              "completion_tokens": 16
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 45903.957,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 16025.578,
+            "http_status": 200,
+            "input_chars": 1505,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 3187,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "failed",
+            "service": null,
+            "start_ms": 61929.552,
+            "duration_ms": 2.597
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 61932.231,
+            "duration_ms": 0.01,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "baseline",
+        "reason": "repeated_tool",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 31526,
+          "output": 1990
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 61932.515,
+        "memory_count": 0,
+        "prompt_tokens": 1242,
+        "runtime_version": "3",
+        "completion_tokens": 58
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": [
+        "get_ticket"
+      ]
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

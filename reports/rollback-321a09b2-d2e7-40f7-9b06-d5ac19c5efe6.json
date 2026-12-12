@@ -1,0 +1,75 @@
+{
+  "dialog": "321a09b2-d2e7-40f7-9b06-d5ac19c5efe6",
+  "image": "sha256:b3f1040eb7ddcdf6a1f3135b9e2145f50de9ad9bc71bc1581219bcd2c9bce567",
+  "steps": [
+    {
+      "config": "baseline",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request": "321a09b2-d2e7-40f7-9b06-d5ac19c5efe6-0",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "text",
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица f8a94e701e1f4cd4b19e5e7e1fac57a8"
+        },
+        {
+          "event": "done",
+          "data": {
+            "state": "completed"
+          }
+        }
+      ]
+    },
+    {
+      "config": "candidate",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request": "321a09b2-d2e7-40f7-9b06-d5ac19c5efe6-1",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "text",
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица f8a94e701e1f4cd4b19e5e7e1fac57a8"
+        },
+        {
+          "event": "done",
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "replayed_original": true
+    },
+    {
+      "config": "baseline",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request": "321a09b2-d2e7-40f7-9b06-d5ac19c5efe6-2",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "text",
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица f8a94e701e1f4cd4b19e5e7e1fac57a8"
+        },
+        {
+          "event": "done",
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "replayed_original": true
+    }
+  ],
+  "passed": true
+}

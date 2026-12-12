@@ -1,0 +1,80 @@
+[
+  {
+    "concurrency": 1,
+    "requests": 30,
+    "successes": 19,
+    "usage_known": 30,
+    "usage_missing": 0,
+    "known_input": 31460,
+    "known_output": 2562,
+    "success_rate": 0.6333333333333333,
+    "wall_s": 2748.5889823999896,
+    "requests_per_s": 0.01091469120777922,
+    "successes_per_s": 0.006912637764926839,
+    "ttft_s": {
+      "n": 19,
+      "p50": 75.34891810000408,
+      "p95": 187.0780095900117
+    },
+    "duration_s": {
+      "n": 30,
+      "p50": 57.94179290000466,
+      "p95": 223.54158797499835
+    },
+    "http_status": {
+      "200": 30
+    }
+  },
+  {
+    "concurrency": 4,
+    "requests": 30,
+    "successes": 1,
+    "usage_known": 29,
+    "usage_missing": 1,
+    "known_input": 842,
+    "known_output": 65,
+    "success_rate": 0.03333333333333333,
+    "wall_s": 227.67568919999758,
+    "requests_per_s": 0.13176637393923532,
+    "successes_per_s": 0.0043922124646411775,
+    "ttft_s": {
+      "n": 1,
+      "p50": 199.18826359999366,
+      "p95": 199.18826359999366
+    },
+    "duration_s": {
+      "n": 30,
+      "p50": 0.207634499980486,
+      "p95": 111.07293406998159
+    },
+    "http_status": {
+      "200": 30
+    }
+  },
+  {
+    "concurrency": 8,
+    "requests": 30,
+    "successes": 1,
+    "usage_known": 29,
+    "usage_missing": 1,
+    "known_input": 842,
+    "known_output": 82,
+    "success_rate": 0.03333333333333333,
+    "wall_s": 261.22980600001756,
+    "requests_per_s": 0.11484141285163295,
+    "successes_per_s": 0.003828047095054432,
+    "ttft_s": {
+      "n": 1,
+      "p50": 217.418837300007,
+      "p95": 217.418837300007
+    },
+    "duration_s": {
+      "n": 30,
+      "p50": 0.8367958500020904,
+      "p95": 111.44100073500684
+    },
+    "http_status": {
+      "200": 30
+    }
+  }
+]

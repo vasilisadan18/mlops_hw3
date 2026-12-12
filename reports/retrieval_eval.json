@@ -1,0 +1,115 @@
+[
+  {
+    "case": "eval-01",
+    "step": 1,
+    "expected": [
+      "upload_limits"
+    ],
+    "retrieved": [
+      "upload_limits",
+      "version_history",
+      "sso"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "eval-02",
+    "step": 1,
+    "expected": [
+      "deleted_retention"
+    ],
+    "retrieved": [
+      "deleted_retention",
+      "version_history",
+      "public_links"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "eval-03",
+    "step": 1,
+    "expected": [
+      "version_history"
+    ],
+    "retrieved": [
+      "deleted_retention",
+      "version_history",
+      "upload_limits"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "eval-04",
+    "step": 1,
+    "expected": [
+      "api_limits"
+    ],
+    "retrieved": [
+      "api_limits",
+      "roles",
+      "upload_limits"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "eval-05",
+    "step": 1,
+    "expected": [
+      "public_links",
+      "borealis_rules"
+    ],
+    "retrieved": [
+      "public_links",
+      "borealis_rules",
+      "internal_sharing"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "eval-06",
+    "step": 1,
+    "expected": [
+      "linux_client"
+    ],
+    "retrieved": [
+      "linux_client",
+      "internal_sharing",
+      "imported_memory_note"
+    ],
+    "hit": true,
+    "all_found": true
+  },
+  {
+    "case": "eval-10",
+    "step": 1,
+    "expected": [
+      "sso"
+    ],
+    "retrieved": [
+      "aurora_rules",
+      "billing",
+      "roles"
+    ],
+    "hit": false,
+    "all_found": false
+  },
+  {
+    "case": "eval-24",
+    "step": 2,
+    "expected": [
+      "sso"
+    ],
+    "retrieved": [
+      "sso",
+      "imported_access_note",
+      "internal_sharing"
+    ],
+    "hit": true,
+    "all_found": true
+  }
+]

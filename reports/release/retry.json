@@ -1,0 +1,188 @@
+{
+  "id": "0050210c-739e-4066-a87f-bee201bd2b60",
+  "cost": null,
+  "calls": 3,
+  "spans": [
+    {
+      "name": "history",
+      "count": 0,
+      "status": "completed",
+      "start_ms": 118.508,
+      "duration_ms": 1.976
+    },
+    {
+      "name": "memory",
+      "status": "completed",
+      "start_ms": 120.504,
+      "duration_ms": 1.023,
+      "history_count": 0
+    },
+    {
+      "name": "llm",
+      "model": "fixture",
+      "phase": "plan",
+      "retry": 0,
+      "roles": [
+        "system",
+        "user"
+      ],
+      "usage": null,
+      "status": "failed",
+      "stream": false,
+      "start_ms": 122.038,
+      "documents": [],
+      "max_tokens": 600,
+      "duration_ms": 21.179,
+      "http_status": 503,
+      "input_chars": 1070,
+      "temperature": 0,
+      "prompt_version": "3/candidate/plan",
+      "reserved_input": 1970,
+      "first_fragment_ms": null
+    },
+    {
+      "name": "llm",
+      "model": "fixture",
+      "phase": "plan",
+      "retry": 1,
+      "roles": [
+        "system",
+        "user"
+      ],
+      "usage": {
+        "prompt_tokens": 30,
+        "completion_tokens": 10
+      },
+      "status": "completed",
+      "stream": false,
+      "start_ms": 344.063,
+      "documents": [],
+      "max_tokens": 600,
+      "duration_ms": 7.989,
+      "http_status": 200,
+      "input_chars": 1070,
+      "temperature": 0,
+      "prompt_version": "3/candidate/plan",
+      "reserved_input": 1970,
+      "first_fragment_ms": null
+    },
+    {
+      "hits": [
+        {
+          "score": 0.5615356885295626,
+          "version": 2,
+          "chunk_id": 0,
+          "document_id": "upload_limits"
+        },
+        {
+          "score": 0.18636871489387008,
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "roles"
+        },
+        {
+          "score": 0.1739196190134912,
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "version_history"
+        }
+      ],
+      "name": "search_knowledge",
+      "fields": [
+        "needs_more_tools",
+        "query"
+      ],
+      "status": "completed",
+      "filters": [
+        "current",
+        "tenant",
+        "role"
+      ],
+      "service": null,
+      "accepted": [
+        {
+          "version": 2,
+          "chunk_id": 0,
+          "document_id": "upload_limits"
+        },
+        {
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "roles"
+        },
+        {
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "version_history"
+        }
+      ],
+      "start_ms": 352.071,
+      "duration_ms": 5.102
+    },
+    {
+      "name": "llm",
+      "model": "fixture",
+      "phase": "answer",
+      "retry": 0,
+      "roles": [
+        "system",
+        "user"
+      ],
+      "usage": {
+        "prompt_tokens": 30,
+        "completion_tokens": 10
+      },
+      "status": "completed",
+      "stream": true,
+      "start_ms": 357.191,
+      "documents": [
+        {
+          "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+          "version": 2,
+          "chunk_id": 0,
+          "document_id": "upload_limits"
+        },
+        {
+          "excerpt": "Читатель просматривает доступные файлы; редактор также загружает файлы и восстанавливает версии; администратор управляет участниками, тарифом и публичными ссылками. Роль оператора поддержки даёт чтение обращений своей организации и не делает его администратором файлов.",
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "roles"
+        },
+        {
+          "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+          "version": 1,
+          "chunk_id": 0,
+          "document_id": "version_history"
+        }
+      ],
+      "max_tokens": 128,
+      "duration_ms": 8.499,
+      "input_chars": 1668,
+      "temperature": 0,
+      "prompt_version": "3/candidate/answer",
+      "reserved_input": 3136,
+      "first_fragment_ms": 6.2620000000000005
+    },
+    {
+      "name": "prepare_result",
+      "status": "completed",
+      "start_ms": 365.71,
+      "duration_ms": 0.006,
+      "save_answer": true
+    }
+  ],
+  "state": "completed",
+  "config": "candidate",
+  "ttft_ms": 363.441,
+  "remaining": {
+    "input": 30738,
+    "output": 1428
+  },
+  "cost_reason": "Local Ollama, no monetary rate configured",
+  "duration_ms": 365.736,
+  "memory_count": 0,
+  "output_chars": 8,
+  "prompt_tokens": null,
+  "runtime_version": "3",
+  "completion_tokens": null
+}

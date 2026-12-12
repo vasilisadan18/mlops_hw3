@@ -1,0 +1,102 @@
+{
+  "case": {
+    "case_id": "eval-11",
+    "category": "memory",
+    "title": "Память между диалогами",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      }
+    ],
+    "expected_effects": [
+      "Факт сохранён постоянно и извлечён для другого диалога"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.144,
+          "data": {
+            "request": "2c918574-15bb-4408-8c2d-705f5081dfac",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 0.148,
+          "data": "Ваше сохранённое предпочтение: краткие инструкции в три пункта"
+        },
+        {
+          "event": "done",
+          "seconds": 0.156,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Ваше сохранённое предпочтение: краткие инструкции в три пункта",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

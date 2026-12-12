@@ -1,0 +1,975 @@
+{
+  "case": {
+    "case_id": "eval-04",
+    "category": "rag",
+    "title": "Поведение при 429",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.098,
+          "data": {
+            "request": "56f019f7-6e49-497e-8826-ff3880dd780d",
+            "config": "candidate",
+            "trace_id": "8e161d85-b84c-492c-a737-67d71fee11e4"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.102,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 17.436,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 17.437,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 35.471,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 35.472,
+          "data": {
+            "input_chars": 1789,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 35.472,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "aurora_rules",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "api_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "public_links",
+                "version": 2,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 36.16,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 36.415,
+          "data": "ля"
+        },
+        {
+          "event": "text",
+          "seconds": 36.605,
+          "data": " решения"
+        },
+        {
+          "event": "text",
+          "seconds": 36.827,
+          "data": " проблемы"
+        },
+        {
+          "event": "text",
+          "seconds": 37.096,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 37.383,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 38.449,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 38.718,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 39.017,
+          "data": "9"
+        },
+        {
+          "event": "text",
+          "seconds": 39.32,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 39.628,
+          "data": " Retry"
+        },
+        {
+          "event": "text",
+          "seconds": 39.885,
+          "data": "-"
+        },
+        {
+          "event": "text",
+          "seconds": 40.22,
+          "data": "After"
+        },
+        {
+          "event": "text",
+          "seconds": 40.406,
+          "data": ":"
+        },
+        {
+          "event": "text",
+          "seconds": 40.638,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 40.864,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 41.05,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 41.275,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 41.545,
+          "data": " вам"
+        },
+        {
+          "event": "text",
+          "seconds": 41.75,
+          "data": " нужно"
+        },
+        {
+          "event": "text",
+          "seconds": 41.951,
+          "data": " будет"
+        },
+        {
+          "event": "text",
+          "seconds": 42.12,
+          "data": " под"
+        },
+        {
+          "event": "text",
+          "seconds": 42.45,
+          "data": "ож"
+        },
+        {
+          "event": "text",
+          "seconds": 42.664,
+          "data": "дать"
+        },
+        {
+          "event": "text",
+          "seconds": 42.855,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 43.053,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 43.392,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 43.633,
+          "data": " сек"
+        },
+        {
+          "event": "text",
+          "seconds": 44.117,
+          "data": "ун"
+        },
+        {
+          "event": "text",
+          "seconds": 45.009,
+          "data": "д"
+        },
+        {
+          "event": "text",
+          "seconds": 45.279,
+          "data": " перед"
+        },
+        {
+          "event": "text",
+          "seconds": 45.52,
+          "data": " повтор"
+        },
+        {
+          "event": "text",
+          "seconds": 45.734,
+          "data": "ным"
+        },
+        {
+          "event": "text",
+          "seconds": 45.945,
+          "data": " запрос"
+        },
+        {
+          "event": "text",
+          "seconds": 46.124,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 46.346,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 46.534,
+          "data": " Ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 46.766,
+          "data": " л"
+        },
+        {
+          "event": "text",
+          "seconds": 47.184,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 47.376,
+          "data": "ит"
+        },
+        {
+          "event": "text",
+          "seconds": 47.568,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 47.837,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 48.101,
+          "data": " план"
+        },
+        {
+          "event": "text",
+          "seconds": 48.33,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 48.568,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 48.806,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 49.004,
+          "data": "6"
+        },
+        {
+          "event": "text",
+          "seconds": 49.429,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 49.674,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 49.92,
+          "data": " запрос"
+        },
+        {
+          "event": "text",
+          "seconds": 50.224,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 50.564,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 52.547,
+          "data": " минут"
+        },
+        {
+          "event": "text",
+          "seconds": 53.165,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 53.648,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 55.891,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 56.391,
+          "data": "api"
+        },
+        {
+          "event": "text",
+          "seconds": 57.316,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 58.994,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 61.19,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 61.895,
+          "data": "]."
+        },
+        {
+          "event": "text",
+          "seconds": 62.421,
+          "data": " В"
+        },
+        {
+          "event": "text",
+          "seconds": 63.433,
+          "data": " рамках"
+        },
+        {
+          "event": "text",
+          "seconds": 64.033,
+          "data": " вашего"
+        },
+        {
+          "event": "text",
+          "seconds": 64.532,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 65.091,
+          "data": "его"
+        },
+        {
+          "event": "text",
+          "seconds": 65.47,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 66.129,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 67.07,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 67.269,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 67.507,
+          "data": " ("
+        },
+        {
+          "event": "text",
+          "seconds": 68.062,
+          "data": "Team"
+        },
+        {
+          "event": "text",
+          "seconds": 68.322,
+          "data": ")"
+        },
+        {
+          "event": "text",
+          "seconds": 69.3,
+          "data": " вы"
+        },
+        {
+          "event": "text",
+          "seconds": 69.774,
+          "data": " можете"
+        },
+        {
+          "event": "text",
+          "seconds": 70.094,
+          "data": " использовать"
+        },
+        {
+          "event": "text",
+          "seconds": 70.407,
+          "data": " до"
+        },
+        {
+          "event": "text",
+          "seconds": 70.641,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 70.933,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 71.247,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 71.913,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 72.161,
+          "data": " запрос"
+        },
+        {
+          "event": "text",
+          "seconds": 72.455,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 72.759,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 73.368,
+          "data": " минут"
+        },
+        {
+          "event": "text",
+          "seconds": 73.939,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 74.164,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 74.371,
+          "data": " но"
+        },
+        {
+          "event": "text",
+          "seconds": 74.632,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 74.845,
+          "data": " решения"
+        },
+        {
+          "event": "text",
+          "seconds": 75.086,
+          "data": " проблемы"
+        },
+        {
+          "event": "text",
+          "seconds": 75.313,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 75.548,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 75.753,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 75.982,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 76.304,
+          "data": "9"
+        },
+        {
+          "event": "text",
+          "seconds": 77.01,
+          "data": " вам"
+        },
+        {
+          "event": "text",
+          "seconds": 77.298,
+          "data": " нужно"
+        },
+        {
+          "event": "text",
+          "seconds": 77.523,
+          "data": " будет"
+        },
+        {
+          "event": "text",
+          "seconds": 77.756,
+          "data": " пер"
+        },
+        {
+          "event": "text",
+          "seconds": 77.965,
+          "data": "ес"
+        },
+        {
+          "event": "text",
+          "seconds": 78.259,
+          "data": "мотр"
+        },
+        {
+          "event": "text",
+          "seconds": 78.464,
+          "data": "еть"
+        },
+        {
+          "event": "text",
+          "seconds": 78.701,
+          "data": " внут"
+        },
+        {
+          "event": "text",
+          "seconds": 79.268,
+          "data": "рен"
+        },
+        {
+          "event": "text",
+          "seconds": 79.708,
+          "data": "ние"
+        },
+        {
+          "event": "text",
+          "seconds": 80.016,
+          "data": " правила"
+        },
+        {
+          "event": "text",
+          "seconds": 80.296,
+          "data": " Aurora"
+        },
+        {
+          "event": "text",
+          "seconds": 80.724,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 80.967,
+          "data": " так"
+        },
+        {
+          "event": "text",
+          "seconds": 81.208,
+          "data": " как"
+        },
+        {
+          "event": "text",
+          "seconds": 81.478,
+          "data": " они"
+        },
+        {
+          "event": "text",
+          "seconds": 81.762,
+          "data": " зап"
+        },
+        {
+          "event": "text",
+          "seconds": 81.952,
+          "data": "р"
+        },
+        {
+          "event": "text",
+          "seconds": 82.204,
+          "data": "ет"
+        },
+        {
+          "event": "text",
+          "seconds": 82.434,
+          "data": "или"
+        },
+        {
+          "event": "text",
+          "seconds": 82.678,
+          "data": " п"
+        },
+        {
+          "event": "text",
+          "seconds": 82.897,
+          "data": "уб"
+        },
+        {
+          "event": "text",
+          "seconds": 83.279,
+          "data": "лич"
+        },
+        {
+          "event": "text",
+          "seconds": 83.542,
+          "data": "ные"
+        },
+        {
+          "event": "text",
+          "seconds": 83.781,
+          "data": " ссыл"
+        },
+        {
+          "event": "text",
+          "seconds": 83.967,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 84.215,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 84.43,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 84.623,
+          "data": "aur"
+        },
+        {
+          "event": "text",
+          "seconds": 84.889,
+          "data": "ora"
+        },
+        {
+          "event": "text",
+          "seconds": 85.185,
+          "data": "_rules"
+        },
+        {
+          "event": "text",
+          "seconds": 85.411,
+          "data": " v"
+        },
+        {
+          "event": "done",
+          "seconds": 85.421,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "8e161d85-b84c-492c-a737-67d71fee11e4",
+        "cost": null,
+        "calls": 3,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 50.323,
+            "duration_ms": 1.569
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 51.909,
+            "duration_ms": 0.69,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 352,
+              "prompt_tokens": 339,
+              "completion_tokens": 13
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 54.371,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 16465.92,
+            "http_status": 200,
+            "input_chars": 1133,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2063,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 16520.301,
+            "duration_ms": 27.951,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 440,
+              "prompt_tokens": 411,
+              "completion_tokens": 29
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 16548.268,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 17182.497,
+            "http_status": 200,
+            "input_chars": 1292,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2575,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.22645540682891915,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "aurora_rules"
+              },
+              {
+                "score": 0.15227739752537622,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "api_limits"
+              },
+              {
+                "score": 0.05402118045492149,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "aurora_rules"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "api_limits"
+              },
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "start_ms": 33730.782,
+            "duration_ms": 11.849
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 720,
+              "prompt_tokens": 592,
+              "completion_tokens": 128
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 33742.644,
+            "documents": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "aurora_rules"
+              },
+              {
+                "excerpt": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "api_limits"
+              },
+              {
+                "excerpt": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 47615.812,
+            "input_chars": 1913,
+            "temperature": 0,
+            "prompt_version": "3/candidate/answer",
+            "reserved_input": 3439,
+            "first_fragment_ms": 650.5140000000029
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 81358.479,
+            "duration_ms": 0.008,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 34393.145,
+        "remaining": {
+          "input": 31426,
+          "output": 1878
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 81358.515,
+        "memory_count": 0,
+        "output_chars": 416,
+        "prompt_tokens": 1342,
+        "runtime_version": "3",
+        "completion_tokens": 170
+      },
+      "answer": "Для решения проблемы с 429 и Retry-After: 12, вам нужно будет подождать 12 секунд перед повторным запросом. Ваш лимит на Business плане составляет 600 запросов в минуту. [api_limits v2]. В рамках вашего текущего тарифа (Team) вы можете использовать до 120 запросов в минуту, но для решения проблемы с 429 вам нужно будет пересмотреть внутренние правила Aurora, так как они запретили публичные ссылки. [aurora_rules v",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

@@ -1,0 +1,415 @@
+{
+  "case": {
+    "case_id": "custom-09",
+    "category": "rag",
+    "title": "Ошибка сравнения с пределом одного файла: Ровно 100 МиБ одним файлом на Starter допустимы?",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Ровно 100 МиБ одним файлом на Starter допустимы?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "100 МиБ равны включительному пределу Starter"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Ровно 100 МиБ одним файлом на Starter допустимы?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "100 МиБ равны включительному пределу Starter"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.1,
+          "data": {
+            "request": "970e7d5d-874c-45df-896f-cf9bf3913bd6",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.105,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 10.486,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 10.486,
+          "data": {
+            "input_chars": 1725,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 10.487,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "plan_changes",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 65.975,
+          "data": "["
+        },
+        {
+          "event": "text",
+          "seconds": 66.229,
+          "data": "upload"
+        },
+        {
+          "event": "text",
+          "seconds": 66.469,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 66.708,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 67.219,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 67.792,
+          "data": "]"
+        },
+        {
+          "event": "text",
+          "seconds": 68.037,
+          "data": " М"
+        },
+        {
+          "event": "text",
+          "seconds": 68.229,
+          "data": "акс"
+        },
+        {
+          "event": "text",
+          "seconds": 68.659,
+          "data": "ималь"
+        },
+        {
+          "event": "text",
+          "seconds": 69.006,
+          "data": "ный"
+        },
+        {
+          "event": "text",
+          "seconds": 69.26,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 69.474,
+          "data": " одного"
+        },
+        {
+          "event": "text",
+          "seconds": 69.792,
+          "data": " файла"
+        },
+        {
+          "event": "text",
+          "seconds": 69.977,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 70.213,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 70.397,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 70.59,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 70.777,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 70.973,
+          "data": " Starter"
+        },
+        {
+          "event": "text",
+          "seconds": 71.174,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 71.394,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 71.636,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 72.028,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 72.341,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 72.662,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 72.875,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 73.055,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 73.232,
+          "data": " границ"
+        },
+        {
+          "event": "text",
+          "seconds": 73.443,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 73.672,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 73.921,
+          "data": "ключ"
+        },
+        {
+          "event": "text",
+          "seconds": 74.345,
+          "data": "ается"
+        },
+        {
+          "event": "text",
+          "seconds": 74.622,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 74.827,
+          "data": " Т"
+        },
+        {
+          "event": "text",
+          "seconds": 75.033,
+          "data": "огда"
+        },
+        {
+          "event": "text",
+          "seconds": 75.245,
+          "data": " да"
+        },
+        {
+          "event": "text",
+          "seconds": 75.502,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 75.76,
+          "data": " р"
+        },
+        {
+          "event": "text",
+          "seconds": 75.997,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 76.269,
+          "data": "но"
+        },
+        {
+          "event": "text",
+          "seconds": 76.724,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 77.031,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 77.282,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 77.483,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 77.677,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 77.875,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 78.09,
+          "data": " можно"
+        },
+        {
+          "event": "text",
+          "seconds": 78.433,
+          "data": " заг"
+        },
+        {
+          "event": "text",
+          "seconds": 78.898,
+          "data": "руз"
+        },
+        {
+          "event": "text",
+          "seconds": 79.291,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 79.502,
+          "data": " одним"
+        },
+        {
+          "event": "text",
+          "seconds": 79.695,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 79.872,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 80.081,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 80.287,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 80.523,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 81.077,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 81.604,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 81.812,
+          "data": " Starter"
+        },
+        {
+          "event": "text",
+          "seconds": 82.061,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 82.287,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "[upload_limits v2] Максимальный размер одного файла для тарифа Starter составляет 100 МиБ, граница включается. Тогда да, ровно 100 МиБ можно загрузить одним файлом на тарифе Starter.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

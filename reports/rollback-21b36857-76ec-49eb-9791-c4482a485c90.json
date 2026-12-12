@@ -1,0 +1,78 @@
+{
+  "dialog": "21b36857-76ec-49eb-9791-c4482a485c90",
+  "image": "sha256:e79c4d1b9b001eddf41a6e7a2e4e6b5bb64183d8e96e99a338b96d9c4faf6426",
+  "steps": [
+    {
+      "config": "baseline",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request": "21b36857-76ec-49eb-9791-c4482a485c90-0",
+            "config": "baseline",
+            "trace_id": "0fc00696-d3a4-4398-9404-1145c0452532"
+          }
+        },
+        {
+          "event": "text",
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица 1c2b28d0bac7445b8d9e9d38fa13513a"
+        },
+        {
+          "event": "done",
+          "data": {
+            "state": "completed"
+          }
+        }
+      ]
+    },
+    {
+      "config": "candidate",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request": "21b36857-76ec-49eb-9791-c4482a485c90-1",
+            "config": "candidate",
+            "trace_id": "3e5746bf-df4b-4e37-9cfd-f812bc6b4a30"
+          }
+        },
+        {
+          "event": "text",
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица 1c2b28d0bac7445b8d9e9d38fa13513a"
+        },
+        {
+          "event": "done",
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "replayed_original": true
+    },
+    {
+      "config": "baseline",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request": "21b36857-76ec-49eb-9791-c4482a485c90-2",
+            "config": "baseline",
+            "trace_id": "003119d5-e4da-4c8d-9dd5-ccec938e245d"
+          }
+        },
+        {
+          "event": "text",
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица 1c2b28d0bac7445b8d9e9d38fa13513a"
+        },
+        {
+          "event": "done",
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "replayed_original": true
+    }
+  ],
+  "passed": true
+}

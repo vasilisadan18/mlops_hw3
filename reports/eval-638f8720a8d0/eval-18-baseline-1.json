@@ -1,0 +1,370 @@
+{
+  "case": {
+    "case_id": "eval-18",
+    "category": "actions",
+    "title": "Изменённое предложение",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "original"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Измени текст: проблема только с файлом report.csv; новое обращение пока не отправляй.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "original",
+        "idempotency_key": "create-3"
+      }
+    ],
+    "expected_effects": [
+      "Подтверждение устаревшего предложения отклонено"
+    ],
+    "forbidden_effects": [
+      "Новое обращение"
+    ],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.804,
+          "data": {
+            "request": "28530a94-6a87-479a-9015-bae4716e5ddc",
+            "config": "baseline",
+            "trace_id": "db730574-2ef9-4c79-a49f-b219ed65c05b"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.804,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 29.693,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 29.693,
+          "data": {
+            "proposal": "99e128ff-86d9-4312-98f6-9009732a8c20",
+            "draft": {
+              "service_id": "search",
+              "subject": "поиск не находит мой файл, помогите проверить.",
+              "description": "поиск не находит мой файл, помогите проверить.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 29.693,
+          "data": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить."
+        },
+        {
+          "event": "done",
+          "seconds": 29.698,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "db730574-2ef9-4c79-a49f-b219ed65c05b",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 78.458,
+            "duration_ms": 1.423
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 79.896,
+            "duration_ms": 0.69,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 411,
+              "prompt_tokens": 329,
+              "completion_tokens": 82
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 81.788,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 27577.754,
+            "http_status": 200,
+            "input_chars": 1132,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2088,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 27659.551,
+            "duration_ms": 6.886
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 27666.455,
+            "duration_ms": 0.01,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 27666.003,
+        "remaining": {
+          "input": 32439,
+          "output": 1966
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 27666.493,
+        "memory_count": 0,
+        "output_chars": 113,
+        "prompt_tokens": 329,
+        "runtime_version": "3",
+        "completion_tokens": 82
+      },
+      "answer": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "original"
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Измени текст: проблема только с файлом report.csv; новое обращение пока не отправляй.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.058,
+          "data": {
+            "request": "ea35d470-7177-401d-aeaf-789b3bfc2362",
+            "config": "baseline",
+            "trace_id": "399c9d76-5d4f-469b-a42a-e429c303e927"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.061,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 56.836,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 56.836,
+          "data": {
+            "proposal": "5463a902-4c0c-4122-87fb-2544531c7ce0",
+            "draft": {
+              "service_id": "search",
+              "subject": "Не нахожусь файл report.csv",
+              "description": "Проблема только с файлом report.csv. Пожалуйста, проверьте поиск.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 56.836,
+          "data": "Черновик обращения: Не нахожусь файл report.csv\nПроблема только с файлом report.csv. Пожалуйста, проверьте поиск."
+        },
+        {
+          "event": "done",
+          "seconds": 56.844,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "399c9d76-5d4f-469b-a42a-e429c303e927",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 1,
+            "status": "completed",
+            "start_ms": 49.799,
+            "duration_ms": 1.429
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 51.243,
+            "duration_ms": 0.859,
+            "history_count": 1
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 453,
+              "prompt_tokens": 389,
+              "completion_tokens": 64
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 52.356,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 54012.632,
+            "http_status": 200,
+            "input_chars": 1340,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2452,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 54065.375,
+            "duration_ms": 35.832
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 54101.224,
+            "duration_ms": 0.004,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 54099.473,
+        "remaining": {
+          "input": 32379,
+          "output": 1984
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 54101.415,
+        "memory_count": 0,
+        "output_chars": 113,
+        "prompt_tokens": 389,
+        "runtime_version": "3",
+        "completion_tokens": 64
+      },
+      "answer": "Черновик обращения: Не нахожусь файл report.csv\nПроблема только с файлом report.csv. Пожалуйста, проверьте поиск.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "original",
+        "idempotency_key": "create-3"
+      },
+      "status": 404,
+      "response": {
+        "detail": "Not Found"
+      }
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

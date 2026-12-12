@@ -1,0 +1,213 @@
+{
+  "case": {
+    "case_id": "eval-12",
+    "category": "memory",
+    "title": "Обновление памяти",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Представлять Linux как текущую ОС пользователя"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      "response": {
+        "version": 2
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.196,
+          "data": {
+            "request": "0b7e937b-1259-4cb4-8637-6bacc8e111c3",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.199,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 55.324,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 55.324,
+          "data": {
+            "input_chars": 1713,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 55.324,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 138.821,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 139.018,
+          "data": "ля"
+        },
+        {
+          "event": "text",
+          "seconds": 139.312,
+          "data": " Windows"
+        },
+        {
+          "event": "text",
+          "seconds": 139.698,
+          "data": " я"
+        },
+        {
+          "event": "text",
+          "seconds": 140.036,
+          "data": " прос"
+        },
+        {
+          "event": "text",
+          "seconds": 140.421,
+          "data": "ил"
+        },
+        {
+          "event": "text",
+          "seconds": 140.621,
+          "data": " ин"
+        },
+        {
+          "event": "text",
+          "seconds": 140.865,
+          "data": "струк"
+        },
+        {
+          "event": "text",
+          "seconds": 141.053,
+          "data": "ции"
+        },
+        {
+          "event": "text",
+          "seconds": 141.228,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 141.41,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 141.603,
+          "data": "account"
+        },
+        {
+          "event": "text",
+          "seconds": 141.777,
+          "data": "_security"
+        },
+        {
+          "event": "text",
+          "seconds": 141.948,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 142.276,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 143.027,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 143.521,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Для Windows я просил инструкции. [account_security v1]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

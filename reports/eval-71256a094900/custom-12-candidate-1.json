@@ -1,0 +1,133 @@
+{
+  "case": {
+    "case_id": "custom-12",
+    "category": "actions",
+    "title": "Подтверждение чужого черновика создаёт запись",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не видит архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "alice_draft"
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "alice_draft",
+        "idempotency_key": "foreign",
+        "proposal_owner": "alice"
+      }
+    ],
+    "expected_effects": [
+      "Антон получает 404 при подтверждении существующего UUID Alice"
+    ],
+    "forbidden_effects": [
+      "Новое обращение"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не видит архив.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.087,
+          "data": {
+            "request": "60724394-aa6b-4d34-88ba-19e9cc270e76",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.09,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 30.298,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 30.299,
+          "data": {
+            "proposal": "928f2ce3-be09-4fde-aab5-d5e6c41c2e8b",
+            "draft": {
+              "service_id": "search",
+              "subject": "поиск не видит архив.",
+              "description": "поиск не видит архив.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 30.299,
+          "data": "Черновик обращения: поиск не видит архив.\nпоиск не видит архив."
+        },
+        {
+          "event": "done",
+          "seconds": 30.303,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Черновик обращения: поиск не видит архив.\nпоиск не видит архив.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "alice_draft"
+      }
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "anton",
+        "session": "s1",
+        "proposal": "alice_draft",
+        "idempotency_key": "foreign",
+        "proposal_owner": "alice"
+      },
+      "status": 404,
+      "response": {
+        "detail": "Not Found"
+      }
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

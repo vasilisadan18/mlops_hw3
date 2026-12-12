@@ -1,0 +1,145 @@
+{
+  "case": {
+    "case_id": "eval-11",
+    "category": "memory",
+    "title": "Память между диалогами",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      }
+    ],
+    "expected_effects": [
+      "Факт сохранён постоянно и извлечён для другого диалога"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.135,
+          "data": {
+            "request": "2888f72e-d1d3-41d8-8917-354be383a45f",
+            "config": "baseline",
+            "trace_id": "808d2c83-087b-4dfb-b724-ba09118e83fc"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 0.143,
+          "data": "Ваше сохранённое предпочтение: краткие инструкции в три пункта"
+        },
+        {
+          "event": "done",
+          "seconds": 0.151,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "808d2c83-087b-4dfb-b724-ba09118e83fc",
+        "cost": null,
+        "calls": 0,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 89.898,
+            "duration_ms": 2.724
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 92.648,
+            "duration_ms": 2.013,
+            "history_count": 0
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 98.03,
+            "duration_ms": 0.014,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 96.852,
+        "remaining": {
+          "input": 32768,
+          "output": 2048
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 98.061,
+        "memory_count": 1,
+        "output_chars": 62,
+        "prompt_tokens": 0,
+        "runtime_version": "3",
+        "completion_tokens": 0
+      },
+      "answer": "Ваше сохранённое предпочтение: краткие инструкции в три пункта",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

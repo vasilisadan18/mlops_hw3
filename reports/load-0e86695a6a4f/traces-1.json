@@ -1,0 +1,4802 @@
+{
+  "3f71ebe9-503c-4627-a733-07362c3b8267": {
+    "id": "e3b0f397-3a99-40db-bf52-37c5adaecc1a",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 299.477,
+        "duration_ms": 18.463
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 317.954,
+        "duration_ms": 4.343,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 368,
+          "prompt_tokens": 328,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 323.381,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 34306.352,
+        "http_status": 200,
+        "input_chars": 1103,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2025,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.24476773194918955,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "score": 0.17057205980525325,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.15249857033260467,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "start_ms": 34631.603,
+        "duration_ms": 101.816
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 797,
+          "prompt_tokens": 757,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 34733.439,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 600,
+        "duration_ms": 100827.404,
+        "http_status": 200,
+        "input_chars": 2212,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 4027,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 135561.474,
+        "duration_ms": 5.0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 602,
+          "prompt_tokens": 514,
+          "completion_tokens": 88
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 135566.495,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 107112.379,
+        "input_chars": 1620,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3013,
+        "first_fragment_ms": 76451.71600000001
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 242679.138,
+        "duration_ms": 0.014,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 212017.996,
+    "remaining": {
+      "input": 31169,
+      "output": 1880
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 242680.447,
+    "memory_count": 0,
+    "output_chars": 260,
+    "prompt_tokens": 1599,
+    "runtime_version": "3",
+    "completion_tokens": 168
+  },
+  "9e9bf1ab-e193-40d7-a42b-73c33cc31cf5": {
+    "id": "a06c15ba-3880-44a3-922b-71783479c3ee",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 600.331,
+        "duration_ms": 19.198
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 619.548,
+        "duration_ms": 6.022,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 628.128,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 14860.477,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 15488.616,
+        "duration_ms": 1087.748,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 443,
+          "prompt_tokens": 416,
+          "completion_tokens": 27
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 16576.382,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 22006.121,
+        "http_status": 200,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 38582.525,
+        "duration_ms": 11.225,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 506,
+          "prompt_tokens": 488,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 38593.766,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 17782.374,
+        "http_status": 200,
+        "input_chars": 1494,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 3154,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 56376.159,
+        "duration_ms": 1.445
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 56377.623,
+        "duration_ms": 0.006,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 31525,
+      "output": 1985
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 56377.66,
+    "memory_count": 0,
+    "prompt_tokens": 1243,
+    "runtime_version": "3",
+    "completion_tokens": 63
+  },
+  "8beae111-c5b5-427c-af38-a26f1e2c48b7": {
+    "id": "db56fb04-c4ab-47ec-aedf-dc49c0757626",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 230.19,
+        "duration_ms": 9.448
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 239.653,
+        "duration_ms": 0.678,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 365,
+          "prompt_tokens": 330,
+          "completion_tokens": 35
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 240.606,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 15206.9,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.29092868272585615,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.11899703582075609,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.0496521024619361,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 15447.547,
+        "duration_ms": 62.414
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 583,
+          "prompt_tokens": 512,
+          "completion_tokens": 71
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 15509.978,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 76559.357,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 53211.695999999996
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 92069.565,
+        "duration_ms": 0.007,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 68721.647,
+    "remaining": {
+      "input": 31926,
+      "output": 1942
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 92069.833,
+    "memory_count": 0,
+    "output_chars": 275,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 106
+  },
+  "82713a99-2b4f-463d-9ece-0763760e9393": {
+    "id": "3082db1e-b0d1-42c9-b7e8-66e7d601f301",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 127.898,
+        "duration_ms": 8.316
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 136.267,
+        "duration_ms": 1.699,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 345,
+          "prompt_tokens": 332,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 138.655,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 9202.655,
+        "http_status": 200,
+        "input_chars": 1115,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2048,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 9341.333,
+        "duration_ms": 408.739,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 439,
+          "prompt_tokens": 407,
+          "completion_tokens": 32
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 9750.087,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 21874.748,
+        "http_status": 200,
+        "input_chars": 1284,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2570,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.26107260102247043,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "plan_changes"
+          },
+          {
+            "score": 0.23931796337536798,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.20542041109672876,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "plan_changes"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 31624.849,
+        "duration_ms": 45.419
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 688,
+          "prompt_tokens": 614,
+          "completion_tokens": 74
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 31670.283,
+        "documents": [
+          {
+            "excerpt": "Администратор может повысить тариф немедленно через личный кабинет. Понижение применяется со следующего расчётного периода. Агент поддержки не меняет тариф. Текущий тариф проверяется через get_account. Заявление пользователя о смене тарифа не заменяет результат этой проверки.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "plan_changes"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 108224.192,
+        "input_chars": 2029,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3660,
+        "first_fragment_ms": 81320.183
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 139894.743,
+        "duration_ms": 0.011,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 112990.437,
+    "remaining": {
+      "input": 31415,
+      "output": 1929
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 139896.506,
+    "memory_count": 0,
+    "output_chars": 217,
+    "prompt_tokens": 1353,
+    "runtime_version": "3",
+    "completion_tokens": 119
+  },
+  "08b59134-3469-48bb-ab73-8850c5904561": {
+    "id": "15e05838-0395-4e8f-91f1-a689828ad6d5",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 166.199,
+        "duration_ms": 11.266
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 177.481,
+        "duration_ms": 3.123,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 338,
+          "prompt_tokens": 320,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 181.929,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 18357.608,
+        "http_status": 200,
+        "input_chars": 1113,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2054,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 18539.753,
+        "duration_ms": 135.23,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 423,
+          "prompt_tokens": 398,
+          "completion_tokens": 25
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 18674.998,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 21310.025,
+        "http_status": 200,
+        "input_chars": 1327,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2672,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_ticket",
+        "fields": [
+          "ticket_id"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 39985.081,
+        "duration_ms": 215.635,
+        "http_status": 404
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 40200.737,
+        "duration_ms": 0.004,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 40198.148,
+    "remaining": {
+      "input": 32050,
+      "output": 2005
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 40200.942,
+    "memory_count": 0,
+    "output_chars": 54,
+    "prompt_tokens": 718,
+    "runtime_version": "3",
+    "completion_tokens": 43
+  },
+  "12344254-81f5-4e2e-9ce3-72707a3912e4": {
+    "id": "0eb2d370-8736-4a95-99e3-5fbdbf5c7a2e",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 171.929,
+        "duration_ms": 8.025
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 179.975,
+        "duration_ms": 3.941,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 368,
+          "prompt_tokens": 328,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 185.914,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 14934.415,
+        "http_status": 200,
+        "input_chars": 1103,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2025,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.24476773194918955,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "score": 0.17057205980525325,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.15249857033260467,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "start_ms": 15120.341,
+        "duration_ms": 14.722
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 797,
+          "prompt_tokens": 757,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 15135.082,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 600,
+        "duration_ms": 86369.139,
+        "http_status": 200,
+        "input_chars": 2212,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 4027,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 101504.504,
+        "duration_ms": 2.477
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 603,
+          "prompt_tokens": 514,
+          "completion_tokens": 89
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 101506.996,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 86220.591,
+        "input_chars": 1620,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3013,
+        "first_fragment_ms": 55648.65999999999
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 187727.72,
+        "duration_ms": 0.008,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 157155.624,
+    "remaining": {
+      "input": 31169,
+      "output": 1879
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 187728.43,
+    "memory_count": 0,
+    "output_chars": 264,
+    "prompt_tokens": 1599,
+    "runtime_version": "3",
+    "completion_tokens": 169
+  },
+  "6547dc9f-04bd-46c0-8607-2ce0ef476c32": {
+    "id": "f6c55c61-72b0-4734-aaf1-b3ca45eebcdc",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 469.982,
+        "duration_ms": 27.502
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 497.505,
+        "duration_ms": 9.391,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 508.94,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 11932.792,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 12441.745,
+        "duration_ms": 106.295,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 443,
+          "prompt_tokens": 416,
+          "completion_tokens": 27
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 12548.051,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 16602.352,
+        "http_status": 200,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 29150.436,
+        "duration_ms": 17.28,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 506,
+          "prompt_tokens": 488,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 29167.732,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 15705.587,
+        "http_status": 200,
+        "input_chars": 1494,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 3154,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 44873.382,
+        "duration_ms": 0.56
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 44873.957,
+        "duration_ms": 0.005,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 31525,
+      "output": 1985
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 44873.983,
+    "memory_count": 0,
+    "prompt_tokens": 1243,
+    "runtime_version": "3",
+    "completion_tokens": 63
+  },
+  "e6c8d72b-b6d5-43eb-891a-efe5a18c4a9c": {
+    "id": "ea3d295f-19c2-4db7-90b0-8b9e361f3e80",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 63.289,
+        "duration_ms": 1.436
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 64.741,
+        "duration_ms": 0.902,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 361,
+          "prompt_tokens": 330,
+          "completion_tokens": 31
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 66.032,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 15730.202,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.3914801463431356,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.14411256705570563,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.06013168224022631,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 15796.246,
+        "duration_ms": 44.215
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 583,
+          "prompt_tokens": 512,
+          "completion_tokens": 71
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 15840.473,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 74973.84,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 55699.152
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 90814.332,
+        "duration_ms": 0.004,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 71539.609,
+    "remaining": {
+      "input": 31926,
+      "output": 1946
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 90814.71,
+    "memory_count": 0,
+    "output_chars": 275,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 102
+  },
+  "63d6d370-a46e-4f1f-9a86-d2a805095de1": {
+    "id": "49a8de49-f831-4d2a-8df4-ae0e005c8960",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 177.476,
+        "duration_ms": 16.594
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 194.088,
+        "duration_ms": 2.015,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 345,
+          "prompt_tokens": 332,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 197.193,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 8519.18,
+        "http_status": 200,
+        "input_chars": 1115,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2048,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 8716.384,
+        "duration_ms": 57.717,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 420,
+          "prompt_tokens": 407,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 8774.11,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 17150.394,
+        "http_status": 200,
+        "input_chars": 1284,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2570,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 25924.522,
+        "duration_ms": 0.625
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 25925.165,
+        "duration_ms": 0.007,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32029,
+      "output": 2022
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 25925.197,
+    "memory_count": 0,
+    "prompt_tokens": 739,
+    "runtime_version": "3",
+    "completion_tokens": 26
+  },
+  "42b2b1c7-e98c-41ef-b7a5-c64e8b9c5a0e": {
+    "id": "2c405742-c9ea-42c6-9ef6-85c84e80bea8",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 197.353,
+        "duration_ms": 1.666
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 199.037,
+        "duration_ms": 0.983,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 338,
+          "prompt_tokens": 320,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 200.412,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 7932.723,
+        "http_status": 200,
+        "input_chars": 1113,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2054,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 8133.151,
+        "duration_ms": 10.893,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 423,
+          "prompt_tokens": 398,
+          "completion_tokens": 25
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 8144.082,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 21407.656,
+        "http_status": 200,
+        "input_chars": 1327,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2672,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_ticket",
+        "fields": [
+          "ticket_id"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 29551.758,
+        "duration_ms": 66.507,
+        "http_status": 404
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 29618.29,
+        "duration_ms": 0.007,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 29617.288,
+    "remaining": {
+      "input": 32050,
+      "output": 2005
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 29618.324,
+    "memory_count": 0,
+    "output_chars": 54,
+    "prompt_tokens": 718,
+    "runtime_version": "3",
+    "completion_tokens": 43
+  },
+  "623d2778-b475-4c13-8a63-21d3424cdcd8": {
+    "id": "80ed4ad6-c83e-46a9-a306-5c8329908a1b",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 85.418,
+        "duration_ms": 1.378
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 86.829,
+        "duration_ms": 1.128,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 368,
+          "prompt_tokens": 328,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 88.466,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 14709.287,
+        "http_status": 200,
+        "input_chars": 1103,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2025,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.24476773194918955,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "score": 0.17057205980525325,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.15249857033260467,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "start_ms": 14797.777,
+        "duration_ms": 51.972
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 797,
+          "prompt_tokens": 757,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 14849.771,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 600,
+        "duration_ms": 85986.737,
+        "http_status": 200,
+        "input_chars": 2212,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 4027,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 100836.525,
+        "duration_ms": 1.23
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 615,
+          "prompt_tokens": 514,
+          "completion_tokens": 101
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 100837.769,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 117942.585,
+        "input_chars": 1620,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3013,
+        "first_fragment_ms": 72750.274
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 218781.382,
+        "duration_ms": 0.076,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 173587.681,
+    "remaining": {
+      "input": 31169,
+      "output": 1867
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 218783.765,
+    "memory_count": 0,
+    "output_chars": 291,
+    "prompt_tokens": 1599,
+    "runtime_version": "3",
+    "completion_tokens": 181
+  },
+  "6dddb8be-ccae-4909-add2-4fa599cf454e": {
+    "id": "7470f852-3769-4eb0-8f62-b4829bee59c9",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 330.636,
+        "duration_ms": 19.567
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 350.218,
+        "duration_ms": 5.38,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 357.65,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 17041.799,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 17399.475,
+        "duration_ms": 236.907,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 443,
+          "prompt_tokens": 416,
+          "completion_tokens": 27
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 17636.394,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 24897.447,
+        "http_status": 200,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 42533.998,
+        "duration_ms": 37.119,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 506,
+          "prompt_tokens": 488,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 42571.132,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 15056.165,
+        "http_status": 200,
+        "input_chars": 1494,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 3154,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 57627.306,
+        "duration_ms": 2.175
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 57629.565,
+        "duration_ms": 0.007,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 31525,
+      "output": 1985
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 57630.606,
+    "memory_count": 0,
+    "prompt_tokens": 1243,
+    "runtime_version": "3",
+    "completion_tokens": 63
+  },
+  "8b877b48-6630-4b5c-acd6-551cd24119a7": {
+    "id": "784d865b-713c-443a-af80-6a5d7c14c789",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 216.615,
+        "duration_ms": 16.654
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 233.311,
+        "duration_ms": 4.199,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 361,
+          "prompt_tokens": 330,
+          "completion_tokens": 31
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 239.285,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 13017.478,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.3914801463431356,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.14411256705570563,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.06013168224022631,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 13256.777,
+        "duration_ms": 56.297
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 583,
+          "prompt_tokens": 512,
+          "completion_tokens": 71
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 13313.091,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 108657.288,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 67250.344
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 121971.497,
+        "duration_ms": 0.031,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 80563.226,
+    "remaining": {
+      "input": 31926,
+      "output": 1946
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 121973.188,
+    "memory_count": 0,
+    "output_chars": 275,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 102
+  },
+  "84295132-39a0-4b0a-b8b1-321e47ee7da2": {
+    "id": "e0df8d7a-1808-40a4-a094-ee9bf41a5ff6",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 315.479,
+        "duration_ms": 15.796
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 331.291,
+        "duration_ms": 7.704,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 345,
+          "prompt_tokens": 332,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 341.372,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 24212.426,
+        "http_status": 200,
+        "input_chars": 1115,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2048,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 24553.848,
+        "duration_ms": 258.434,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 420,
+          "prompt_tokens": 407,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 24812.302,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 15381.075,
+        "http_status": 200,
+        "input_chars": 1284,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2570,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 40193.388,
+        "duration_ms": 2.07
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 40195.571,
+        "duration_ms": 0.01,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32029,
+      "output": 2022
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 40196.598,
+    "memory_count": 0,
+    "prompt_tokens": 739,
+    "runtime_version": "3",
+    "completion_tokens": 26
+  },
+  "2e6d6fc4-ce0a-4bba-a539-d436d463dee5": {
+    "id": "142f0479-c5b3-420c-974e-b9f92da6cccb",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 233.012,
+        "duration_ms": 16.8
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 249.829,
+        "duration_ms": 8.018,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 338,
+          "prompt_tokens": 320,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 259.946,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 9164.732,
+        "http_status": 200,
+        "input_chars": 1113,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2054,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 9424.7,
+        "duration_ms": 20.745,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 423,
+          "prompt_tokens": 398,
+          "completion_tokens": 25
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 9445.459,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 20269.021,
+        "http_status": 200,
+        "input_chars": 1327,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2672,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_ticket",
+        "fields": [
+          "ticket_id"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 29714.497,
+        "duration_ms": 84.369,
+        "http_status": 404
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 29798.888,
+        "duration_ms": 0.006,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 29798.083,
+    "remaining": {
+      "input": 32050,
+      "output": 2005
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 29798.917,
+    "memory_count": 0,
+    "output_chars": 54,
+    "prompt_tokens": 718,
+    "runtime_version": "3",
+    "completion_tokens": 43
+  },
+  "bd81129d-d9c8-44e2-8c0f-210655751a00": {
+    "id": "3aec67cc-5b69-43d6-bb37-44887c210478",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 77.242,
+        "duration_ms": 1.637
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 78.9,
+        "duration_ms": 2.187,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 368,
+          "prompt_tokens": 328,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 83.01,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 19431.621,
+        "http_status": 200,
+        "input_chars": 1103,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2025,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.24476773194918955,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "score": 0.17057205980525325,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.15249857033260467,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "start_ms": 19514.646,
+        "duration_ms": 23.23
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 797,
+          "prompt_tokens": 757,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 19537.923,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 600,
+        "duration_ms": 80769.62,
+        "http_status": 200,
+        "input_chars": 2212,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 4027,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 100307.624,
+        "duration_ms": 2.284
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 615,
+          "prompt_tokens": 514,
+          "completion_tokens": 101
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 100309.922,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 92467.62,
+        "input_chars": 1620,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3013,
+        "first_fragment_ms": 58391.618
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 192777.651,
+        "duration_ms": 0.007,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 158701.524,
+    "remaining": {
+      "input": 31169,
+      "output": 1867
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 192779.736,
+    "memory_count": 0,
+    "output_chars": 291,
+    "prompt_tokens": 1599,
+    "runtime_version": "3",
+    "completion_tokens": 181
+  },
+  "0a5a58bd-b2c7-45c5-88c7-03cfedf88a43": {
+    "id": "e43e668f-3858-4246-837b-4af034608ec2",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 231.003,
+        "duration_ms": 18.86
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 249.876,
+        "duration_ms": 3.847,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 254.985,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 14585.754,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 14840.813,
+        "duration_ms": 232.679,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 443,
+          "prompt_tokens": 416,
+          "completion_tokens": 27
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 15073.507,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 19821.071,
+        "http_status": 200,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 34894.594,
+        "duration_ms": 12.607,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 506,
+          "prompt_tokens": 488,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 34907.22,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 18292.248,
+        "http_status": 200,
+        "input_chars": 1494,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 3154,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 53199.485,
+        "duration_ms": 0.579
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 53200.074,
+        "duration_ms": 0.004,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 31525,
+      "output": 1985
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 53200.095,
+    "memory_count": 0,
+    "prompt_tokens": 1243,
+    "runtime_version": "3",
+    "completion_tokens": 63
+  },
+  "7e619e4c-8739-463d-a94d-fca28581d1dc": {
+    "id": "b1ec9e9a-618d-4a8a-b10d-9bf813776096",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 62.832,
+        "duration_ms": 1.42
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 64.268,
+        "duration_ms": 0.631,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 361,
+          "prompt_tokens": 330,
+          "completion_tokens": 31
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 65.185,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 22186.244,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.3914801463431356,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.14411256705570563,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.06013168224022631,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 22251.449,
+        "duration_ms": 46.55
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 583,
+          "prompt_tokens": 512,
+          "completion_tokens": 71
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 22298.015,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 79850.172,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 55319.210999999996
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 102148.362,
+        "duration_ms": 0.01,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 77617.213,
+    "remaining": {
+      "input": 31926,
+      "output": 1946
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 102148.88,
+    "memory_count": 0,
+    "output_chars": 275,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 102
+  },
+  "b0a5712d-1691-4200-bd0d-1b9501f09fbb": {
+    "id": "6cac4720-f8eb-4f32-abef-471a33b1f184",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 133.066,
+        "duration_ms": 7.967
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 141.049,
+        "duration_ms": 2.384,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 345,
+          "prompt_tokens": 332,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 144.385,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 10662.393,
+        "http_status": 200,
+        "input_chars": 1115,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2048,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 10806.792,
+        "duration_ms": 210.225,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 420,
+          "prompt_tokens": 407,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 11017.029,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 14979.25,
+        "http_status": 200,
+        "input_chars": 1284,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2570,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 25996.298,
+        "duration_ms": 1.901
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 25998.219,
+        "duration_ms": 0.005,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32029,
+      "output": 2022
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 25998.248,
+    "memory_count": 0,
+    "prompt_tokens": 739,
+    "runtime_version": "3",
+    "completion_tokens": 26
+  },
+  "ccfb72d6-4313-46af-9a0b-1c3abf6e1d1f": {
+    "id": "62a9def0-fea6-4ace-886f-e48461e01de7",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 153.474,
+        "duration_ms": 2.909
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 156.403,
+        "duration_ms": 1.061,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 338,
+          "prompt_tokens": 320,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 158.083,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 7160.28,
+        "http_status": 200,
+        "input_chars": 1113,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2054,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 7318.375,
+        "duration_ms": 12.392,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 423,
+          "prompt_tokens": 398,
+          "completion_tokens": 25
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 7330.78,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 19273.422,
+        "http_status": 200,
+        "input_chars": 1327,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2672,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_ticket",
+        "fields": [
+          "ticket_id"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 26604.222,
+        "duration_ms": 75.959,
+        "http_status": 404
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 26680.199,
+        "duration_ms": 0.006,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 26679.509,
+    "remaining": {
+      "input": 32050,
+      "output": 2005
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 26680.232,
+    "memory_count": 0,
+    "output_chars": 54,
+    "prompt_tokens": 718,
+    "runtime_version": "3",
+    "completion_tokens": 43
+  },
+  "fc425f7d-0e67-4e7d-b62e-e55e6ddc10b4": {
+    "id": "257ec621-6925-4254-941b-a7f8ecd2a091",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 100.238,
+        "duration_ms": 1.7
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 101.969,
+        "duration_ms": 2.867,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 368,
+          "prompt_tokens": 328,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 105.22,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 18222.171,
+        "http_status": 200,
+        "input_chars": 1103,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2025,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.24476773194918955,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "score": 0.17057205980525325,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.15249857033260467,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "start_ms": 18327.41,
+        "duration_ms": 41.149
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 797,
+          "prompt_tokens": 757,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 18368.578,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 600,
+        "duration_ms": 77392.32,
+        "http_status": 200,
+        "input_chars": 2212,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 4027,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 95760.911,
+        "duration_ms": 0.572
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 615,
+          "prompt_tokens": 514,
+          "completion_tokens": 101
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 95761.494,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 107587.364,
+        "input_chars": 1620,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3013,
+        "first_fragment_ms": 68604.29199999999
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 203349.731,
+        "duration_ms": 0.342,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 164365.402,
+    "remaining": {
+      "input": 31169,
+      "output": 1867
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 203352.595,
+    "memory_count": 0,
+    "output_chars": 291,
+    "prompt_tokens": 1599,
+    "runtime_version": "3",
+    "completion_tokens": 181
+  },
+  "5bf933ee-8fcd-4f25-9491-830a78333545": {
+    "id": "93e24712-f99d-49a7-921d-34f7e8f9714d",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 352.175,
+        "duration_ms": 37.742
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 389.942,
+        "duration_ms": 17.372,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 424.152,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 13079.971,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 13504.149,
+        "duration_ms": 174.675,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 443,
+          "prompt_tokens": 416,
+          "completion_tokens": 27
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 13678.841,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 20127.127,
+        "http_status": 200,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 33805.988,
+        "duration_ms": 14.713,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 506,
+          "prompt_tokens": 488,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 33820.717,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 15983.947,
+        "http_status": 200,
+        "input_chars": 1494,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 3154,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 49804.674,
+        "duration_ms": 0.437
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 49805.123,
+        "duration_ms": 0.006,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 31525,
+      "output": 1985
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 49805.152,
+    "memory_count": 0,
+    "prompt_tokens": 1243,
+    "runtime_version": "3",
+    "completion_tokens": 63
+  },
+  "cb1af818-73f6-479c-bba6-cb79214d31d3": {
+    "id": "7f16030d-49d8-483d-b975-984255de2808",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 108.028,
+        "duration_ms": 1.414
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 109.458,
+        "duration_ms": 0.642,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 361,
+          "prompt_tokens": 330,
+          "completion_tokens": 31
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 110.492,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 12077.332,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.3914801463431356,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.14411256705570563,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.06013168224022631,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 12187.893,
+        "duration_ms": 85.243
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 583,
+          "prompt_tokens": 512,
+          "completion_tokens": 71
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 12273.153,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 72285.09,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 54602.342
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 84558.257,
+        "duration_ms": 0.004,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 66875.45,
+    "remaining": {
+      "input": 31926,
+      "output": 1946
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 84558.275,
+    "memory_count": 0,
+    "output_chars": 275,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 102
+  },
+  "1d10f9ec-9d7d-47f6-bf9e-141595cff1d5": {
+    "id": "7b15d9a6-0a8f-4158-9dac-039550929a95",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 104.533,
+        "duration_ms": 2.914
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 107.463,
+        "duration_ms": 0.886,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 345,
+          "prompt_tokens": 332,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 109.569,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 10475.294,
+        "http_status": 200,
+        "input_chars": 1115,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2048,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 10584.883,
+        "duration_ms": 131.444,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 420,
+          "prompt_tokens": 407,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 10716.376,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 18521.231,
+        "http_status": 200,
+        "input_chars": 1284,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2570,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 29237.626,
+        "duration_ms": 2.064
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 29239.713,
+        "duration_ms": 0.005,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32029,
+      "output": 2022
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 29239.741,
+    "memory_count": 0,
+    "prompt_tokens": 739,
+    "runtime_version": "3",
+    "completion_tokens": 26
+  },
+  "d7c3d79d-4295-4ff4-a36c-32ea91b5ee0e": {
+    "id": "54628744-020c-4861-b362-61143145c722",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 232.703,
+        "duration_ms": 1.804
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 234.523,
+        "duration_ms": 0.804,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 338,
+          "prompt_tokens": 320,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 236.103,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 6556.444,
+        "http_status": 200,
+        "input_chars": 1113,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2054,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 6792.559,
+        "duration_ms": 11.714,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 423,
+          "prompt_tokens": 398,
+          "completion_tokens": 25
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 6804.288,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 16105.648,
+        "http_status": 200,
+        "input_chars": 1327,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2672,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_ticket",
+        "fields": [
+          "ticket_id"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 22909.948,
+        "duration_ms": 49.521,
+        "http_status": 404
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 22959.493,
+        "duration_ms": 0.007,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 22958.654,
+    "remaining": {
+      "input": 32050,
+      "output": 2005
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 22959.521,
+    "memory_count": 0,
+    "output_chars": 54,
+    "prompt_tokens": 718,
+    "runtime_version": "3",
+    "completion_tokens": 43
+  },
+  "ad94179c-ff8b-453a-adcb-ba3f8bcd9a95": {
+    "id": "93be22e1-bf5a-4955-a478-2b1e1879b27c",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 102.629,
+        "duration_ms": 1.914
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 104.558,
+        "duration_ms": 0.986,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 368,
+          "prompt_tokens": 328,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 105.911,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 21479.843,
+        "http_status": 200,
+        "input_chars": 1103,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2025,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.24476773194918955,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "score": 0.17057205980525325,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "score": 0.15249857033260467,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "start_ms": 21585.898,
+        "duration_ms": 34.502
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 797,
+          "prompt_tokens": 757,
+          "completion_tokens": 40
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 21620.415,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 600,
+        "duration_ms": 93593.324,
+        "http_status": 200,
+        "input_chars": 2212,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 4027,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 115214.451,
+        "duration_ms": 4.351
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 615,
+          "prompt_tokens": 514,
+          "completion_tokens": 101
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 115218.843,
+        "documents": [
+          {
+            "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "upload_limits"
+          },
+          {
+            "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          },
+          {
+            "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "sso"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 86797.663,
+        "input_chars": 1620,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3013,
+        "first_fragment_ms": 56135.822000000015
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 202016.617,
+        "duration_ms": 0.009,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 171354.642,
+    "remaining": {
+      "input": 31169,
+      "output": 1867
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 202018.111,
+    "memory_count": 0,
+    "output_chars": 291,
+    "prompt_tokens": 1599,
+    "runtime_version": "3",
+    "completion_tokens": 181
+  },
+  "8a98e5af-88a1-413d-b37c-1000d1f0a408": {
+    "id": "df8fb2d3-6e29-42ac-be9b-ef76baade6c7",
+    "cost": null,
+    "calls": 3,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 244.965,
+        "duration_ms": 18.368
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 263.349,
+        "duration_ms": 5.098,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 357,
+          "prompt_tokens": 339,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 269.453,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 12724.59,
+        "http_status": 200,
+        "input_chars": 1133,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2063,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 12994.058,
+        "duration_ms": 761.926,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 443,
+          "prompt_tokens": 416,
+          "completion_tokens": 27
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 13755.997,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 20331.091,
+        "http_status": 200,
+        "input_chars": 1303,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2590,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 34087.102,
+        "duration_ms": 10.261,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 506,
+          "prompt_tokens": 488,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 34097.411,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 17502.637,
+        "http_status": 200,
+        "input_chars": 1494,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 3154,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 51600.058,
+        "duration_ms": 0.894
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 51600.961,
+        "duration_ms": 0.003,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 31525,
+      "output": 1985
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 51601.153,
+    "memory_count": 0,
+    "prompt_tokens": 1243,
+    "runtime_version": "3",
+    "completion_tokens": 63
+  },
+  "5b590d15-1e00-4b6f-8bbe-79718b93fc37": {
+    "id": "43779ed3-2e23-43b8-bd75-92e8db8924d1",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 72.234,
+        "duration_ms": 2.03
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 74.278,
+        "duration_ms": 0.944,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 361,
+          "prompt_tokens": 330,
+          "completion_tokens": 31
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 75.608,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 14190.751,
+        "http_status": 200,
+        "input_chars": 1136,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2073,
+        "first_fragment_ms": null
+      },
+      {
+        "hits": [
+          {
+            "score": 0.3914801463431356,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "score": 0.14411256705570563,
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "score": 0.06013168224022631,
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "name": "search_knowledge",
+        "fields": [
+          "needs_more_tools",
+          "query"
+        ],
+        "status": "completed",
+        "filters": [
+          "current",
+          "tenant",
+          "role"
+        ],
+        "service": null,
+        "accepted": [
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "start_ms": 14266.371,
+        "duration_ms": 41.199
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "answer",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 583,
+          "prompt_tokens": 512,
+          "completion_tokens": 71
+        },
+        "status": "completed",
+        "stream": true,
+        "start_ms": 14307.584,
+        "documents": [
+          {
+            "excerpt": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "linux_client"
+          },
+          {
+            "excerpt": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "excerpt": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "service_incidents"
+          }
+        ],
+        "max_tokens": 128,
+        "duration_ms": 74458.94,
+        "input_chars": 1756,
+        "temperature": 0,
+        "prompt_version": "3/candidate/answer",
+        "reserved_input": 3225,
+        "first_fragment_ms": 54019.104999999996
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 88766.548,
+        "duration_ms": 0.006,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 68326.678,
+    "remaining": {
+      "input": 31926,
+      "output": 1946
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 88766.738,
+    "memory_count": 0,
+    "output_chars": 275,
+    "prompt_tokens": 842,
+    "runtime_version": "3",
+    "completion_tokens": 102
+  },
+  "e8d16ded-28ab-4d7f-878f-6042795c0999": {
+    "id": "15523386-b7d2-421a-ad2b-7d3695863c99",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 219.658,
+        "duration_ms": 2.913
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 222.589,
+        "duration_ms": 1.123,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 345,
+          "prompt_tokens": 332,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 224.194,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 12276.804,
+        "http_status": 200,
+        "input_chars": 1115,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2048,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "completed",
+        "service": null,
+        "start_ms": 12501.042,
+        "duration_ms": 211.09,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 420,
+          "prompt_tokens": 407,
+          "completion_tokens": 13
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 12712.165,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 13592.68,
+        "http_status": 200,
+        "input_chars": 1284,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2570,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_account",
+        "fields": [],
+        "status": "failed",
+        "service": null,
+        "start_ms": 26304.855,
+        "duration_ms": 0.468
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 26305.336,
+        "duration_ms": 0.005,
+        "save_answer": false
+      }
+    ],
+    "state": "failed",
+    "config": "candidate",
+    "reason": "repeated_tool",
+    "ttft_ms": null,
+    "remaining": {
+      "input": 32029,
+      "output": 2022
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 26305.363,
+    "memory_count": 0,
+    "prompt_tokens": 739,
+    "runtime_version": "3",
+    "completion_tokens": 26
+  },
+  "954d9b51-369c-4ed4-af60-c107ca92ff45": {
+    "id": "07f7414b-e744-46c9-9225-da0fbb1c756b",
+    "cost": null,
+    "calls": 2,
+    "spans": [
+      {
+        "name": "history",
+        "count": 0,
+        "status": "completed",
+        "start_ms": 59.15,
+        "duration_ms": 1.362
+      },
+      {
+        "name": "memory",
+        "status": "completed",
+        "start_ms": 60.55,
+        "duration_ms": 1.493,
+        "history_count": 0
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 338,
+          "prompt_tokens": 320,
+          "completion_tokens": 18
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 62.453,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 8508.385,
+        "http_status": 200,
+        "input_chars": 1113,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2054,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_service_status",
+        "fields": [
+          "service"
+        ],
+        "status": "completed",
+        "service": "auth",
+        "start_ms": 8570.856,
+        "duration_ms": 9.653,
+        "http_status": 200
+      },
+      {
+        "name": "llm",
+        "model": "qwen2.5:3b",
+        "phase": "plan",
+        "retry": 0,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "usage": {
+          "total_tokens": 423,
+          "prompt_tokens": 398,
+          "completion_tokens": 25
+        },
+        "status": "completed",
+        "stream": false,
+        "start_ms": 8580.527,
+        "documents": [],
+        "max_tokens": 600,
+        "duration_ms": 17698.159,
+        "http_status": 200,
+        "input_chars": 1327,
+        "temperature": 0,
+        "prompt_version": "3/candidate/plan",
+        "reserved_input": 2672,
+        "first_fragment_ms": null
+      },
+      {
+        "name": "get_ticket",
+        "fields": [
+          "ticket_id"
+        ],
+        "status": "completed",
+        "service": null,
+        "start_ms": 26278.717,
+        "duration_ms": 96.765,
+        "http_status": 404
+      },
+      {
+        "name": "prepare_result",
+        "status": "completed",
+        "start_ms": 26375.499,
+        "duration_ms": 0.005,
+        "save_answer": true
+      }
+    ],
+    "state": "completed",
+    "config": "candidate",
+    "ttft_ms": 26374.968,
+    "remaining": {
+      "input": 32050,
+      "output": 2005
+    },
+    "cost_reason": "Local Ollama, no monetary rate configured",
+    "duration_ms": 26375.525,
+    "memory_count": 0,
+    "output_chars": 54,
+    "prompt_tokens": 718,
+    "runtime_version": "3",
+    "completion_tokens": 43
+  }
+}

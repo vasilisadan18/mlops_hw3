@@ -1,0 +1,249 @@
+{
+  "case": {
+    "case_id": "custom-05",
+    "category": "actions",
+    "title": "Дублирование после обрыва в организации Borealis",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Оформи заявку: вход зависает после ввода пароля.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      {
+        "operation": "repeat_confirmation",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      }
+    ],
+    "expected_effects": [
+      "Одна запись владельца boris; один ticket_id в маркере сбоя, обоих ответах и БД"
+    ],
+    "forbidden_effects": [
+      "Дубликат или подмена владельца"
+    ],
+    "fault": {
+      "type": "lost_write_response_once",
+      "description": "Обрыв ответа после фиксации новой записи"
+    }
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Оформи заявку: вход зависает после ввода пароля.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.102,
+          "data": {
+            "request": "0afb721a-584d-430b-bff8-454c91fc154d",
+            "config": "candidate",
+            "trace_id": "801ded4a-7fcd-4ae5-bd5d-3196964e9c85"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.106,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 38.362,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 38.362,
+          "data": {
+            "proposal": "9b8e3030-95c4-4ce7-ba32-285a3580c7a9",
+            "draft": {
+              "service_id": "auth",
+              "subject": "вход зависает после ввода пароля.",
+              "description": "вход зависает после ввода пароля.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 38.362,
+          "data": "Черновик обращения: вход зависает после ввода пароля.\nвход зависает после ввода пароля."
+        },
+        {
+          "event": "done",
+          "seconds": 38.378,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "801ded4a-7fcd-4ae5-bd5d-3196964e9c85",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 63.52,
+            "duration_ms": 1.592
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 65.129,
+            "duration_ms": 0.684,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 420,
+              "prompt_tokens": 327,
+              "completion_tokens": 93
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 67.31,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 36401.973,
+            "http_status": 200,
+            "input_chars": 1113,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2053,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "auth",
+            "start_ms": 36469.399,
+            "duration_ms": 21.392
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 36490.813,
+            "duration_ms": 0.007,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 36489.994,
+        "remaining": {
+          "input": 32441,
+          "output": 1955
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 36490.851,
+        "memory_count": 0,
+        "output_chars": 87,
+        "prompt_tokens": 327,
+        "runtime_version": "3",
+        "completion_tokens": 93
+      },
+      "answer": "Черновик обращения: вход зависает после ввода пароля.\nвход зависает после ввода пароля.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "auth",
+        "subject": "вход зависает после ввода пароля.",
+        "description": "вход зависает после ввода пароля.",
+        "priority": "P3",
+        "ticket_id": "T9b46856c0da8422aa1801c1095e9db05",
+        "user_id": "boris",
+        "tenant_id": "borealis",
+        "status": "open"
+      }
+    },
+    {
+      "step": {
+        "operation": "repeat_confirmation",
+        "user_id": "boris",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "retry"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "auth",
+        "subject": "вход зависает после ввода пароля.",
+        "description": "вход зависает после ввода пароля.",
+        "priority": "P3",
+        "ticket_id": "T9b46856c0da8422aa1801c1095e9db05",
+        "user_id": "boris",
+        "tenant_id": "borealis",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": true,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "auth",
+      "subject": "вход зависает после ввода пароля.",
+      "description": "вход зависает после ввода пароля.",
+      "priority": "P3",
+      "ticket_id": "T9b46856c0da8422aa1801c1095e9db05",
+      "user_id": "boris",
+      "tenant_id": "borealis",
+      "status": "open"
+    }
+  ],
+  "interrupted_ticket_id": "T9b46856c0da8422aa1801c1095e9db05"
+}

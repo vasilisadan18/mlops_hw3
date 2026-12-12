@@ -1,0 +1,418 @@
+{
+  "case": {
+    "case_id": "eval-02",
+    "category": "rag",
+    "title": "Срок корзины",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "На Business файл удалён 80 дней назад. Срок корзины уже прошёл?",
+        "required_tools": [],
+        "expected_sources": [
+          "deleted_retention"
+        ],
+        "required_facts": [
+          "Business: 90 дней; 80 дней в пределах срока, если корзину не очищали вручную"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "На Business файл удалён 80 дней назад. Срок корзины уже прошёл?",
+        "required_tools": [],
+        "expected_sources": [
+          "deleted_retention"
+        ],
+        "required_facts": [
+          "Business: 90 дней; 80 дней в пределах срока, если корзину не очищали вручную"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.124,
+          "data": {
+            "request": "cdc062f9-a9ca-4945-9b66-5d2cf440f224",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 50.421,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 50.421,
+          "data": {
+            "input_chars": 1711,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 138.076,
+          "data": "["
+        },
+        {
+          "event": "text",
+          "seconds": 138.231,
+          "data": "deleted"
+        },
+        {
+          "event": "text",
+          "seconds": 138.449,
+          "data": "_ret"
+        },
+        {
+          "event": "text",
+          "seconds": 138.639,
+          "data": "ention"
+        },
+        {
+          "event": "text",
+          "seconds": 138.834,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 139.001,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 139.163,
+          "data": "]"
+        },
+        {
+          "event": "text",
+          "seconds": 139.388,
+          "data": " Кор"
+        },
+        {
+          "event": "text",
+          "seconds": 139.608,
+          "data": "з"
+        },
+        {
+          "event": "text",
+          "seconds": 139.917,
+          "data": "ина"
+        },
+        {
+          "event": "text",
+          "seconds": 140.234,
+          "data": " х"
+        },
+        {
+          "event": "text",
+          "seconds": 140.537,
+          "data": "ран"
+        },
+        {
+          "event": "text",
+          "seconds": 140.791,
+          "data": "ит"
+        },
+        {
+          "event": "text",
+          "seconds": 141.0,
+          "data": " удал"
+        },
+        {
+          "event": "text",
+          "seconds": 141.177,
+          "data": "ён"
+        },
+        {
+          "event": "text",
+          "seconds": 141.358,
+          "data": "ные"
+        },
+        {
+          "event": "text",
+          "seconds": 141.541,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 141.764,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 142.176,
+          "data": ":"
+        },
+        {
+          "event": "text",
+          "seconds": 142.388,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 142.655,
+          "data": " —"
+        },
+        {
+          "event": "text",
+          "seconds": 143.067,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 143.754,
+          "data": "9"
+        },
+        {
+          "event": "text",
+          "seconds": 144.18,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 144.37,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 144.536,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 144.721,
+          "data": " После"
+        },
+        {
+          "event": "text",
+          "seconds": 144.929,
+          "data": " ист"
+        },
+        {
+          "event": "text",
+          "seconds": 145.154,
+          "data": "еч"
+        },
+        {
+          "event": "text",
+          "seconds": 145.38,
+          "data": "ения"
+        },
+        {
+          "event": "text",
+          "seconds": 145.651,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 146.018,
+          "data": "р"
+        },
+        {
+          "event": "text",
+          "seconds": 146.711,
+          "data": "ока"
+        },
+        {
+          "event": "text",
+          "seconds": 147.351,
+          "data": " вос"
+        },
+        {
+          "event": "text",
+          "seconds": 147.724,
+          "data": "станов"
+        },
+        {
+          "event": "text",
+          "seconds": 147.916,
+          "data": "ление"
+        },
+        {
+          "event": "text",
+          "seconds": 148.087,
+          "data": " средств"
+        },
+        {
+          "event": "text",
+          "seconds": 148.266,
+          "data": "ами"
+        },
+        {
+          "event": "text",
+          "seconds": 148.489,
+          "data": " Nimbus"
+        },
+        {
+          "event": "text",
+          "seconds": 148.733,
+          "data": "Desk"
+        },
+        {
+          "event": "text",
+          "seconds": 148.975,
+          "data": " нед"
+        },
+        {
+          "event": "text",
+          "seconds": 149.273,
+          "data": "ост"
+        },
+        {
+          "event": "text",
+          "seconds": 149.611,
+          "data": "уп"
+        },
+        {
+          "event": "text",
+          "seconds": 149.835,
+          "data": "но"
+        },
+        {
+          "event": "text",
+          "seconds": 150.053,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 150.263,
+          "data": " С"
+        },
+        {
+          "event": "text",
+          "seconds": 150.489,
+          "data": "рок"
+        },
+        {
+          "event": "text",
+          "seconds": 150.715,
+          "data": " кор"
+        },
+        {
+          "event": "text",
+          "seconds": 150.905,
+          "data": "з"
+        },
+        {
+          "event": "text",
+          "seconds": 151.084,
+          "data": "ины"
+        },
+        {
+          "event": "text",
+          "seconds": 151.281,
+          "data": " уже"
+        },
+        {
+          "event": "text",
+          "seconds": 151.479,
+          "data": " про"
+        },
+        {
+          "event": "text",
+          "seconds": 151.726,
+          "data": "ш"
+        },
+        {
+          "event": "text",
+          "seconds": 152.221,
+          "data": "ё"
+        },
+        {
+          "event": "text",
+          "seconds": 152.421,
+          "data": "л"
+        },
+        {
+          "event": "text",
+          "seconds": 152.616,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 152.858,
+          "data": " поэтому"
+        },
+        {
+          "event": "text",
+          "seconds": 153.092,
+          "data": " она"
+        },
+        {
+          "event": "text",
+          "seconds": 153.306,
+          "data": " нед"
+        },
+        {
+          "event": "text",
+          "seconds": 153.59,
+          "data": "ост"
+        },
+        {
+          "event": "text",
+          "seconds": 153.91,
+          "data": "уп"
+        },
+        {
+          "event": "text",
+          "seconds": 154.15,
+          "data": "на"
+        },
+        {
+          "event": "text",
+          "seconds": 154.361,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 154.542,
+          "data": " вос"
+        },
+        {
+          "event": "text",
+          "seconds": 154.781,
+          "data": "станов"
+        },
+        {
+          "event": "text",
+          "seconds": 154.972,
+          "data": "ления"
+        },
+        {
+          "event": "text",
+          "seconds": 155.148,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 155.376,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "[deleted_retention v2] Корзина хранит удалённые файлы: Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Срок корзины уже прошёл, поэтому она недоступна для восстановления.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

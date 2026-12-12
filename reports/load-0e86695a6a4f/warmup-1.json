@@ -1,0 +1,79 @@
+{
+  "index": 0,
+  "case": "eval-01",
+  "request_id": "12800c71-1ded-4ced-81f0-387e26090f3f",
+  "start_s": 6.67999847792089e-05,
+  "http": 200,
+  "config": "candidate",
+  "ttft_s": null,
+  "error": {
+    "type": "ReadTimeout"
+  },
+  "state": "failed",
+  "events": [
+    {
+      "event": "start",
+      "seconds": 0.09068720001960173,
+      "data": {
+        "request": "12800c71-1ded-4ced-81f0-387e26090f3f",
+        "config": "candidate",
+        "trace_id": "a6b17c85-9ec8-42aa-a1ab-01f7ec43c2b8"
+      }
+    },
+    {
+      "event": "context_audit",
+      "seconds": 0.09483390001696534,
+      "data": {
+        "present": [],
+        "documents": []
+      }
+    },
+    {
+      "event": "tool",
+      "seconds": 38.62611820001621,
+      "data": {
+        "name": "search_knowledge"
+      }
+    },
+    {
+      "event": "context_audit",
+      "seconds": 38.62673950000317,
+      "data": {
+        "present": [],
+        "documents": [
+          {
+            "document_id": "upload_limits",
+            "version": 2,
+            "chunk_id": 0
+          },
+          {
+            "document_id": "version_history",
+            "version": 1,
+            "chunk_id": 0
+          },
+          {
+            "document_id": "sso",
+            "version": 1,
+            "chunk_id": 0
+          }
+        ]
+      }
+    },
+    {
+      "event": "error",
+      "seconds": 165.07067300000926,
+      "data": {
+        "type": "ReadTimeout"
+      }
+    },
+    {
+      "event": "done",
+      "seconds": 165.20701969999936,
+      "data": {
+        "state": "failed"
+      }
+    }
+  ],
+  "duration_s": 165.2668249999988,
+  "success": false
+}

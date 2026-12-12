@@ -1,0 +1,274 @@
+{
+  "case": {
+    "case_id": "eval-08",
+    "category": "tools",
+    "title": "Актуальное состояние сервиса",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.077,
+          "data": {
+            "request": "79f99725-722e-4a87-ad12-f45d55cb5b70",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 45.036,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 58.436,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 76.328,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 76.328,
+          "data": {
+            "input_chars": 1991,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 176.067,
+          "data": "С"
+        },
+        {
+          "event": "text",
+          "seconds": 176.311,
+          "data": "ейчас"
+        },
+        {
+          "event": "text",
+          "seconds": 176.565,
+          "data": " вход"
+        },
+        {
+          "event": "text",
+          "seconds": 176.759,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 177.001,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 177.22,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 177.431,
+          "data": " организации"
+        },
+        {
+          "event": "text",
+          "seconds": 177.655,
+          "data": " вообще"
+        },
+        {
+          "event": "text",
+          "seconds": 177.966,
+          "data": " работает"
+        },
+        {
+          "event": "text",
+          "seconds": 178.165,
+          "data": "?"
+        },
+        {
+          "event": "text",
+          "seconds": 178.347,
+          "data": " Н"
+        },
+        {
+          "event": "text",
+          "seconds": 178.642,
+          "data": "ет"
+        },
+        {
+          "event": "text",
+          "seconds": 179.002,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 179.709,
+          "data": " сервис"
+        },
+        {
+          "event": "text",
+          "seconds": 179.907,
+          "data": " вход"
+        },
+        {
+          "event": "text",
+          "seconds": 180.255,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 180.517,
+          "data": " нед"
+        },
+        {
+          "event": "text",
+          "seconds": 180.803,
+          "data": "ост"
+        },
+        {
+          "event": "text",
+          "seconds": 180.988,
+          "data": "уп"
+        },
+        {
+          "event": "text",
+          "seconds": 181.234,
+          "data": "ен"
+        },
+        {
+          "event": "text",
+          "seconds": 181.416,
+          "data": ";"
+        },
+        {
+          "event": "text",
+          "seconds": 181.603,
+          "data": " вос"
+        },
+        {
+          "event": "text",
+          "seconds": 181.804,
+          "data": "станов"
+        },
+        {
+          "event": "text",
+          "seconds": 182.001,
+          "data": "ление"
+        },
+        {
+          "event": "text",
+          "seconds": 182.3,
+          "data": " продолж"
+        },
+        {
+          "event": "text",
+          "seconds": 182.637,
+          "data": "ается"
+        },
+        {
+          "event": "text",
+          "seconds": 183.01,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 183.289,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 183.507,
+          "data": "b"
+        },
+        {
+          "event": "text",
+          "seconds": 183.72,
+          "data": "ore"
+        },
+        {
+          "event": "text",
+          "seconds": 183.933,
+          "data": "alis"
+        },
+        {
+          "event": "text",
+          "seconds": 184.167,
+          "data": "_rules"
+        },
+        {
+          "event": "text",
+          "seconds": 184.38,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 184.719,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 185.087,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 185.527,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Сейчас вход в вашей организации вообще работает? Нет, сервис входа недоступен; восстановление продолжается. [borealis_rules v1]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

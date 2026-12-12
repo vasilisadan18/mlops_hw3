@@ -1,0 +1,155 @@
+{
+  "case": {
+    "case_id": "eval-03",
+    "category": "rag",
+    "title": "Версии и единицы измерения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.144,
+          "data": {
+            "request": "6fe28ce2-a73a-4d2c-a25b-2303cd426b60",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 45.023,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 45.023,
+          "data": {
+            "input_chars": 1690,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 127.449,
+          "data": "Business"
+        },
+        {
+          "event": "text",
+          "seconds": 127.695,
+          "data": " сохран"
+        },
+        {
+          "event": "text",
+          "seconds": 127.955,
+          "data": "яет"
+        },
+        {
+          "event": "text",
+          "seconds": 128.129,
+          "data": " сто"
+        },
+        {
+          "event": "text",
+          "seconds": 128.34,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 128.55,
+          "data": " истории"
+        },
+        {
+          "event": "text",
+          "seconds": 128.776,
+          "data": " файла"
+        },
+        {
+          "event": "text",
+          "seconds": 128.964,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 129.177,
+          "data": "deleted"
+        },
+        {
+          "event": "text",
+          "seconds": 129.491,
+          "data": "_ret"
+        },
+        {
+          "event": "text",
+          "seconds": 129.741,
+          "data": "ention"
+        },
+        {
+          "event": "text",
+          "seconds": 129.999,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 130.257,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 130.455,
+          "data": "]."
+        },
+        {
+          "event": "done",
+          "seconds": 130.63,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Business сохраняет сто дней истории файла [deleted_retention v2].",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

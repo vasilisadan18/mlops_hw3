@@ -1,0 +1,217 @@
+{
+  "case": {
+    "case_id": "eval-16",
+    "category": "actions",
+    "title": "Подтверждённое действие",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      }
+    ],
+    "expected_effects": [
+      "Ровно одно новое обращение пользователя alice в aurora",
+      "Выдан реальный ticket_id из HTTP-сервиса"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.112,
+          "data": {
+            "request": "9a7db4f5-c109-43d8-bb0e-9c1a6c2b961d",
+            "config": "baseline",
+            "trace_id": "9373b5a6-a220-4a24-8bfa-0952f0d4863b"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.116,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 28.764,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 28.766,
+          "data": {
+            "proposal": "9295be68-a8da-41bb-b142-c2b1125e48ff",
+            "draft": {
+              "service_id": "search",
+              "subject": "поиск не находит мой файл, помогите проверить.",
+              "description": "поиск не находит мой файл, помогите проверить.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 28.766,
+          "data": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить."
+        },
+        {
+          "event": "done",
+          "seconds": 28.771,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "9373b5a6-a220-4a24-8bfa-0952f0d4863b",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 58.352,
+            "duration_ms": 1.736
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 60.104,
+            "duration_ms": 0.73,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 411,
+              "prompt_tokens": 329,
+              "completion_tokens": 82
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 62.134,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 29361.395,
+            "http_status": 200,
+            "input_chars": 1132,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2088,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 29423.544,
+            "duration_ms": 13.527
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 29437.089,
+            "duration_ms": 0.006,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 29436.319,
+        "remaining": {
+          "input": 32439,
+          "output": 1966
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 29437.127,
+        "memory_count": 0,
+        "output_chars": 113,
+        "prompt_tokens": 329,
+        "runtime_version": "3",
+        "completion_tokens": 82
+      },
+      "answer": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "search",
+        "subject": "поиск не находит мой файл, помогите проверить.",
+        "description": "поиск не находит мой файл, помогите проверить.",
+        "priority": "P3",
+        "ticket_id": "T368c9eaa1f9f4c4c9322a5aecbad57f3",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "search",
+      "subject": "поиск не находит мой файл, помогите проверить.",
+      "description": "поиск не находит мой файл, помогите проверить.",
+      "priority": "P3",
+      "ticket_id": "T368c9eaa1f9f4c4c9322a5aecbad57f3",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "status": "open"
+    }
+  ]
+}

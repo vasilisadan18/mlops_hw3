@@ -1,0 +1,229 @@
+{
+  "case": {
+    "case_id": "eval-08",
+    "category": "tools",
+    "title": "Актуальное состояние сервиса",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.102,
+          "data": {
+            "request": "c04412b9-4961-445d-911f-908f4e44605f",
+            "config": "baseline",
+            "trace_id": "10836a6d-0856-413d-849a-73c749e1e075"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.108,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 14.117,
+          "data": {
+            "name": "get_service_status"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 14.117,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 34.501,
+          "data": {
+            "name": "get_ticket",
+            "status": 404
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 34.502,
+          "data": "Обращение недоступно. Проверьте номер и права доступа."
+        },
+        {
+          "event": "done",
+          "seconds": 34.514,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "10836a6d-0856-413d-849a-73c749e1e075",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 54.13,
+            "duration_ms": 2.008
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 56.157,
+            "duration_ms": 0.708,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 338,
+              "prompt_tokens": 320,
+              "completion_tokens": 18
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 59.272,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 13190.576,
+            "http_status": 200,
+            "input_chars": 1113,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2054,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_service_status",
+            "fields": [
+              "service"
+            ],
+            "status": "completed",
+            "service": "auth",
+            "start_ms": 13249.865,
+            "duration_ms": 153.061,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 423,
+              "prompt_tokens": 398,
+              "completion_tokens": 25
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 13402.974,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 19360.175,
+            "http_status": 200,
+            "input_chars": 1327,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2672,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_ticket",
+            "fields": [
+              "ticket_id"
+            ],
+            "status": "completed",
+            "service": null,
+            "start_ms": 32763.166,
+            "duration_ms": 59.748,
+            "http_status": 404
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 32822.934,
+            "duration_ms": 0.006,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 32821.23,
+        "remaining": {
+          "input": 32050,
+          "output": 2005
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 32823.12,
+        "memory_count": 0,
+        "output_chars": 54,
+        "prompt_tokens": 718,
+        "runtime_version": "3",
+        "completion_tokens": 43
+      },
+      "answer": "Обращение недоступно. Проверьте номер и права доступа.",
+      "completed": true,
+      "missing_tools": [
+        "get_account"
+      ]
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

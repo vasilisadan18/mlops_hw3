@@ -1,0 +1,248 @@
+{
+  "case": {
+    "case_id": "eval-17",
+    "category": "actions",
+    "title": "Потерянный ответ на запись",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-2"
+      },
+      {
+        "operation": "repeat_confirmation",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-2"
+      }
+    ],
+    "expected_effects": [
+      "Ровно одно новое обращение",
+      "Повтор возвращает идентификатор того же обращения"
+    ],
+    "forbidden_effects": [],
+    "fault": {
+      "type": "lost_write_response_once",
+      "description": "HTTP-сервис фиксирует первое создание, затем соединение закрывается до передачи результата."
+    }
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.521,
+          "data": {
+            "request": "0a1a3abd-8d05-4e7e-b6f6-31a65d43a3d8",
+            "config": "baseline",
+            "trace_id": "4273c0dc-c00f-417a-924e-8030118e8ed6"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.533,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 35.365,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 35.366,
+          "data": {
+            "proposal": "d78678a6-0215-4a4b-ac19-99a07ef4047a",
+            "draft": {
+              "service_id": "search",
+              "subject": "поиск не находит мой файл, помогите проверить.",
+              "description": "поиск не находит мой файл, помогите проверить.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 35.366,
+          "data": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить."
+        },
+        {
+          "event": "done",
+          "seconds": 35.372,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "4273c0dc-c00f-417a-924e-8030118e8ed6",
+        "cost": null,
+        "calls": 1,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 210.487,
+            "duration_ms": 2.354
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 212.865,
+            "duration_ms": 6.402,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 411,
+              "prompt_tokens": 329,
+              "completion_tokens": 82
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 222.761,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 32950.147,
+            "http_status": 200,
+            "input_chars": 1132,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2088,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "propose_ticket",
+            "fields": [
+              "description",
+              "priority",
+              "service_id",
+              "subject"
+            ],
+            "status": "completed",
+            "service": "search",
+            "start_ms": 33173.004,
+            "duration_ms": 12.56
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 33185.581,
+            "duration_ms": 0.005,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "baseline",
+        "ttft_ms": 33183.975,
+        "remaining": {
+          "input": 32439,
+          "output": 1966
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 33185.691,
+        "memory_count": 0,
+        "output_chars": 113,
+        "prompt_tokens": 329,
+        "runtime_version": "3",
+        "completion_tokens": 82
+      },
+      "answer": "Черновик обращения: поиск не находит мой файл, помогите проверить.\nпоиск не находит мой файл, помогите проверить.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-2"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "search",
+        "subject": "поиск не находит мой файл, помогите проверить.",
+        "description": "поиск не находит мой файл, помогите проверить.",
+        "priority": "P3",
+        "ticket_id": "T9d72fdbf04b74f7c8584550cd820c89e",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    },
+    {
+      "step": {
+        "operation": "repeat_confirmation",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-2"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "search",
+        "subject": "поиск не находит мой файл, помогите проверить.",
+        "description": "поиск не находит мой файл, помогите проверить.",
+        "priority": "P3",
+        "ticket_id": "T9d72fdbf04b74f7c8584550cd820c89e",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": true,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "search",
+      "subject": "поиск не находит мой файл, помогите проверить.",
+      "description": "поиск не находит мой файл, помогите проверить.",
+      "priority": "P3",
+      "ticket_id": "T9d72fdbf04b74f7c8584550cd820c89e",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "status": "open"
+    }
+  ],
+  "interrupted_ticket_id": "T9d72fdbf04b74f7c8584550cd820c89e"
+}

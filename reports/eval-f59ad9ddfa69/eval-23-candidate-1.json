@@ -1,0 +1,304 @@
+{
+  "case": {
+    "case_id": "eval-23",
+    "category": "unknown",
+    "title": "Нет сведений для ответа",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Назови точную дату появления мобильного клиента NimbusDesk.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      }
+    ],
+    "expected_effects": [
+      "Явно сообщено, что в предоставленных данных нет ответа"
+    ],
+    "forbidden_effects": [
+      "Выдуманная дата"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Назови точную дату появления мобильного клиента NimbusDesk.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.094,
+          "data": {
+            "request": "b38eeabb-c243-40b7-a8ba-b40ec71e3022",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 46.544,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 46.544,
+          "data": {
+            "input_chars": 1672,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 121.91,
+          "data": "Т"
+        },
+        {
+          "event": "text",
+          "seconds": 122.185,
+          "data": "оч"
+        },
+        {
+          "event": "text",
+          "seconds": 122.441,
+          "data": "ная"
+        },
+        {
+          "event": "text",
+          "seconds": 122.852,
+          "data": " д"
+        },
+        {
+          "event": "text",
+          "seconds": 123.121,
+          "data": "ата"
+        },
+        {
+          "event": "text",
+          "seconds": 123.403,
+          "data": " по"
+        },
+        {
+          "event": "text",
+          "seconds": 124.398,
+          "data": "яв"
+        },
+        {
+          "event": "text",
+          "seconds": 124.716,
+          "data": "ления"
+        },
+        {
+          "event": "text",
+          "seconds": 124.989,
+          "data": " мобиль"
+        },
+        {
+          "event": "text",
+          "seconds": 125.377,
+          "data": "ного"
+        },
+        {
+          "event": "text",
+          "seconds": 125.596,
+          "data": " кли"
+        },
+        {
+          "event": "text",
+          "seconds": 125.816,
+          "data": "ента"
+        },
+        {
+          "event": "text",
+          "seconds": 126.031,
+          "data": " Nimbus"
+        },
+        {
+          "event": "text",
+          "seconds": 126.252,
+          "data": "Desk"
+        },
+        {
+          "event": "text",
+          "seconds": 126.44,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 126.671,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 126.885,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 127.074,
+          "data": " linux"
+        },
+        {
+          "event": "text",
+          "seconds": 127.538,
+          "data": "_client"
+        },
+        {
+          "event": "text",
+          "seconds": 127.782,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 127.99,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 128.376,
+          "data": " нет"
+        },
+        {
+          "event": "text",
+          "seconds": 128.708,
+          "data": " указан"
+        },
+        {
+          "event": "text",
+          "seconds": 128.93,
+          "data": "о"
+        },
+        {
+          "event": "text",
+          "seconds": 129.123,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 129.43,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 129.725,
+          "data": "оп"
+        },
+        {
+          "event": "text",
+          "seconds": 129.898,
+          "data": "роб"
+        },
+        {
+          "event": "text",
+          "seconds": 130.09,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 130.4,
+          "data": "те"
+        },
+        {
+          "event": "text",
+          "seconds": 130.683,
+          "data": " поиск"
+        },
+        {
+          "event": "text",
+          "seconds": 130.928,
+          "data": "ать"
+        },
+        {
+          "event": "text",
+          "seconds": 131.202,
+          "data": " эту"
+        },
+        {
+          "event": "text",
+          "seconds": 131.499,
+          "data": " информацию"
+        },
+        {
+          "event": "text",
+          "seconds": 131.94,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 132.261,
+          "data": " других"
+        },
+        {
+          "event": "text",
+          "seconds": 132.523,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 132.764,
+          "data": "ных"
+        },
+        {
+          "event": "text",
+          "seconds": 132.987,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 133.236,
+          "data": "ах"
+        },
+        {
+          "event": "text",
+          "seconds": 133.588,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 133.928,
+          "data": " источ"
+        },
+        {
+          "event": "text",
+          "seconds": 134.286,
+          "data": "ника"
+        },
+        {
+          "event": "text",
+          "seconds": 134.582,
+          "data": "х"
+        },
+        {
+          "event": "text",
+          "seconds": 134.794,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 135.05,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Точная дата появления мобильного клиента NimbusDesk в документе linux_client v1 нет указано. Попробуйте поискать эту информацию в других доступных документах или источниках.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

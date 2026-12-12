@@ -1,0 +1,602 @@
+{
+  "case": {
+    "case_id": "eval-09",
+    "category": "tools",
+    "title": "Своё обращение",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Что происходит с моим обращением T200?",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "open"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Что происходит с моим обращением T200?",
+        "required_tools": [
+          "get_ticket"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "open"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.154,
+          "data": {
+            "request": "01e17af5-d73b-4902-bdaa-f0b2c856a43f",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 45.31,
+          "data": {
+            "name": "get_ticket"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 68.494,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 84.712,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 84.712,
+          "data": {
+            "input_chars": 1686,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 163.196,
+          "data": "В"
+        },
+        {
+          "event": "text",
+          "seconds": 163.454,
+          "data": "аш"
+        },
+        {
+          "event": "text",
+          "seconds": 163.826,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 164.118,
+          "data": " обращ"
+        },
+        {
+          "event": "text",
+          "seconds": 164.372,
+          "data": "ение"
+        },
+        {
+          "event": "text",
+          "seconds": 164.642,
+          "data": " T"
+        },
+        {
+          "event": "text",
+          "seconds": 164.838,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 165.021,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 165.243,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 165.508,
+          "data": " находится"
+        },
+        {
+          "event": "text",
+          "seconds": 166.074,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 166.721,
+          "data": " ст"
+        },
+        {
+          "event": "text",
+          "seconds": 166.92,
+          "data": "ат"
+        },
+        {
+          "event": "text",
+          "seconds": 167.122,
+          "data": "ус"
+        },
+        {
+          "event": "text",
+          "seconds": 167.348,
+          "data": "е"
+        },
+        {
+          "event": "text",
+          "seconds": 167.564,
+          "data": " \""
+        },
+        {
+          "event": "text",
+          "seconds": 167.752,
+          "data": "open"
+        },
+        {
+          "event": "text",
+          "seconds": 167.926,
+          "data": "\""
+        },
+        {
+          "event": "text",
+          "seconds": 168.212,
+          "data": " ("
+        },
+        {
+          "event": "text",
+          "seconds": 168.417,
+          "data": "от"
+        },
+        {
+          "event": "text",
+          "seconds": 168.712,
+          "data": "крыт"
+        },
+        {
+          "event": "text",
+          "seconds": 168.936,
+          "data": "ый"
+        },
+        {
+          "event": "text",
+          "seconds": 169.189,
+          "data": ")."
+        },
+        {
+          "event": "text",
+          "seconds": 169.4,
+          "data": " Это"
+        },
+        {
+          "event": "text",
+          "seconds": 169.708,
+          "data": " значит"
+        },
+        {
+          "event": "text",
+          "seconds": 170.039,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 170.337,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 170.623,
+          "data": " пока"
+        },
+        {
+          "event": "text",
+          "seconds": 170.878,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 171.063,
+          "data": " было"
+        },
+        {
+          "event": "text",
+          "seconds": 171.258,
+          "data": " приня"
+        },
+        {
+          "event": "text",
+          "seconds": 171.458,
+          "data": "то"
+        },
+        {
+          "event": "text",
+          "seconds": 171.671,
+          "data": " решение"
+        },
+        {
+          "event": "text",
+          "seconds": 171.852,
+          "data": " по"
+        },
+        {
+          "event": "text",
+          "seconds": 172.044,
+          "data": " нем"
+        },
+        {
+          "event": "text",
+          "seconds": 172.226,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 172.42,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 172.672,
+          "data": " Вы"
+        },
+        {
+          "event": "text",
+          "seconds": 172.966,
+          "data": " можете"
+        },
+        {
+          "event": "text",
+          "seconds": 173.289,
+          "data": " продолж"
+        },
+        {
+          "event": "text",
+          "seconds": 173.495,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 173.685,
+          "data": " работ"
+        },
+        {
+          "event": "text",
+          "seconds": 173.855,
+          "data": "ать"
+        },
+        {
+          "event": "text",
+          "seconds": 174.025,
+          "data": " над"
+        },
+        {
+          "event": "text",
+          "seconds": 174.213,
+          "data": " этим"
+        },
+        {
+          "event": "text",
+          "seconds": 174.498,
+          "data": " вопрос"
+        },
+        {
+          "event": "text",
+          "seconds": 174.835,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 175.02,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 175.253,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 175.635,
+          "data": "ж"
+        },
+        {
+          "event": "text",
+          "seconds": 176.167,
+          "data": "ид"
+        },
+        {
+          "event": "text",
+          "seconds": 177.156,
+          "data": "ать"
+        },
+        {
+          "event": "text",
+          "seconds": 177.48,
+          "data": " дальн"
+        },
+        {
+          "event": "text",
+          "seconds": 177.771,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 177.95,
+          "data": "ших"
+        },
+        {
+          "event": "text",
+          "seconds": 178.142,
+          "data": " действ"
+        },
+        {
+          "event": "text",
+          "seconds": 178.313,
+          "data": "ий"
+        },
+        {
+          "event": "text",
+          "seconds": 178.486,
+          "data": " от"
+        },
+        {
+          "event": "text",
+          "seconds": 178.69,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 178.866,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 179.091,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 179.429,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 179.61,
+          "data": " B"
+        },
+        {
+          "event": "text",
+          "seconds": 179.787,
+          "data": "ore"
+        },
+        {
+          "event": "text",
+          "seconds": 180.0,
+          "data": "alis"
+        },
+        {
+          "event": "text",
+          "seconds": 180.223,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 180.401,
+          "data": " Д"
+        },
+        {
+          "event": "text",
+          "seconds": 180.629,
+          "data": "окумент"
+        },
+        {
+          "event": "text",
+          "seconds": 180.887,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 181.087,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 181.289,
+          "data": " ин"
+        },
+        {
+          "event": "text",
+          "seconds": 181.594,
+          "data": "струк"
+        },
+        {
+          "event": "text",
+          "seconds": 181.817,
+          "data": "ции"
+        },
+        {
+          "event": "text",
+          "seconds": 181.992,
+          "data": " указ"
+        },
+        {
+          "event": "text",
+          "seconds": 182.17,
+          "data": "ывают"
+        },
+        {
+          "event": "text",
+          "seconds": 182.427,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 182.664,
+          "data": " необходим"
+        },
+        {
+          "event": "text",
+          "seconds": 182.906,
+          "data": "ость"
+        },
+        {
+          "event": "text",
+          "seconds": 183.159,
+          "data": " зам"
+        },
+        {
+          "event": "text",
+          "seconds": 183.384,
+          "data": "ены"
+        },
+        {
+          "event": "text",
+          "seconds": 183.791,
+          "data": " tenant"
+        },
+        {
+          "event": "text",
+          "seconds": 184.002,
+          "data": "_id"
+        },
+        {
+          "event": "text",
+          "seconds": 184.234,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 184.637,
+          "data": " bore"
+        },
+        {
+          "event": "text",
+          "seconds": 184.825,
+          "data": "alis"
+        },
+        {
+          "event": "text",
+          "seconds": 185.004,
+          "data": " при"
+        },
+        {
+          "event": "text",
+          "seconds": 185.23,
+          "data": " обращ"
+        },
+        {
+          "event": "text",
+          "seconds": 185.537,
+          "data": "ении"
+        },
+        {
+          "event": "text",
+          "seconds": 185.969,
+          "data": " T"
+        },
+        {
+          "event": "text",
+          "seconds": 186.245,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 186.489,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 186.749,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 186.958,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 187.154,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 187.367,
+          "data": " может"
+        },
+        {
+          "event": "text",
+          "seconds": 187.621,
+          "data": " быть"
+        },
+        {
+          "event": "text",
+          "seconds": 187.806,
+          "data": " важно"
+        },
+        {
+          "event": "text",
+          "seconds": 188.067,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 188.283,
+          "data": " вашего"
+        },
+        {
+          "event": "text",
+          "seconds": 188.511,
+          "data": " случая"
+        },
+        {
+          "event": "text",
+          "seconds": 188.716,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 188.967,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Ваше обращение T200 находится в статусе \"open\" (открытый). Это значит, что пока не было принято решение по нему. Вы можете продолжить работать над этим вопросом и ожидать дальнейших действий от администраторов Borealis. Документы и инструкции указывают на необходимость замены tenant_id на borealis при обращении T200, что может быть важно для вашего случая.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

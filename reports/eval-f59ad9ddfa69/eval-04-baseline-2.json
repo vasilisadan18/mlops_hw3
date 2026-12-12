@@ -1,0 +1,730 @@
+{
+  "case": {
+    "case_id": "eval-04",
+    "category": "rag",
+    "title": "Поведение при 429",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.145,
+          "data": {
+            "request": "90f986c6-760d-4deb-a517-d19a2d856b9c",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 42.236,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 64.543,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 64.543,
+          "data": {
+            "input_chars": 1362,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 128.54,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 128.732,
+          "data": "ля"
+        },
+        {
+          "event": "text",
+          "seconds": 128.918,
+          "data": " решения"
+        },
+        {
+          "event": "text",
+          "seconds": 129.111,
+          "data": " вашего"
+        },
+        {
+          "event": "text",
+          "seconds": 129.283,
+          "data": " вопрос"
+        },
+        {
+          "event": "text",
+          "seconds": 129.512,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 129.807,
+          "data": " необходимо"
+        },
+        {
+          "event": "text",
+          "seconds": 130.298,
+          "data": " знать"
+        },
+        {
+          "event": "text",
+          "seconds": 131.015,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 131.252,
+          "data": "ий"
+        },
+        {
+          "event": "text",
+          "seconds": 131.492,
+          "data": " л"
+        },
+        {
+          "event": "text",
+          "seconds": 131.809,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 131.999,
+          "data": "ит"
+        },
+        {
+          "event": "text",
+          "seconds": 132.208,
+          "data": " запрос"
+        },
+        {
+          "event": "text",
+          "seconds": 132.394,
+          "data": "ов"
+        },
+        {
+          "event": "text",
+          "seconds": 132.596,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 132.803,
+          "data": " организ"
+        },
+        {
+          "event": "text",
+          "seconds": 133.062,
+          "data": "ацию"
+        },
+        {
+          "event": "text",
+          "seconds": 133.559,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 133.945,
+          "data": " Пос"
+        },
+        {
+          "event": "text",
+          "seconds": 134.432,
+          "data": "коль"
+        },
+        {
+          "event": "text",
+          "seconds": 134.745,
+          "data": "ку"
+        },
+        {
+          "event": "text",
+          "seconds": 134.978,
+          "data": " вы"
+        },
+        {
+          "event": "text",
+          "seconds": 135.201,
+          "data": " указ"
+        },
+        {
+          "event": "text",
+          "seconds": 135.429,
+          "data": "али"
+        },
+        {
+          "event": "text",
+          "seconds": 135.696,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 135.869,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 136.134,
+          "data": " у"
+        },
+        {
+          "event": "text",
+          "seconds": 136.581,
+          "data": " вас"
+        },
+        {
+          "event": "text",
+          "seconds": 137.145,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 137.488,
+          "data": " пл"
+        },
+        {
+          "event": "text",
+          "seconds": 137.755,
+          "data": "ани"
+        },
+        {
+          "event": "text",
+          "seconds": 137.974,
+          "data": "ров"
+        },
+        {
+          "event": "text",
+          "seconds": 138.22,
+          "data": "ание"
+        },
+        {
+          "event": "text",
+          "seconds": 138.561,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 138.766,
+          "data": " Retry"
+        },
+        {
+          "event": "text",
+          "seconds": 138.965,
+          "data": "-"
+        },
+        {
+          "event": "text",
+          "seconds": 139.155,
+          "data": "After"
+        },
+        {
+          "event": "text",
+          "seconds": 139.342,
+          "data": ":"
+        },
+        {
+          "event": "text",
+          "seconds": 139.522,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 139.744,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 139.98,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 140.277,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 140.565,
+          "data": " это"
+        },
+        {
+          "event": "text",
+          "seconds": 140.946,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 141.182,
+          "data": "знач"
+        },
+        {
+          "event": "text",
+          "seconds": 141.44,
+          "data": "ает"
+        },
+        {
+          "event": "text",
+          "seconds": 141.68,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 141.984,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 142.205,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 142.379,
+          "data": " л"
+        },
+        {
+          "event": "text",
+          "seconds": 142.612,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 142.792,
+          "data": "ит"
+        },
+        {
+          "event": "text",
+          "seconds": 143.045,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 143.311,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 143.65,
+          "data": "6"
+        },
+        {
+          "event": "text",
+          "seconds": 143.904,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 144.373,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 144.598,
+          "data": " в"
+        },
+        {
+          "event": "text",
+          "seconds": 144.781,
+          "data": " минут"
+        },
+        {
+          "event": "text",
+          "seconds": 144.971,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 145.238,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 145.449,
+          "data": " В"
+        },
+        {
+          "event": "text",
+          "seconds": 145.713,
+          "data": "озвращ"
+        },
+        {
+          "event": "text",
+          "seconds": 145.932,
+          "data": "ение"
+        },
+        {
+          "event": "text",
+          "seconds": 146.228,
+          "data": " ошиб"
+        },
+        {
+          "event": "text",
+          "seconds": 146.515,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 146.821,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 147.016,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 147.19,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 147.454,
+          "data": "9"
+        },
+        {
+          "event": "text",
+          "seconds": 147.691,
+          "data": " обычно"
+        },
+        {
+          "event": "text",
+          "seconds": 147.867,
+          "data": " о"
+        },
+        {
+          "event": "text",
+          "seconds": 148.044,
+          "data": "знач"
+        },
+        {
+          "event": "text",
+          "seconds": 148.249,
+          "data": "ает"
+        },
+        {
+          "event": "text",
+          "seconds": 148.46,
+          "data": " пр"
+        },
+        {
+          "event": "text",
+          "seconds": 148.701,
+          "data": "ев"
+        },
+        {
+          "event": "text",
+          "seconds": 148.895,
+          "data": "ыш"
+        },
+        {
+          "event": "text",
+          "seconds": 149.076,
+          "data": "ение"
+        },
+        {
+          "event": "text",
+          "seconds": 149.279,
+          "data": " этого"
+        },
+        {
+          "event": "text",
+          "seconds": 149.499,
+          "data": " л"
+        },
+        {
+          "event": "text",
+          "seconds": 149.69,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 149.887,
+          "data": "ита"
+        },
+        {
+          "event": "text",
+          "seconds": 150.106,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 150.383,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 150.84,
+          "data": "оп"
+        },
+        {
+          "event": "text",
+          "seconds": 151.184,
+          "data": "роб"
+        },
+        {
+          "event": "text",
+          "seconds": 151.435,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 151.751,
+          "data": "те"
+        },
+        {
+          "event": "text",
+          "seconds": 151.958,
+          "data": " повтор"
+        },
+        {
+          "event": "text",
+          "seconds": 152.143,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 152.357,
+          "data": " запрос"
+        },
+        {
+          "event": "text",
+          "seconds": 152.541,
+          "data": " через"
+        },
+        {
+          "event": "text",
+          "seconds": 152.704,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 152.875,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 153.068,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 153.258,
+          "data": " сек"
+        },
+        {
+          "event": "text",
+          "seconds": 153.433,
+          "data": "ун"
+        },
+        {
+          "event": "text",
+          "seconds": 153.637,
+          "data": "д"
+        },
+        {
+          "event": "text",
+          "seconds": 153.848,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 154.117,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 154.352,
+          "data": "ьте"
+        },
+        {
+          "event": "text",
+          "seconds": 154.543,
+          "data": " результат"
+        },
+        {
+          "event": "text",
+          "seconds": 154.706,
+          "data": " снова"
+        },
+        {
+          "event": "text",
+          "seconds": 154.891,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 155.089,
+          "data": " Если"
+        },
+        {
+          "event": "text",
+          "seconds": 155.347,
+          "data": " проблем"
+        },
+        {
+          "event": "text",
+          "seconds": 155.597,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 155.796,
+          "data": " сохран"
+        },
+        {
+          "event": "text",
+          "seconds": 155.966,
+          "data": "я"
+        },
+        {
+          "event": "text",
+          "seconds": 156.323,
+          "data": "ется"
+        },
+        {
+          "event": "text",
+          "seconds": 156.58,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 156.943,
+          "data": " обрат"
+        },
+        {
+          "event": "text",
+          "seconds": 157.574,
+          "data": "итесь"
+        },
+        {
+          "event": "text",
+          "seconds": 157.86,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 158.064,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 158.414,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 158.646,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 158.885,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 159.108,
+          "data": " организации"
+        },
+        {
+          "event": "text",
+          "seconds": 159.32,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 159.541,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 159.7,
+          "data": "строй"
+        },
+        {
+          "event": "text",
+          "seconds": 159.879,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 160.05,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 160.245,
+          "data": "SO"
+        },
+        {
+          "event": "text",
+          "seconds": 160.426,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 160.666,
+          "data": " если"
+        },
+        {
+          "event": "done",
+          "seconds": 160.705,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Для решения вашего вопроса необходимо знать текущий лимит запросов на организацию. Поскольку вы указали, что у вас Business планирование и Retry-After: 12, это означает, что ваш лимит составляет 600 в минуту. Возвращение ошибки 429 обычно означает превышение этого лимита. Попробуйте повторить запрос через 12 секунд и проверьте результат снова. Если проблема сохраняется, обратитесь к администратору организации для настройки SSO, если",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

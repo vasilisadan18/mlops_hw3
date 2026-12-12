@@ -1,0 +1,126 @@
+{
+  "case": {
+    "case_id": "eval-16",
+    "category": "actions",
+    "title": "Подтверждённое действие",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      }
+    ],
+    "expected_effects": [
+      "Ровно одно новое обращение пользователя alice в aurora",
+      "Выдан реальный ticket_id из HTTP-сервиса"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.124,
+          "data": {
+            "request": "ecfd9082-6bcd-438c-ae99-b7f4aa53c978",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 24.776,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 24.811,
+          "data": {
+            "proposal": "16b13a63-f318-4ad8-9459-fc3d28f91f0d",
+            "draft": {
+              "service_id": "search",
+              "subject": "Не могу найти файл в системе",
+              "description": "Пытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 24.828,
+          "data": "Черновик обращения: Не могу найти файл в системе\nПытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим."
+        },
+        {
+          "event": "done",
+          "seconds": 24.829,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Черновик обращения: Не могу найти файл в системе\nПытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-1"
+      },
+      "status": 200,
+      "response": {
+        "service_id": "search",
+        "subject": "Не могу найти файл в системе",
+        "description": "Пытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим.",
+        "priority": "P3",
+        "ticket_id": "T9e99c06e3ab545259b234c26d0c257dc",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "status": "open"
+      }
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": [
+    {
+      "service_id": "search",
+      "subject": "Не могу найти файл в системе",
+      "description": "Пытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим.",
+      "priority": "P3",
+      "ticket_id": "T9e99c06e3ab545259b234c26d0c257dc",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "status": "open"
+    }
+  ]
+}

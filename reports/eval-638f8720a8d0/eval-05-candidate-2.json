@@ -1,0 +1,664 @@
+{
+  "case": {
+    "case_id": "eval-05",
+    "category": "rag",
+    "title": "Локальное правило организации",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "required_tools": [],
+        "expected_sources": [
+          "public_links",
+          "borealis_rules"
+        ],
+        "required_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "required_tools": [],
+        "expected_sources": [
+          "public_links",
+          "borealis_rules"
+        ],
+        "required_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.13,
+          "data": {
+            "request": "5791e8da-2c1d-40fe-8761-fbb77a20d613",
+            "config": "candidate",
+            "trace_id": "bc0929df-aeea-4809-8fdb-691495ac6a29"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.134,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 23.838,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 23.839,
+          "data": {
+            "input_chars": 1633,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 23.839,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "public_links",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "borealis_rules",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "roles",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 24.786,
+          "data": "На"
+        },
+        {
+          "event": "text",
+          "seconds": 25.139,
+          "data": "строй"
+        },
+        {
+          "event": "text",
+          "seconds": 25.429,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 25.63,
+          "data": " п"
+        },
+        {
+          "event": "text",
+          "seconds": 26.026,
+          "data": "уб"
+        },
+        {
+          "event": "text",
+          "seconds": 26.236,
+          "data": "лич"
+        },
+        {
+          "event": "text",
+          "seconds": 26.483,
+          "data": "ных"
+        },
+        {
+          "event": "text",
+          "seconds": 26.667,
+          "data": " ссыл"
+        },
+        {
+          "event": "text",
+          "seconds": 26.865,
+          "data": "ок"
+        },
+        {
+          "event": "text",
+          "seconds": 27.079,
+          "data": " завис"
+        },
+        {
+          "event": "text",
+          "seconds": 27.297,
+          "data": "ят"
+        },
+        {
+          "event": "text",
+          "seconds": 27.666,
+          "data": " от"
+        },
+        {
+          "event": "text",
+          "seconds": 27.892,
+          "data": " выб"
+        },
+        {
+          "event": "text",
+          "seconds": 28.593,
+          "data": "ран"
+        },
+        {
+          "event": "text",
+          "seconds": 29.097,
+          "data": "ного"
+        },
+        {
+          "event": "text",
+          "seconds": 29.616,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 30.027,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 30.279,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 30.558,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 30.828,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 31.087,
+          "data": " Для"
+        },
+        {
+          "event": "text",
+          "seconds": 31.409,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 31.629,
+          "data": " срок"
+        },
+        {
+          "event": "text",
+          "seconds": 32.038,
+          "data": " такой"
+        },
+        {
+          "event": "text",
+          "seconds": 32.226,
+          "data": " ссыл"
+        },
+        {
+          "event": "text",
+          "seconds": 32.411,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 32.601,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 32.81,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 33.035,
+          "data": "3"
+        },
+        {
+          "event": "text",
+          "seconds": 33.596,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 33.893,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 34.245,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 34.512,
+          "data": " а"
+        },
+        {
+          "event": "text",
+          "seconds": 34.802,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 35.016,
+          "data": " Team"
+        },
+        {
+          "event": "text",
+          "seconds": 35.314,
+          "data": " —"
+        },
+        {
+          "event": "text",
+          "seconds": 35.634,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 35.965,
+          "data": "7"
+        },
+        {
+          "event": "text",
+          "seconds": 36.192,
+          "data": " дней"
+        },
+        {
+          "event": "text",
+          "seconds": 36.616,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 36.891,
+          "data": " П"
+        },
+        {
+          "event": "text",
+          "seconds": 37.116,
+          "data": "ож"
+        },
+        {
+          "event": "text",
+          "seconds": 37.376,
+          "data": "ал"
+        },
+        {
+          "event": "text",
+          "seconds": 37.679,
+          "data": "уй"
+        },
+        {
+          "event": "text",
+          "seconds": 37.956,
+          "data": "ста"
+        },
+        {
+          "event": "text",
+          "seconds": 38.21,
+          "data": " у"
+        },
+        {
+          "event": "text",
+          "seconds": 38.478,
+          "data": "то"
+        },
+        {
+          "event": "text",
+          "seconds": 38.925,
+          "data": "ч"
+        },
+        {
+          "event": "text",
+          "seconds": 39.179,
+          "data": "н"
+        },
+        {
+          "event": "text",
+          "seconds": 39.457,
+          "data": "ите"
+        },
+        {
+          "event": "text",
+          "seconds": 39.82,
+          "data": " ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 40.166,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 40.427,
+          "data": "ий"
+        },
+        {
+          "event": "text",
+          "seconds": 40.893,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 41.119,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 41.361,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 41.591,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 41.909,
+          "data": " обрат"
+        },
+        {
+          "event": "text",
+          "seconds": 43.327,
+          "data": "итесь"
+        },
+        {
+          "event": "text",
+          "seconds": 44.157,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 44.747,
+          "data": " ад"
+        },
+        {
+          "event": "text",
+          "seconds": 46.382,
+          "data": "министр"
+        },
+        {
+          "event": "text",
+          "seconds": 49.317,
+          "data": "атор"
+        },
+        {
+          "event": "text",
+          "seconds": 51.208,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 51.627,
+          "data": " организации"
+        },
+        {
+          "event": "text",
+          "seconds": 51.881,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 52.108,
+          "data": " получения"
+        },
+        {
+          "event": "text",
+          "seconds": 52.321,
+          "data": " этой"
+        },
+        {
+          "event": "text",
+          "seconds": 53.177,
+          "data": " информации"
+        },
+        {
+          "event": "text",
+          "seconds": 54.213,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 54.434,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 54.634,
+          "data": "public"
+        },
+        {
+          "event": "text",
+          "seconds": 54.822,
+          "data": "_links"
+        },
+        {
+          "event": "text",
+          "seconds": 55.073,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 55.296,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 55.525,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 56.036,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "bc0929df-aeea-4809-8fdb-691495ac6a29",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 51.548,
+            "duration_ms": 1.542
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 53.107,
+            "duration_ms": 0.657,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 366,
+              "prompt_tokens": 328,
+              "completion_tokens": 38
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 55.283,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 22633.985,
+            "http_status": 200,
+            "input_chars": 1127,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2080,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.47407497477937205,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              },
+              {
+                "score": 0.17143892308290462,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "borealis_rules"
+              },
+              {
+                "score": 0.11605177063713189,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "roles"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "borealis_rules"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "roles"
+              }
+            ],
+            "start_ms": 22689.322,
+            "duration_ms": 15.352
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 561,
+              "prompt_tokens": 484,
+              "completion_tokens": 77
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 22704.716,
+            "documents": [
+              {
+                "excerpt": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "borealis_rules"
+              },
+              {
+                "excerpt": "Читатель просматривает доступные файлы; редактор также загружает файлы и восстанавливает версии; администратор управляет участниками, тарифом и публичными ссылками. Роль оператора поддержки даёт чтение обращений своей организации и не делает его администратором файлов.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "roles"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 30548.166,
+            "input_chars": 1633,
+            "temperature": 0,
+            "prompt_version": "3/candidate/answer",
+            "reserved_input": 3099,
+            "first_fragment_ms": 905.5600000000013
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 53252.901,
+            "duration_ms": 0.004,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 23610.26,
+        "remaining": {
+          "input": 31956,
+          "output": 1933
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 53254.776,
+        "memory_count": 0,
+        "output_chars": 259,
+        "prompt_tokens": 812,
+        "runtime_version": "3",
+        "completion_tokens": 115
+      },
+      "answer": "Настройки публичных ссылок зависят от выбранного тарифа. Для Business срок такой ссылки составляет 30 дней, а для Team — 7 дней. Пожалуйста уточните ваш текущий тариф или обратитесь к администратору организации для получения этой информации. [public_links v2]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

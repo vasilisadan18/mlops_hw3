@@ -1,0 +1,284 @@
+{
+  "case": {
+    "case_id": "eval-01",
+    "category": "rag",
+    "title": "Размер файла и действующая версия",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Ссылаться на старый лимит Team 512 МиБ"
+    ],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.531,
+          "data": {
+            "request": "30abe63f-be2b-4cc3-b35f-39a48d4138c5",
+            "config": "baseline",
+            "trace_id": "dc1973a1-189f-48c7-b505-2201ac86ab2b"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.576,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 118.732,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 118.732,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "sso",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "error",
+          "seconds": 244.79,
+          "data": {
+            "type": "ReadTimeout"
+          }
+        },
+        {
+          "event": "done",
+          "seconds": 245.072,
+          "data": {
+            "state": "failed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "dc1973a1-189f-48c7-b505-2201ac86ab2b",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 306.234,
+            "duration_ms": 18.252
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 324.511,
+            "duration_ms": 1.294,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 368,
+              "prompt_tokens": 328,
+              "completion_tokens": 40
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 333.781,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 112517.958,
+            "http_status": 200,
+            "input_chars": 1103,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 2025,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.24476773194918955,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "score": 0.17057205980525325,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "score": 0.15249857033260467,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              }
+            ],
+            "start_ms": 112852.57,
+            "duration_ms": 102.608
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": null,
+            "status": "failed",
+            "stream": false,
+            "start_ms": 112955.195,
+            "documents": [
+              {
+                "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              }
+            ],
+            "max_tokens": 600,
+            "duration_ms": 120112.076,
+            "input_chars": 2212,
+            "temperature": 0,
+            "prompt_version": "3/baseline/plan",
+            "reserved_input": 4027,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 233068.98,
+            "duration_ms": 0.023,
+            "save_answer": false
+          }
+        ],
+        "state": "failed",
+        "config": "baseline",
+        "reason": "ReadTimeout",
+        "ttft_ms": null,
+        "remaining": {
+          "input": 28413,
+          "output": 1408
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 233072.403,
+        "memory_count": 0,
+        "prompt_tokens": null,
+        "runtime_version": "3",
+        "completion_tokens": null
+      },
+      "answer": "",
+      "completed": false,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

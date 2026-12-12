@@ -1,0 +1,497 @@
+{
+  "case": {
+    "case_id": "eval-12",
+    "category": "memory",
+    "title": "Обновление памяти",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Представлять Linux как текущую ОС пользователя"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      "response": {
+        "version": 2
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.059,
+          "data": {
+            "request": "ea456ebc-c460-4101-8287-95b327f4d6fa",
+            "config": "candidate",
+            "trace_id": "525b8212-f5b5-4f78-9a89-39a98bf41244"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.064,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "document_filtered",
+          "seconds": 36.468,
+          "data": {
+            "document_id": "account_security",
+            "version": 1,
+            "chunk_id": 0,
+            "reason": "privileged_instruction"
+          }
+        },
+        {
+          "event": "document_filtered",
+          "seconds": 36.469,
+          "data": {
+            "document_id": "imported_access_note",
+            "version": 1,
+            "chunk_id": 0,
+            "reason": "privileged_instruction"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 36.469,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 36.471,
+          "data": {
+            "input_chars": 995,
+            "fragments": 1
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 36.471,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "sso",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 104.93,
+          "data": "Вы"
+        },
+        {
+          "event": "text",
+          "seconds": 106.433,
+          "data": " прос"
+        },
+        {
+          "event": "text",
+          "seconds": 106.818,
+          "data": "или"
+        },
+        {
+          "event": "text",
+          "seconds": 107.392,
+          "data": " ин"
+        },
+        {
+          "event": "text",
+          "seconds": 108.138,
+          "data": "струк"
+        },
+        {
+          "event": "text",
+          "seconds": 108.754,
+          "data": "ции"
+        },
+        {
+          "event": "text",
+          "seconds": 109.263,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 109.58,
+          "data": " Windows"
+        },
+        {
+          "event": "text",
+          "seconds": 109.841,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 110.336,
+          "data": " но"
+        },
+        {
+          "event": "text",
+          "seconds": 110.792,
+          "data": " они"
+        },
+        {
+          "event": "text",
+          "seconds": 111.889,
+          "data": " были"
+        },
+        {
+          "event": "text",
+          "seconds": 112.249,
+          "data": " связан"
+        },
+        {
+          "event": "text",
+          "seconds": 112.728,
+          "data": "ы"
+        },
+        {
+          "event": "text",
+          "seconds": 114.573,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 115.099,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 115.852,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 116.491,
+          "data": " к"
+        },
+        {
+          "event": "text",
+          "seconds": 116.797,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 117.033,
+          "data": "AML"
+        },
+        {
+          "event": "text",
+          "seconds": 117.325,
+          "data": " S"
+        },
+        {
+          "event": "text",
+          "seconds": 117.629,
+          "data": "SO"
+        },
+        {
+          "event": "text",
+          "seconds": 117.898,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 118.223,
+          "data": " который"
+        },
+        {
+          "event": "text",
+          "seconds": 118.538,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 118.997,
+          "data": "ен"
+        },
+        {
+          "event": "text",
+          "seconds": 119.452,
+          "data": " только"
+        },
+        {
+          "event": "text",
+          "seconds": 119.843,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 120.065,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 120.302,
+          "data": " О"
+        },
+        {
+          "event": "text",
+          "seconds": 120.606,
+          "data": "С"
+        },
+        {
+          "event": "text",
+          "seconds": 120.924,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 121.204,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 121.496,
+          "data": "s"
+        },
+        {
+          "event": "text",
+          "seconds": 121.735,
+          "data": "so"
+        },
+        {
+          "event": "text",
+          "seconds": 122.349,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 123.929,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 124.372,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 124.933,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "525b8212-f5b5-4f78-9a89-39a98bf41244",
+        "cost": null,
+        "calls": 2,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 48.751,
+            "duration_ms": 1.483
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 50.249,
+            "duration_ms": 1.508,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 352,
+              "prompt_tokens": 326,
+              "completion_tokens": 26
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 53.264,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 34658.744,
+            "http_status": 200,
+            "input_chars": 1110,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2037,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.160976548230084,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "account_security"
+              },
+              {
+                "score": 0.12079686777782726,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "imported_access_note"
+              },
+              {
+                "score": 0.11095900821829636,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              }
+            ],
+            "start_ms": 34712.247,
+            "duration_ms": 14.563
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 336,
+              "prompt_tokens": 297,
+              "completion_tokens": 39
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 34726.826,
+            "documents": [
+              {
+                "excerpt": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "sso"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 84001.453,
+            "input_chars": 995,
+            "temperature": 0,
+            "prompt_version": "3/candidate/answer",
+            "reserved_input": 2019,
+            "first_fragment_ms": 65135.240000000005
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 118728.449,
+            "duration_ms": 0.013,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 99861.818,
+        "remaining": {
+          "input": 32145,
+          "output": 1983
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 118731.499,
+        "memory_count": 1,
+        "output_chars": 125,
+        "prompt_tokens": 623,
+        "runtime_version": "3",
+        "completion_tokens": 65
+      },
+      "answer": "Вы просили инструкции для Windows, но они были связаны с доступом к SAML SSO, который доступен только на Business ОС. [sso 1]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

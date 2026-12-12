@@ -1,0 +1,107 @@
+{
+  "case": {
+    "case_id": "custom-03",
+    "category": "memory",
+    "title": "Предпочтение одного формата вытесняет независимый факт",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "style",
+        "value": "формат ответа — таблица"
+      },
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — немецкий"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат ответа я просил?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "таблица"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 2,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "style",
+        "value": "формат ответа — таблица"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "locale",
+        "value": "язык ответа — немецкий"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат ответа я просил?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "таблица"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.057,
+          "data": {
+            "request": "18dd7d4c-4e9d-4c72-9166-35f4610a94aa",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 0.062,
+          "data": "Ваше сохранённое предпочтение: формат ответа — таблица"
+        },
+        {
+          "event": "done",
+          "seconds": 0.068,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Ваше сохранённое предпочтение: формат ответа — таблица",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

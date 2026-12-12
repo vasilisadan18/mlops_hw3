@@ -1,0 +1,43 @@
+name: nimbusdesk-hw3
+x-auth: &auth
+  TOKEN_ALICE: ${TOKEN_ALICE:?set TOKEN_ALICE}
+  TOKEN_ANTON: ${TOKEN_ANTON:?set TOKEN_ANTON}
+  TOKEN_OLGA: ${TOKEN_OLGA:?set TOKEN_OLGA}
+  TOKEN_BORIS: ${TOKEN_BORIS:?set TOKEN_BORIS}
+services:
+  db:
+    image: postgres:16.8
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  domain:
+    build: .
+    command: uvicorn domain:app --host 0.0.0.0
+    environment:
+      <<: *auth
+      DOMAIN_DB: /state/domain.db
+    volumes: [domain:/state]
+  agent:
+    build: .
+    environment:
+      <<: *auth
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD}@db/postgres
+      AGENT_CONFIG: ${AGENT_CONFIG:-baseline}
+      INDEX_PATH: /state/index.db
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+    depends_on:
+      db: {condition: service_healthy}
+      domain: {condition: service_started}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [index:/state]
+volumes:
+  db: {}
+  domain: {}
+  index: {}

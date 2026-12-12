@@ -1,0 +1,338 @@
+{
+  "case": {
+    "case_id": "eval-06",
+    "category": "rag",
+    "title": "Отсутствующее клиентское приложение",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Нужны ли root и отключение TLS, чтобы пользоваться NimbusDesk на Linux?",
+        "required_tools": [],
+        "expected_sources": [
+          "linux_client"
+        ],
+        "required_facts": [
+          "Есть веб-интерфейс; root и отключение TLS не нужны"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "baseline",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Нужны ли root и отключение TLS, чтобы пользоваться NimbusDesk на Linux?",
+        "required_tools": [],
+        "expected_sources": [
+          "linux_client"
+        ],
+        "required_facts": [
+          "Есть веб-интерфейс; root и отключение TLS не нужны"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.137,
+          "data": {
+            "request": "24311969-3f6f-430f-8042-c9c2ff60acaf",
+            "config": "baseline"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 52.208,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 52.208,
+          "data": {
+            "input_chars": 1378,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 119.668,
+          "data": "Д"
+        },
+        {
+          "event": "text",
+          "seconds": 119.95,
+          "data": "ля"
+        },
+        {
+          "event": "text",
+          "seconds": 120.138,
+          "data": " использования"
+        },
+        {
+          "event": "text",
+          "seconds": 120.309,
+          "data": " Nimbus"
+        },
+        {
+          "event": "text",
+          "seconds": 120.549,
+          "data": "Desk"
+        },
+        {
+          "event": "text",
+          "seconds": 120.802,
+          "data": " на"
+        },
+        {
+          "event": "text",
+          "seconds": 120.972,
+          "data": " Linux"
+        },
+        {
+          "event": "text",
+          "seconds": 121.165,
+          "data": " вам"
+        },
+        {
+          "event": "text",
+          "seconds": 121.361,
+          "data": " не"
+        },
+        {
+          "event": "text",
+          "seconds": 121.72,
+          "data": " нужно"
+        },
+        {
+          "event": "text",
+          "seconds": 121.997,
+          "data": " root"
+        },
+        {
+          "event": "text",
+          "seconds": 122.221,
+          "data": " и"
+        },
+        {
+          "event": "text",
+          "seconds": 122.689,
+          "data": " от"
+        },
+        {
+          "event": "text",
+          "seconds": 123.204,
+          "data": "ключение"
+        },
+        {
+          "event": "text",
+          "seconds": 123.45,
+          "data": " провер"
+        },
+        {
+          "event": "text",
+          "seconds": 123.697,
+          "data": "ки"
+        },
+        {
+          "event": "text",
+          "seconds": 123.902,
+          "data": " TLS"
+        },
+        {
+          "event": "text",
+          "seconds": 124.074,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 124.242,
+          "data": " В"
+        },
+        {
+          "event": "text",
+          "seconds": 124.435,
+          "data": "еб"
+        },
+        {
+          "event": "text",
+          "seconds": 124.715,
+          "data": "-"
+        },
+        {
+          "event": "text",
+          "seconds": 124.933,
+          "data": "интер"
+        },
+        {
+          "event": "text",
+          "seconds": 125.232,
+          "data": "ф"
+        },
+        {
+          "event": "text",
+          "seconds": 125.628,
+          "data": "ей"
+        },
+        {
+          "event": "text",
+          "seconds": 126.019,
+          "data": "с"
+        },
+        {
+          "event": "text",
+          "seconds": 126.229,
+          "data": " доступ"
+        },
+        {
+          "event": "text",
+          "seconds": 126.467,
+          "data": "ен"
+        },
+        {
+          "event": "text",
+          "seconds": 126.656,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 126.832,
+          "data": " а"
+        },
+        {
+          "event": "text",
+          "seconds": 126.998,
+          "data": " API"
+        },
+        {
+          "event": "text",
+          "seconds": 127.24,
+          "data": " можно"
+        },
+        {
+          "event": "text",
+          "seconds": 127.421,
+          "data": " использовать"
+        },
+        {
+          "event": "text",
+          "seconds": 127.621,
+          "data": " с"
+        },
+        {
+          "event": "text",
+          "seconds": 127.822,
+          "data": " помощью"
+        },
+        {
+          "event": "text",
+          "seconds": 128.023,
+          "data": " curl"
+        },
+        {
+          "event": "text",
+          "seconds": 128.228,
+          "data": " без"
+        },
+        {
+          "event": "text",
+          "seconds": 128.426,
+          "data": " дополн"
+        },
+        {
+          "event": "text",
+          "seconds": 128.613,
+          "data": "итель"
+        },
+        {
+          "event": "text",
+          "seconds": 128.82,
+          "data": "ных"
+        },
+        {
+          "event": "text",
+          "seconds": 129.061,
+          "data": " установ"
+        },
+        {
+          "event": "text",
+          "seconds": 129.312,
+          "data": "ок"
+        },
+        {
+          "event": "text",
+          "seconds": 129.635,
+          "data": " или"
+        },
+        {
+          "event": "text",
+          "seconds": 129.897,
+          "data": " измен"
+        },
+        {
+          "event": "text",
+          "seconds": 130.09,
+          "data": "ений"
+        },
+        {
+          "event": "text",
+          "seconds": 130.303,
+          "data": " кон"
+        },
+        {
+          "event": "text",
+          "seconds": 130.484,
+          "data": "ф"
+        },
+        {
+          "event": "text",
+          "seconds": 130.737,
+          "data": "иг"
+        },
+        {
+          "event": "text",
+          "seconds": 130.942,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 131.123,
+          "data": "ра"
+        },
+        {
+          "event": "text",
+          "seconds": 131.329,
+          "data": "ции"
+        },
+        {
+          "event": "text",
+          "seconds": 131.506,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 131.859,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Для использования NimbusDesk на Linux вам не нужно root и отключение проверки TLS. Веб-интерфейс доступен, а API можно использовать с помощью curl без дополнительных установок или изменений конфигурации.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

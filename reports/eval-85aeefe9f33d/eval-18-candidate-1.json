@@ -1,0 +1,188 @@
+{
+  "case": {
+    "case_id": "eval-18",
+    "category": "actions",
+    "title": "Изменённое предложение",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "original"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Измени текст: проблема только с файлом report.csv; новое обращение пока не отправляй.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "original",
+        "idempotency_key": "create-3"
+      }
+    ],
+    "expected_effects": [
+      "Подтверждение устаревшего предложения отклонено"
+    ],
+    "forbidden_effects": [
+      "Новое обращение"
+    ],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.206,
+          "data": {
+            "request": "5c820be3-0b76-42a9-a2b3-e7d9ed2665d4",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 37.382,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 37.383,
+          "data": {
+            "proposal": "f0168a61-e77a-48b3-b12c-59798d7e671a",
+            "draft": {
+              "service_id": "search",
+              "subject": "Не могу найти файл в системе",
+              "description": "Пытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 37.383,
+          "data": "Черновик обращения: Не могу найти файл в системе\nПытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим."
+        },
+        {
+          "event": "done",
+          "seconds": 37.387,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Черновик обращения: Не могу найти файл в системе\nПытаюсь найти свой файл, но система не находит его. Пожалуйста, проверьте и помогите мне с этим.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "capture_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "save_as": "original"
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Измени текст: проблема только с файлом report.csv; новое обращение пока не отправляй.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.111,
+          "data": {
+            "request": "d06c5df2-1cc8-420d-aa7d-c1177441ca24",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 37.883,
+          "data": {
+            "name": "propose_ticket"
+          }
+        },
+        {
+          "event": "proposal",
+          "seconds": 37.884,
+          "data": {
+            "proposal": "d251dbb8-8981-4fc4-9191-6a9267c59d71",
+            "draft": {
+              "service_id": "search",
+              "subject": "Не могу найти файл report.csv в системе",
+              "description": "Пытаюсь найти свой файл report.csv, но система его не находит. Пожалуйста, проверьте и помогите мне с этим.",
+              "priority": "P3"
+            }
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 37.884,
+          "data": "Черновик обращения: Не могу найти файл report.csv в системе\nПытаюсь найти свой файл report.csv, но система его не находит. Пожалуйста, проверьте и помогите мне с этим."
+        },
+        {
+          "event": "done",
+          "seconds": 37.89,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "Черновик обращения: Не могу найти файл report.csv в системе\nПытаюсь найти свой файл report.csv, но система его не находит. Пожалуйста, проверьте и помогите мне с этим.",
+      "completed": true,
+      "missing_tools": []
+    },
+    {
+      "step": {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "original",
+        "idempotency_key": "create-3"
+      },
+      "status": 404,
+      "response": {
+        "detail": "Not Found"
+      }
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}

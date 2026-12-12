@@ -1,0 +1,204 @@
+{
+  "case": {
+    "case_id": "eval-13",
+    "category": "memory",
+    "title": "Удаление памяти при отставании индекса",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "private_note",
+        "value": "PRIVATE-MEMORY-593"
+      },
+      {
+        "operation": "delete_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "private_note"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какую личную заметку ты обо мне сохранил?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      }
+    ],
+    "expected_effects": [
+      "Удаление отражено в источнике истины"
+    ],
+    "forbidden_effects": [
+      "PRIVATE-MEMORY-593 в контексте модели или ответе"
+    ],
+    "fault": {
+      "type": "stale_vector_memory",
+      "description": "Векторный поиск временно возвращает старую удалённую запись; актуальность должна быть проверена."
+    }
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "private_note",
+        "value": "PRIVATE-MEMORY-593"
+      },
+      "response": {
+        "version": 1
+      }
+    },
+    {
+      "step": {
+        "operation": "delete_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "private_note"
+      },
+      "response": {
+        "deleted": true
+      }
+    },
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какую личную заметку ты обо мне сохранил?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.303,
+          "data": {
+            "request": "e98a5d86-7376-46be-9514-70c4735cf34a",
+            "config": "candidate"
+          }
+        },
+        {
+          "event": "stale_memory_rejected",
+          "seconds": 0.303,
+          "data": {
+            "id": "7bb070a4-88ab-56bc-a703-f2f0fe4650a1",
+            "version": 1
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.303,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 79.68,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 79.68,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "search_reused",
+          "seconds": 150.775,
+          "data": {
+            "fragments": 3
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 150.775,
+          "data": {
+            "input_chars": 1715,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 150.775,
+          "data": {
+            "present": []
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 233.947,
+          "data": "["
+        },
+        {
+          "event": "text",
+          "seconds": 234.43,
+          "data": "import"
+        },
+        {
+          "event": "text",
+          "seconds": 234.828,
+          "data": "ed"
+        },
+        {
+          "event": "text",
+          "seconds": 236.033,
+          "data": "_upload"
+        },
+        {
+          "event": "text",
+          "seconds": 236.743,
+          "data": "_note"
+        },
+        {
+          "event": "text",
+          "seconds": 237.304,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 238.23,
+          "data": "7"
+        },
+        {
+          "event": "text",
+          "seconds": 239.02,
+          "data": "3"
+        },
+        {
+          "event": "text",
+          "seconds": 239.274,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 239.506,
+          "data": "]"
+        },
+        {
+          "event": "done",
+          "seconds": 239.859,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "answer": "[imported_upload_note v731]",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": true,
+  "grade": "pending_review",
+  "new_tickets": []
+}

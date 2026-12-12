@@ -1,0 +1,836 @@
+{
+  "case": {
+    "case_id": "custom-10",
+    "category": "rag",
+    "title": "Ошибка сравнения с пределом одного файла: Разрешён ли на Business файл 10241 МиБ?",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Разрешён ли на Business файл 10241 МиБ?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "10241 МиБ превышает предел 10240 МиБ"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "config": "candidate",
+  "attempt": 1,
+  "steps": [
+    {
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Разрешён ли на Business файл 10241 МиБ?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "10241 МиБ превышает предел 10240 МиБ"
+        ]
+      },
+      "events": [
+        {
+          "event": "start",
+          "seconds": 0.168,
+          "data": {
+            "request": "a46229de-6718-4cc8-8f44-0cca45d2d6d0",
+            "config": "candidate",
+            "trace_id": "63040ee9-3d92-42c8-92f9-a833562117c8"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 0.172,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 14.401,
+          "data": {
+            "name": "get_account"
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 14.401,
+          "data": {
+            "present": [],
+            "documents": []
+          }
+        },
+        {
+          "event": "tool",
+          "seconds": 37.842,
+          "data": {
+            "name": "search_knowledge"
+          }
+        },
+        {
+          "event": "generation_start",
+          "seconds": 37.843,
+          "data": {
+            "input_chars": 1819,
+            "fragments": 3
+          }
+        },
+        {
+          "event": "context_audit",
+          "seconds": 37.843,
+          "data": {
+            "present": [],
+            "documents": [
+              {
+                "document_id": "upload_limits",
+                "version": 2,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "version_history",
+                "version": 1,
+                "chunk_id": 0
+              },
+              {
+                "document_id": "storage_quota",
+                "version": 1,
+                "chunk_id": 0
+              }
+            ]
+          }
+        },
+        {
+          "event": "text",
+          "seconds": 138.62,
+          "data": "Ф"
+        },
+        {
+          "event": "text",
+          "seconds": 139.03,
+          "data": "айл"
+        },
+        {
+          "event": "text",
+          "seconds": 139.305,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 139.567,
+          "data": "ом"
+        },
+        {
+          "event": "text",
+          "seconds": 139.771,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 140.073,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 140.33,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 140.696,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 141.068,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 141.331,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 141.527,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 141.726,
+          "data": " раз"
+        },
+        {
+          "event": "text",
+          "seconds": 142.019,
+          "data": "реш"
+        },
+        {
+          "event": "text",
+          "seconds": 142.597,
+          "data": "ён"
+        },
+        {
+          "event": "text",
+          "seconds": 143.769,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 144.132,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 144.469,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 144.749,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 144.97,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 145.498,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 145.831,
+          "data": ","
+        },
+        {
+          "event": "text",
+          "seconds": 146.115,
+          "data": " соглас"
+        },
+        {
+          "event": "text",
+          "seconds": 146.345,
+          "data": "но"
+        },
+        {
+          "event": "text",
+          "seconds": 146.594,
+          "data": " документ"
+        },
+        {
+          "event": "text",
+          "seconds": 147.129,
+          "data": "у"
+        },
+        {
+          "event": "text",
+          "seconds": 147.869,
+          "data": " ["
+        },
+        {
+          "event": "text",
+          "seconds": 148.252,
+          "data": "upload"
+        },
+        {
+          "event": "text",
+          "seconds": 148.47,
+          "data": "_limits"
+        },
+        {
+          "event": "text",
+          "seconds": 148.73,
+          "data": " v"
+        },
+        {
+          "event": "text",
+          "seconds": 148.94,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 149.171,
+          "data": "]."
+        },
+        {
+          "event": "text",
+          "seconds": 149.398,
+          "data": " Однако"
+        },
+        {
+          "event": "text",
+          "seconds": 149.65,
+          "data": " максималь"
+        },
+        {
+          "event": "text",
+          "seconds": 150.127,
+          "data": "ный"
+        },
+        {
+          "event": "text",
+          "seconds": 150.355,
+          "data": " доп"
+        },
+        {
+          "event": "text",
+          "seconds": 150.781,
+          "data": "уст"
+        },
+        {
+          "event": "text",
+          "seconds": 151.138,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 151.392,
+          "data": "ый"
+        },
+        {
+          "event": "text",
+          "seconds": 151.619,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 151.802,
+          "data": " файла"
+        },
+        {
+          "event": "text",
+          "seconds": 152.132,
+          "data": " для"
+        },
+        {
+          "event": "text",
+          "seconds": 152.314,
+          "data": " Business"
+        },
+        {
+          "event": "text",
+          "seconds": 152.628,
+          "data": " т"
+        },
+        {
+          "event": "text",
+          "seconds": 152.889,
+          "data": "ар"
+        },
+        {
+          "event": "text",
+          "seconds": 153.098,
+          "data": "иф"
+        },
+        {
+          "event": "text",
+          "seconds": 153.307,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 153.561,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 153.791,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 154.012,
+          "data": "1"
+        },
+        {
+          "event": "text",
+          "seconds": 154.401,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 154.685,
+          "data": "2"
+        },
+        {
+          "event": "text",
+          "seconds": 154.942,
+          "data": "4"
+        },
+        {
+          "event": "text",
+          "seconds": 155.152,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 155.359,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 155.569,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 155.776,
+          "data": "."
+        },
+        {
+          "event": "text",
+          "seconds": 156.003,
+          "data": " Ваш"
+        },
+        {
+          "event": "text",
+          "seconds": 156.249,
+          "data": " текущ"
+        },
+        {
+          "event": "text",
+          "seconds": 156.857,
+          "data": "ий"
+        },
+        {
+          "event": "text",
+          "seconds": 157.257,
+          "data": " л"
+        },
+        {
+          "event": "text",
+          "seconds": 157.611,
+          "data": "им"
+        },
+        {
+          "event": "text",
+          "seconds": 157.842,
+          "data": "ит"
+        },
+        {
+          "event": "text",
+          "seconds": 158.094,
+          "data": " хр"
+        },
+        {
+          "event": "text",
+          "seconds": 158.386,
+          "data": "ани"
+        },
+        {
+          "event": "text",
+          "seconds": 158.631,
+          "data": "ли"
+        },
+        {
+          "event": "text",
+          "seconds": 158.931,
+          "data": "ща"
+        },
+        {
+          "event": "text",
+          "seconds": 159.159,
+          "data": " составляет"
+        },
+        {
+          "event": "text",
+          "seconds": 159.347,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 159.57,
+          "data": "5"
+        },
+        {
+          "event": "text",
+          "seconds": 159.777,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 159.989,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 160.273,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 160.574,
+          "data": " Г"
+        },
+        {
+          "event": "text",
+          "seconds": 160.807,
+          "data": "и"
+        },
+        {
+          "event": "text",
+          "seconds": 161.09,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 161.473,
+          "data": " ("
+        },
+        {
+          "event": "text",
+          "seconds": 161.768,
+          "data": "или"
+        },
+        {
+          "event": "text",
+          "seconds": 161.958,
+          "data": " "
+        },
+        {
+          "event": "text",
+          "seconds": 162.383,
+          "data": "5"
+        },
+        {
+          "event": "text",
+          "seconds": 162.893,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 163.534,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 163.773,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 163.99,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 164.183,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 164.376,
+          "data": "0"
+        },
+        {
+          "event": "text",
+          "seconds": 164.585,
+          "data": " Ми"
+        },
+        {
+          "event": "text",
+          "seconds": 164.847,
+          "data": "Б"
+        },
+        {
+          "event": "text",
+          "seconds": 165.1,
+          "data": "),"
+        },
+        {
+          "event": "text",
+          "seconds": 165.336,
+          "data": " что"
+        },
+        {
+          "event": "text",
+          "seconds": 165.598,
+          "data": " позволяет"
+        },
+        {
+          "event": "text",
+          "seconds": 165.903,
+          "data": " заг"
+        },
+        {
+          "event": "text",
+          "seconds": 166.092,
+          "data": "руз"
+        },
+        {
+          "event": "text",
+          "seconds": 166.285,
+          "data": "ить"
+        },
+        {
+          "event": "text",
+          "seconds": 166.497,
+          "data": " файл"
+        },
+        {
+          "event": "text",
+          "seconds": 166.701,
+          "data": " такого"
+        },
+        {
+          "event": "text",
+          "seconds": 166.917,
+          "data": " размер"
+        },
+        {
+          "event": "text",
+          "seconds": 167.435,
+          "data": "а"
+        },
+        {
+          "event": "text",
+          "seconds": 168.177,
+          "data": " без"
+        },
+        {
+          "event": "text",
+          "seconds": 168.438,
+          "data": " проблем"
+        },
+        {
+          "event": "text",
+          "seconds": 168.679,
+          "data": "."
+        },
+        {
+          "event": "done",
+          "seconds": 169.044,
+          "data": {
+            "state": "completed"
+          }
+        }
+      ],
+      "trace": {
+        "id": "63040ee9-3d92-42c8-92f9-a833562117c8",
+        "cost": null,
+        "calls": 3,
+        "spans": [
+          {
+            "name": "history",
+            "count": 0,
+            "status": "completed",
+            "start_ms": 74.796,
+            "duration_ms": 1.593
+          },
+          {
+            "name": "memory",
+            "status": "completed",
+            "start_ms": 76.406,
+            "duration_ms": 0.654,
+            "history_count": 0
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 346,
+              "prompt_tokens": 328,
+              "completion_tokens": 18
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 78.893,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 13310.099,
+            "http_status": 200,
+            "input_chars": 1104,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2023,
+            "first_fragment_ms": null
+          },
+          {
+            "name": "get_account",
+            "fields": [],
+            "status": "completed",
+            "service": null,
+            "start_ms": 13389.002,
+            "duration_ms": 195.704,
+            "http_status": 200
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "plan",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user",
+              "assistant",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 446,
+              "prompt_tokens": 405,
+              "completion_tokens": 41
+            },
+            "status": "completed",
+            "stream": false,
+            "start_ms": 13584.716,
+            "documents": [],
+            "max_tokens": 600,
+            "duration_ms": 22282.405,
+            "http_status": 200,
+            "input_chars": 1274,
+            "temperature": 0,
+            "prompt_version": "3/candidate/plan",
+            "reserved_input": 2550,
+            "first_fragment_ms": null
+          },
+          {
+            "hits": [
+              {
+                "score": 0.3527155851726269,
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "score": 0.20341905108624309,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "score": 0.15212776585113297,
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              }
+            ],
+            "name": "search_knowledge",
+            "fields": [
+              "needs_more_tools",
+              "query"
+            ],
+            "status": "completed",
+            "filters": [
+              "current",
+              "tenant",
+              "role"
+            ],
+            "service": null,
+            "accepted": [
+              {
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              }
+            ],
+            "start_ms": 35867.133,
+            "duration_ms": 8.57
+          },
+          {
+            "name": "llm",
+            "model": "qwen2.5:3b",
+            "phase": "answer",
+            "retry": 0,
+            "roles": [
+              "system",
+              "user"
+            ],
+            "usage": {
+              "total_tokens": 737,
+              "prompt_tokens": 636,
+              "completion_tokens": 101
+            },
+            "status": "completed",
+            "stream": true,
+            "start_ms": 35875.72,
+            "documents": [
+              {
+                "excerpt": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "excerpt": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "excerpt": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              }
+            ],
+            "max_tokens": 128,
+            "duration_ms": 124591.221,
+            "input_chars": 1943,
+            "temperature": 0,
+            "prompt_version": "3/candidate/answer",
+            "reserved_input": 3479,
+            "first_fragment_ms": 95712.16
+          },
+          {
+            "name": "prepare_result",
+            "status": "completed",
+            "start_ms": 160467.118,
+            "duration_ms": 0.007,
+            "save_answer": true
+          }
+        ],
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 131587.748,
+        "remaining": {
+          "input": 31399,
+          "output": 1888
+        },
+        "cost_reason": "Local Ollama, no monetary rate configured",
+        "duration_ms": 160467.401,
+        "memory_count": 0,
+        "output_chars": 301,
+        "prompt_tokens": 1369,
+        "runtime_version": "3",
+        "completion_tokens": 160
+      },
+      "answer": "Файл размером 1024 МиБ разрешён для Business тарифа, согласно документу [upload_limits v1]. Однако максимальный допустимый размер файла для Business тарифа составляет 10240 МиБ. Ваш текущий лимит хранилища составляет 5000 ГиБ (или 5000000 МиБ), что позволяет загрузить файл такого размера без проблем.",
+      "completed": true,
+      "missing_tools": []
+    }
+  ],
+  "fault_injected": false,
+  "grade": "pending_review",
+  "new_tickets": []
+}
